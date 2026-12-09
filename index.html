@@ -1,0 +1,1658 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071A22">
+<title>남택스컨설팅 | 온라인판매·해외직판 세무 — 스마트스토어·쿠팡·아마존·쇼피</title>
+<meta name="description" content="스마트스토어·쿠팡·자사몰·해외직판 셀러의 세무. 부가세 영세율과 수출실적명세서·외화입금증명, 플랫폼·PG·페이팔 정산 대사, 구매대행 순액과 사입·위탁 매출 구분까지. 세무사 남성옥(경영지도사·가맹거래사·공인중개사)이 구조에 맞춰 정리합니다.">
+<meta name="keywords" content="스마트스토어 세무, 쿠팡 세무, 해외직판 세무, 부가세 영세율, 수출실적명세서, 구매대행 과세, 역직구, 아마존 세무, 쇼피 세무, 마곡 세무사">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://namtnc.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="남택스컨설팅">
+<meta property="og:title" content="온라인판매·해외직판 세무 | 남택스컨설팅">
+<meta property="og:description" content="플랫폼 정산서와 장부가 어긋나는 지점을 구조로 정리합니다. 수출 영세율·증빙, 정산 대사, 구매대행 과세 구분, 해외직판 진출 구조.">
+<meta property="og:url" content="https://namtnc.com/">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<style>
+/* =====================================================================
+   남택스컨설팅 · 온라인판매·해외직판 허브 (single file)
+   외부 의존: Pretendard 웹폰트 1건 (실패해도 시스템 폰트로 동작)
+   ===================================================================== */
+*,*::before,*::after{box-sizing:border-box}
+
+:root{
+  --ink:#071A22;
+  --ink-2:#0B2530;
+  --ink-3:#12343F;
+  --acc:#00A98F;
+  --acc-deep:#007C69;
+  --acc-bright:#38E0BE;
+  --acc-soft:#DEF6F0;
+  --acc-line:rgba(0,169,143,.34);
+  --warm:#C97B12;
+  --warm-soft:#FDF1DC;
+  --paper:#F5FAF9;
+  --surface:#FFFFFF;
+  --surface-2:#ECF4F2;
+  --text:#0C2028;
+  --muted:#546C76;
+  --line:rgba(7,26,34,.12);
+  --line-2:rgba(7,26,34,.22);
+  --shadow-s:0 2px 6px rgba(7,26,34,.05);
+  --shadow:0 18px 40px -28px rgba(7,26,34,.5);
+  --shadow-l:0 40px 80px -50px rgba(7,26,34,.55);
+  --r-s:8px; --r:14px; --r-l:22px;
+  --font-sans:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
+  --font-mono:ui-monospace,SFMono-Regular,'SF Mono',Menlo,'D2Coding','Liberation Mono',monospace;
+  --maxw:1180px;
+  --gap:clamp(18px,2.4vw,30px);
+}
+
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--text);
+  font-family:var(--font-sans);font-size:16px;line-height:1.72;
+  letter-spacing:-.012em;-webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img,svg{max-width:100%}
+h1,h2,h3,h4{margin:0;line-height:1.28;letter-spacing:-.035em;font-weight:800;color:var(--ink)}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+::selection{background:var(--acc);color:#fff}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 18px;z-index:200;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+
+/* ---------- 공통 타이포 ---------- */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--acc-deep);
+}
+.eyebrow::before{content:"";width:20px;height:2px;background:var(--acc);border-radius:2px}
+.eyebrow.on-dark{color:var(--acc-bright)}
+.eyebrow.on-dark::before{background:var(--acc-bright)}
+
+.h2{font-size:clamp(26px,3.5vw,42px);line-height:1.22}
+.lead{color:var(--muted);font-size:clamp(15px,1.15vw,17px);line-height:1.8}
+.mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+
+section{position:relative}
+.sec{padding:clamp(58px,7.4vw,104px) 0}
+.sec--tight{padding:clamp(46px,5.2vw,74px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(28px,3.4vw,46px)}
+.sec-head .h2{margin:14px 0 16px}
+.sec-num{
+  font-family:var(--font-mono);font-size:12px;font-weight:700;letter-spacing:.1em;
+  color:var(--acc-deep);opacity:.75;
+}
+
+/* ---------- 버튼 ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:15px 26px;border-radius:999px;font-size:15px;font-weight:700;
+  letter-spacing:-.01em;border:1px solid transparent;
+  transition:transform .22s ease,background .22s ease,color .22s ease,border-color .22s ease,box-shadow .22s ease;
+  white-space:nowrap;
+}
+.btn svg{width:16px;height:16px;flex:none;transition:transform .22s ease}
+.btn--primary{background:var(--ink);color:#fff;box-shadow:var(--shadow-s)}
+.btn--primary:hover{background:var(--acc-deep);transform:translateY(-2px);box-shadow:0 14px 26px -18px rgba(0,124,105,.9)}
+.btn--primary:hover svg{transform:translateX(3px)}
+.btn--acc{background:var(--acc);color:#04201B}
+.btn--acc:hover{background:var(--acc-bright);transform:translateY(-2px)}
+.btn--ghost{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.3)}
+.btn--ghost:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.55)}
+.btn--line{background:#fff;color:var(--ink);border-color:var(--line-2)}
+.btn--line:hover{border-color:var(--acc);color:var(--acc-deep);transform:translateY(-2px)}
+.btn--sm{padding:11px 18px;font-size:13.5px}
+
+/* ===================== HEADER ===================== */
+.head{
+  position:sticky;top:0;z-index:90;
+  background:rgba(245,250,249,.82);
+  backdrop-filter:saturate(150%) blur(14px);
+  -webkit-backdrop-filter:saturate(150%) blur(14px);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s ease,box-shadow .3s ease,background .3s ease;
+}
+.head.is-stuck{border-bottom-color:var(--line);box-shadow:0 8px 24px -22px rgba(7,26,34,.7)}
+.head__in{display:flex;align-items:center;gap:22px;height:70px}
+.logo{display:flex;align-items:center;gap:11px;flex:none}
+.logo__mark{width:34px;height:34px;flex:none;border-radius:9px;overflow:hidden;box-shadow:0 4px 12px -8px rgba(7,26,34,.8)}
+.logo__txt{display:flex;flex-direction:column;line-height:1.15}
+.logo__txt b{font-size:15.5px;font-weight:800;letter-spacing:-.04em;color:var(--ink)}
+.logo__txt span{font-family:var(--font-mono);font-size:8.6px;letter-spacing:.13em;color:var(--muted);font-weight:600}
+.nav{display:flex;align-items:center;gap:4px;margin-left:auto}
+.nav a{
+  padding:9px 13px;border-radius:8px;font-size:14px;font-weight:600;color:#2A464F;
+  white-space:nowrap;transition:color .2s,background .2s;
+}
+.nav a:hover{color:var(--acc-deep);background:rgba(0,169,143,.08)}
+.head__cta{display:flex;align-items:center;gap:10px;margin-left:6px}
+.head__tel{font-size:13.5px;font-weight:700;color:var(--ink);padding:8px 4px;white-space:nowrap}
+.head__tel span{color:var(--muted);font-weight:600;font-size:12px;margin-right:5px}
+
+@media (max-width:1160px){
+  .head__tel{display:none}
+  .nav a{padding:9px 9px;font-size:13.4px}
+  .head__in{gap:14px}
+}
+@media (max-width:1000px){
+  .nav{display:none}
+  .head__cta{margin-left:auto}
+}
+@media (max-width:560px){
+  .head__in{height:62px;gap:12px}
+  .logo__txt span{display:none}
+  .head__cta .btn{padding:10px 16px;font-size:13px}
+}
+
+/* ===================== HERO ===================== */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(38px,5vw,64px) 0 clamp(54px,6vw,86px);
+  background:
+    radial-gradient(1100px 520px at 88% -10%,rgba(56,224,190,.20),transparent 62%),
+    radial-gradient(760px 420px at 6% 4%,rgba(0,169,143,.10),transparent 60%),
+    linear-gradient(180deg,#F2FAF8 0%,var(--paper) 58%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(to right,var(--line) 1px,transparent 1px),linear-gradient(to bottom,var(--line) 1px,transparent 1px);
+  background-size:64px 64px;
+  -webkit-mask-image:radial-gradient(circle at 72% 22%,#000 0%,transparent 68%);
+  mask-image:radial-gradient(circle at 72% 22%,#000 0%,transparent 68%);
+}
+.hero__in{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(30px,4vw,58px);align-items:center}
+.hero__copy{min-width:0}
+.hero h1{
+  font-size:clamp(25px,2.62vw,36px);line-height:1.24;letter-spacing:-.045em;
+  margin:20px 0 22px;font-weight:800;word-break:keep-all;
+}
+.hero h1 em{
+  font-style:normal;position:relative;white-space:nowrap;
+  color:var(--acc-deep);
+}
+.hero h1 em::after{
+  content:"";position:absolute;left:-2px;right:-2px;bottom:.08em;height:.34em;
+  background:rgba(56,224,190,.42);z-index:-1;border-radius:3px;
+}
+.hero__sub{color:#3F5A64;font-size:clamp(14.6px,1.12vw,17px);line-height:1.8;max-width:56ch}
+.hero__btns{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 0}
+.hero__facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.fact{
+  display:inline-flex;align-items:center;gap:7px;
+  background:rgba(255,255,255,.85);border:1px solid var(--line);
+  padding:7px 13px;border-radius:999px;font-size:12.6px;font-weight:600;color:#274751;
+  box-shadow:var(--shadow-s);
+}
+.fact i{width:6px;height:6px;border-radius:50%;background:var(--acc);flex:none;font-style:normal}
+.fact--warm i{background:var(--warm)}
+
+/* --- 히어로 카드(정산 대사 예시) --- */
+.dash{
+  position:relative;background:#fff;border-radius:var(--r-l);
+  border:1px solid var(--line);box-shadow:var(--shadow-l);
+  overflow:hidden;transform:translateZ(0);
+}
+.dash__bar{
+  display:flex;align-items:center;gap:8px;
+  padding:13px 18px;background:var(--ink);color:rgba(255,255,255,.72);
+  font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;white-space:nowrap;
+}
+.dash__dots{display:flex;gap:5px;margin-right:4px}
+.dash__dots span{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.24)}
+.dash__bar b{margin-left:auto;color:var(--acc-bright);font-weight:700}
+.dash__body{padding:18px 18px 6px}
+.dash__title{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:6px}
+.dash__title strong{font-size:14.5px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
+.dash__title span{font-family:var(--font-mono);font-size:10.5px;color:var(--muted)}
+.dash__cols{
+  display:grid;grid-template-columns:1fr auto auto;gap:8px;
+  font-family:var(--font-mono);font-size:10px;letter-spacing:.04em;color:var(--muted);
+  padding:9px 0 5px;border-bottom:1px solid var(--line);
+}
+.dash__cols span:nth-child(2),.dash__cols span:nth-child(3){text-align:right}
+.dash__row{
+  display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;
+  padding:11px 0;border-bottom:1px dashed rgba(7,26,34,.09);
+  font-size:12.8px;
+}
+.dash__row:last-child{border-bottom:0}
+.dash__name{display:flex;align-items:center;gap:8px;min-width:0;font-weight:600;color:#1B3B45;word-break:keep-all}
+.dash__name small{font-size:10.5px;font-weight:600;color:var(--muted);display:block;letter-spacing:0}
+.dash__amt{font-family:var(--font-mono);font-size:12px;font-weight:600;text-align:right;color:#1B3B45;white-space:nowrap}
+.dash__amt small{display:block;font-size:9.5px;color:var(--muted);font-weight:500}
+.st{
+  font-family:var(--font-mono);font-size:9.6px;font-weight:700;letter-spacing:.04em;
+  padding:3px 7px;border-radius:5px;white-space:nowrap;
+}
+.st--ok{background:var(--acc-soft);color:var(--acc-deep)}
+.st--chk{background:var(--warm-soft);color:var(--warm)}
+.dash__foot{
+  display:flex;align-items:center;gap:10px;justify-content:space-between;
+  padding:13px 18px;background:var(--surface-2);
+  border-top:1px solid var(--line);
+}
+.dash__foot p{font-size:11.4px;color:#3F5A64;font-weight:600;line-height:1.5}
+.dash__foot p b{color:var(--acc-deep);font-family:var(--font-mono);font-size:12px}
+.dash__seal{
+  flex:none;width:52px;height:52px;border-radius:50%;
+  display:grid;place-items:center;text-align:center;
+  background:conic-gradient(from 200deg,var(--acc) 0 55%,#B7EBDF 55% 100%);
+  color:#04201B;font-family:var(--font-mono);font-size:8.4px;font-weight:800;letter-spacing:.02em;line-height:1.15;
+}
+.dash__seal span{background:#fff;width:40px;height:40px;border-radius:50%;display:grid;place-items:center}
+@media (max-width:940px){
+  .hero__in{grid-template-columns:1fr}
+  .dash{max-width:560px}
+}
+@media (max-width:560px){
+  .hero{padding-top:26px}
+  .dash__body{padding:15px 15px 4px}
+  .dash__cols{display:none}
+  .dash__row{grid-template-columns:1fr auto;gap:2px 10px;padding:13px 0}
+  .dash__name{font-size:12.6px}
+  .dash__name small{font-size:10px;margin-top:2px}
+  .dash__amt{font-size:11.6px}
+  .dash__amt small{display:inline;margin-left:2px;font-size:9.4px}
+  .st{grid-column:1/-1;justify-self:start;margin-top:5px}
+  .hide-sm{display:none}
+  .dash__foot{padding:12px 15px;flex-wrap:wrap;gap:10px}
+  .dash__seal{width:46px;height:46px;font-size:7.6px}
+  .dash__seal span{width:35px;height:35px}
+}
+
+/* ===================== 채널 밴드 ===================== */
+.band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+.band__in{padding-top:20px;padding-bottom:20px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.band__label{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);flex:none}
+.band__list{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;flex:1 1 auto;min-width:0}
+.band__list span{
+  font-size:13px;font-weight:600;color:#2E4B55;padding:5px 11px;border-radius:6px;
+  background:var(--surface-2);white-space:nowrap;
+}
+.band__list span.hl{background:var(--ink);color:#fff}
+@media (max-width:900px){
+  .band__in{flex-direction:column;align-items:flex-start;gap:10px;padding-top:18px;padding-bottom:18px}
+}
+
+/* ===================== 문제 정의 ===================== */
+.dark{background:var(--ink);color:#E8F3F1;position:relative;overflow:hidden}
+.dark::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;
+  background:
+    radial-gradient(620px 380px at 84% 0%,rgba(56,224,190,.22),transparent 65%),
+    radial-gradient(520px 320px at 4% 100%,rgba(0,169,143,.18),transparent 60%);
+}
+.dark .wrap{position:relative;z-index:2}
+.dark h2,.dark h3,.dark h4{color:#fff}
+.dark .lead{color:rgba(226,240,238,.76)}
+.dark .sec-num{color:var(--acc-bright);opacity:.9}
+
+.probs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.4vw,18px);margin-top:8px}
+.prob{
+  display:flex;flex-direction:column;
+  padding:clamp(20px,2vw,26px);border-radius:var(--r);
+  background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);
+  transition:background .3s,border-color .3s,transform .3s;
+}
+.prob:hover{background:rgba(255,255,255,.08);border-color:rgba(56,224,190,.4);transform:translateY(-3px)}
+.prob__n{font-family:var(--font-mono);font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--acc-bright);opacity:.85}
+.prob h3{font-size:16.5px;margin:12px 0 9px;letter-spacing:-.03em;line-height:1.4}
+.prob p{font-size:13.4px;line-height:1.72;color:rgba(226,240,238,.76);margin-bottom:16px}
+.prob__tag{
+  display:inline-block;align-self:flex-start;margin-top:auto;padding:3px 8px;border-radius:5px;
+  font-family:var(--font-mono);font-size:10px;letter-spacing:.05em;
+  color:var(--acc-bright);background:rgba(56,224,190,.12);border:1px solid rgba(56,224,190,.25);
+}
+@media (max-width:1000px){.probs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.probs{grid-template-columns:1fr}}
+
+/* ===================== 업무 분야 ===================== */
+.works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,20px)}
+.work{
+  display:flex;flex-direction:column;
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);
+  padding:clamp(24px,2.4vw,32px);box-shadow:var(--shadow-s);
+  transition:border-color .3s,box-shadow .3s,transform .3s;
+}
+.work:hover{border-color:var(--acc-line);box-shadow:var(--shadow);transform:translateY(-3px)}
+.work::before{
+  content:"";position:absolute;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--acc),var(--acc-bright));
+  border-radius:var(--r) var(--r) 0 0;transition:width .45s cubic-bezier(.2,.7,.2,1);
+}
+.work:hover::before{width:100%}
+.work__top{display:flex;align-items:flex-start;gap:14px;margin-bottom:14px}
+.work__num{
+  flex:none;width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:var(--ink);color:var(--acc-bright);font-family:var(--font-mono);font-size:13px;font-weight:700;
+}
+.work--wide{grid-column:1/-1}
+.work h3{font-size:clamp(17px,1.5vw,19.5px);letter-spacing:-.035em;line-height:1.35}
+.work__sub{display:block;font-size:12.4px;font-weight:600;color:var(--acc-deep);letter-spacing:.01em;margin-top:5px;font-family:var(--font-mono)}
+.work__list{margin-top:4px;margin-bottom:18px;display:grid;gap:9px}
+.work__list li{
+  position:relative;padding-left:19px;font-size:13.8px;line-height:1.68;color:#33505A;
+}
+.work__list li::before{
+  content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:2px;
+  background:var(--acc-soft);border:1.5px solid var(--acc);
+}
+.work__list li b{color:var(--ink);font-weight:700}
+.work__note{
+  margin-top:auto;padding:12px 14px;border-radius:9px;background:var(--surface-2);
+  font-size:12.5px;line-height:1.65;color:#3F5A64;
+}
+.work__list + .work__note{margin-top:auto}
+.work__split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:6px}
+@media (max-width:640px){.work__split{grid-template-columns:1fr;gap:14px}}
+.work__note b{color:var(--warm);font-weight:700}
+@media (max-width:820px){.works{grid-template-columns:1fr}}
+
+/* ===================== 과세 구분 표 ===================== */
+.tbl-wrap{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow-s);
+  overflow:hidden;
+}
+.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.tbl{width:100%;border-collapse:collapse;min-width:760px;font-size:13.6px}
+.tbl caption{
+  caption-side:top;text-align:left;padding:18px 20px 0;
+  font-size:12.5px;color:var(--muted);font-weight:600;
+}
+.tbl thead th{
+  background:var(--ink);color:#DDEFF0;font-family:var(--font-mono);
+  font-size:10.6px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;
+  text-align:left;padding:12px 18px;white-space:nowrap;
+}
+.tbl tbody th{
+  text-align:left;font-weight:700;color:var(--ink);font-size:14px;
+  padding:16px 18px;vertical-align:top;width:172px;
+  border-bottom:1px solid var(--line);background:#FBFDFD;
+}
+.tbl th:nth-child(2){width:24%}
+.tbl th:nth-child(3){width:15%}
+.tbl th:nth-child(4){width:auto}
+.tbl tbody td{
+  padding:16px 18px;vertical-align:top;color:#33505A;line-height:1.66;
+  border-bottom:1px solid var(--line);
+}
+.tbl tbody tr:last-child th,.tbl tbody tr:last-child td{border-bottom:0}
+.tbl tbody td b{color:var(--ink);font-weight:700}
+.tbl .mini{font-family:var(--font-mono);font-size:11.5px;color:var(--acc-deep);font-weight:700}
+.tbl-foot{padding:14px 20px;background:var(--surface-2);font-size:12.4px;color:#3F5A64;border-top:1px solid var(--line)}
+/* 모바일: 표를 카드형으로 전환 */
+@media (max-width:660px){
+  .tbl-scroll{overflow:visible}
+  table.tbl{min-width:0;display:block}
+  .tbl thead{display:none}
+  .tbl caption{padding:14px 16px 4px;font-size:11.6px;display:block;width:100%;caption-side:top;text-align:left}
+  .tbl tbody{display:block}
+  .tbl tbody tr{display:block;padding:16px;border-bottom:1px solid var(--line)}
+  .tbl tbody tr:last-child{border-bottom:0}
+  .tbl tbody th{
+    display:block;width:auto!important;padding:0 0 10px;border:0;background:transparent;
+    font-size:15.5px;letter-spacing:-.03em;
+  }
+  .tbl tbody td{display:block;padding:0 0 9px;border:0;font-size:13.2px;line-height:1.62}
+  .tbl tbody td:last-child{padding-bottom:0}
+  .tbl tbody td::before{
+    content:attr(data-label);display:block;font-family:var(--font-sans);
+    font-size:10.4px;letter-spacing:.02em;font-weight:700;color:var(--acc-deep);margin-bottom:4px;
+  }
+  .tbl-foot{font-size:12px}
+}
+
+/* ===================== 절차 ===================== */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:6px;position:relative}
+.step{position:relative;padding:0 clamp(10px,1.3vw,20px)}
+.step::before{
+  content:"";position:absolute;left:0;right:0;top:19px;height:1px;
+  background:repeating-linear-gradient(90deg,var(--line-2) 0 6px,transparent 6px 12px);
+}
+.step:first-child::before{left:50%}
+.step:last-child::before{right:50%}
+.step__dot{
+  position:relative;z-index:2;width:38px;height:38px;border-radius:50%;
+  display:grid;place-items:center;background:#fff;border:1.5px solid var(--acc-line);
+  color:var(--acc-deep);font-family:var(--font-mono);font-size:12px;font-weight:700;
+  margin-bottom:16px;
+}
+.step.is-last .step__dot{background:var(--ink);border-color:var(--ink);color:var(--acc-bright)}
+.step h3{font-size:14.6px;letter-spacing:-.03em;margin-bottom:7px}
+.step p{font-size:12.8px;line-height:1.66;color:var(--muted)}
+@media (max-width:900px){
+  .steps{grid-template-columns:1fr;gap:0}
+  .step{padding:0 0 26px 56px}
+  .step::before{left:19px;right:auto;top:0;bottom:0;width:1px;height:auto;
+    background:repeating-linear-gradient(180deg,var(--line-2) 0 6px,transparent 6px 12px)}
+  .step:first-child::before{left:19px;top:19px}
+  .step:last-child::before{right:auto;bottom:calc(100% - 19px)}
+  .step:last-child{padding-bottom:0}
+  .step__dot{position:absolute;left:0;top:0;margin:0}
+}
+
+/* ===================== 사례 ===================== */
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.5vw,18px)}
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,2vw,26px);
+  display:flex;flex-direction:column;gap:12px;box-shadow:var(--shadow-s);
+  transition:border-color .3s,transform .3s,box-shadow .3s;
+}
+.case:hover{border-color:var(--acc-line);transform:translateY(-3px);box-shadow:var(--shadow)}
+.case__tag{
+  align-self:flex-start;font-family:var(--font-mono);font-size:10.4px;font-weight:700;letter-spacing:.06em;
+  padding:4px 9px;border-radius:5px;background:var(--ink);color:var(--acc-bright);
+}
+.case__q{font-size:13.9px;line-height:1.66;color:#20404A;font-weight:600}
+.case__a{font-size:13.2px;line-height:1.7;color:var(--muted);padding-top:12px;border-top:1px dashed var(--line)}
+.case__a b{color:var(--acc-deep);font-weight:700;font-size:11px;font-family:var(--font-mono);letter-spacing:.06em;display:block;margin-bottom:4px}
+@media (max-width:960px){.cases{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.cases{grid-template-columns:1fr}}
+.disclaim{
+  margin-top:20px;font-size:12.2px;line-height:1.7;color:var(--muted);
+  padding:14px 16px;border-left:2px solid var(--acc-line);background:rgba(0,169,143,.05);border-radius:0 8px 8px 0;
+}
+
+/* ===================== 대표 세무사 ===================== */
+.about{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(26px,4vw,56px);align-items:start}
+.who{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-l);padding:clamp(24px,2.6vw,34px);
+  box-shadow:var(--shadow-s);
+}
+.who__avatar{
+  width:74px;height:74px;border-radius:20px;display:grid;place-items:center;
+  background:linear-gradient(150deg,var(--ink) 0%,var(--ink-3) 100%);
+  color:var(--acc-bright);font-size:25px;font-weight:800;letter-spacing:-.05em;
+  box-shadow:0 14px 26px -18px rgba(7,26,34,.9);margin-bottom:18px;
+}
+.who h3{font-size:22px;letter-spacing:-.04em}
+.who__role{font-size:13px;color:var(--acc-deep);font-weight:700;margin-top:6px;letter-spacing:.01em}
+.who__lic{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 20px}
+.who__lic span{
+  font-size:12px;font-weight:700;padding:6px 11px;border-radius:7px;
+  background:var(--surface-2);color:#25454F;border:1px solid var(--line);
+}
+.who__cont{display:grid;gap:8px;padding-top:18px;border-top:1px solid var(--line)}
+.who__cont a,.who__cont div{display:flex;align-items:center;gap:9px;font-size:13.4px;color:#2E4B55;font-weight:600}
+.who__cont svg{width:15px;height:15px;color:var(--acc);flex:none}
+.honors h3{font-size:15px;letter-spacing:.02em;color:var(--muted);font-weight:700;font-family:var(--font-mono);text-transform:uppercase;margin-bottom:16px}
+.honors ol{display:grid;gap:0}
+.honors li{
+  display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:baseline;
+  padding:12px 0;border-bottom:1px solid var(--line);font-size:14px;color:#20404A;
+}
+.honors li:last-child{border-bottom:0}
+.honors li span{
+  font-family:var(--font-mono);font-size:10.6px;font-weight:700;letter-spacing:.06em;
+  color:var(--acc-deep);white-space:nowrap;
+}
+.honors li b{font-weight:600}
+.ab-note{margin-top:18px;font-size:12.2px;color:var(--muted);line-height:1.7}
+@media (max-width:880px){.about{grid-template-columns:1fr}}
+
+/* ===================== FAQ ===================== */
+.faq{display:grid;gap:10px;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:11px;
+  transition:border-color .25s,box-shadow .25s;
+}
+.faq details[open]{border-color:var(--acc-line);box-shadow:var(--shadow-s)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:19px 54px 19px 20px;position:relative;
+  font-size:14.6px;font-weight:700;color:var(--ink);line-height:1.55;letter-spacing:-.02em;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"";position:absolute;right:20px;top:50%;width:10px;height:10px;
+  border-right:2px solid var(--acc-deep);border-bottom:2px solid var(--acc-deep);
+  transform:translateY(-70%) rotate(45deg);transition:transform .25s ease;
+}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq .ans{padding:0 20px 20px;font-size:13.8px;line-height:1.78;color:#3F5A64}
+.faq .ans b{color:var(--ink);font-weight:700}
+.faq .ans ul{margin-top:8px;display:grid;gap:5px}
+.faq .ans ul li{position:relative;padding-left:14px}
+.faq .ans ul li::before{content:"·";position:absolute;left:3px;color:var(--acc);font-weight:800}
+
+/* ===================== 상담 폼 ===================== */
+.form-sec{background:var(--ink);color:#E8F3F1;position:relative;overflow:hidden}
+.form-sec::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.4;
+  background:radial-gradient(700px 420px at 88% 8%,rgba(56,224,190,.22),transparent 62%);
+}
+.form-grid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(28px,4vw,54px);align-items:start}
+.form-copy h2{color:#fff;font-size:clamp(26px,3.2vw,38px);line-height:1.24;margin:14px 0 18px}
+.form-copy p{color:rgba(226,240,238,.78);font-size:14.6px;line-height:1.8}
+.form-copy .mini-list{margin-top:26px;display:grid;gap:11px}
+.form-copy .mini-list div{display:flex;gap:10px;font-size:13.6px;color:rgba(226,240,238,.85)}
+.form-copy .mini-list svg{width:16px;height:16px;flex:none;color:var(--acc-bright);margin-top:3px}
+.form-copy .contact-now{
+  margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);
+  display:grid;gap:6px;font-size:13.6px;
+}
+.form-copy .contact-now a{color:#fff;font-weight:700;font-size:16px;letter-spacing:-.02em}
+.form-copy .contact-now a:hover{color:var(--acc-bright)}
+.form-copy .contact-now small{color:rgba(226,240,238,.6);font-size:12px}
+.form-copy .cred{display:flex;flex-wrap:wrap;gap:7px;margin-top:24px}
+.form-copy .cred span{
+  font-size:11.6px;font-weight:600;color:rgba(226,240,238,.8);
+  border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 11px;
+}
+
+.form-card{
+  background:#fff;border-radius:var(--r-l);padding:clamp(22px,2.6vw,34px);
+  box-shadow:var(--shadow-l);color:var(--text);
+}
+.form-card__top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.form-card__top strong{font-size:16px;font-weight:800;letter-spacing:-.03em}
+.form-card__top span{font-family:var(--font-mono);font-size:10.4px;color:var(--muted);letter-spacing:.08em}
+.field{margin-bottom:15px}
+.field > label,.field .flabel{display:block;font-size:12.4px;font-weight:700;color:#2A464F;margin-bottom:7px;letter-spacing:.005em}
+.field .req{color:var(--acc-deep);margin-left:3px}
+.field input[type=text],.field input[type=tel],.field input[type=email],.field textarea,.field select{
+  width:100%;padding:12px 14px;border:1px solid var(--line-2);border-radius:9px;
+  font-family:inherit;font-size:14px;color:var(--text);background:#FCFEFE;
+  transition:border-color .2s,box-shadow .2s,background .2s;
+}
+.field input::placeholder,.field textarea::placeholder{color:#9AADB4}
+.field input:focus,.field textarea:focus,.field select:focus{
+  outline:none;border-color:var(--acc);background:#fff;box-shadow:0 0 0 3px rgba(0,169,143,.13);
+}
+.field textarea{min-height:96px;resize:vertical;line-height:1.65}
+.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23546C76' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center;padding-right:36px;cursor:pointer}
+.field.is-bad input,.field.is-bad textarea,.field.is-bad select{border-color:#D2503A;background:#FFF9F8}
+.err{display:none;font-size:11.8px;color:#C2452F;margin-top:6px;font-weight:600}
+.field.is-bad .err{display:block}
+
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{position:relative;display:inline-flex}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{
+  display:inline-block;padding:8px 13px;border-radius:8px;border:1px solid var(--line-2);
+  font-size:12.6px;font-weight:600;color:#2E4B55;cursor:pointer;background:#fff;
+  transition:all .18s ease;
+}
+.chip input:checked + span{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip input:focus-visible + span{outline:2px solid var(--acc);outline-offset:2px}
+.chip span:hover{border-color:var(--acc)}
+
+.consent{
+  display:flex;gap:10px;align-items:flex-start;margin:6px 0 18px;
+  font-size:12.4px;line-height:1.6;color:#3F5A64;
+}
+.consent input{margin-top:3px;width:16px;height:16px;accent-color:var(--acc-deep);flex:none}
+.consent.is-bad{color:#C2452F}
+.consent a{text-decoration:underline;text-underline-offset:2px}
+.form-actions{display:grid;gap:10px}
+.form-actions .btn{width:100%;padding:16px}
+.form-fine{font-size:11.6px;color:var(--muted);line-height:1.6;text-align:center}
+
+/* 접수 완료 / 실패 패널 */
+.panel{display:none;text-align:center;padding:18px 4px 4px}
+.panel[hidden]{display:none}
+.panel:not([hidden]){display:block}
+.panel__ic{
+  width:62px;height:62px;border-radius:50%;display:grid;place-items:center;margin:0 auto 18px;
+  background:var(--acc-soft);color:var(--acc-deep);
+}
+.panel h3{font-size:20px;margin-bottom:10px;letter-spacing:-.04em}
+.panel p{font-size:13.8px;color:#3F5A64;line-height:1.72;max-width:38ch;margin:0 auto}
+.panel .again{margin-top:20px;font-size:12.8px;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer;background:none;border:0}
+.form-fail{
+  display:none;margin-top:14px;padding:13px 15px;border-radius:9px;
+  background:#FFF6F4;border:1px solid #F3CFC8;font-size:12.8px;color:#8E3A28;line-height:1.65;
+}
+.form-fail:not([hidden]){display:block}
+.form-fail a{text-decoration:underline;font-weight:700}
+@media (max-width:880px){.form-grid{grid-template-columns:1fr}}
+
+/* ===================== 방문/연락 ===================== */
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,3vw,44px);align-items:stretch}
+.visit__info{display:grid;gap:0;align-content:start}
+.vinfo{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.vinfo:first-child{border-top:1px solid var(--line)}
+.vinfo dt{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;color:var(--acc-deep);font-weight:700;padding-top:3px}
+.vinfo dd{margin:0;font-size:14.2px;color:#20404A;line-height:1.6}
+.vinfo dd b{font-weight:700;color:var(--ink)}
+.vinfo dd small{display:block;font-size:12.4px;color:var(--muted);margin-top:4px}
+.visit__map{
+  border-radius:var(--r-l);border:1px solid var(--line);overflow:hidden;
+  background:linear-gradient(160deg,#E9F4F1 0%,#F6FBFA 100%);
+  position:relative;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;
+  padding:clamp(20px,2.4vw,30px);box-shadow:var(--shadow-s);
+}
+.visit__map::before{
+  content:"";position:absolute;inset:0;opacity:.55;
+  background-image:linear-gradient(to right,rgba(7,26,34,.07) 1px,transparent 1px),linear-gradient(to bottom,rgba(7,26,34,.07) 1px,transparent 1px);
+  background-size:34px 34px;
+}
+.visit__pin{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);text-align:center;z-index:2}
+.visit__pin i{
+  display:block;width:16px;height:16px;border-radius:50%;background:var(--acc);margin:0 auto 10px;
+  box-shadow:0 0 0 8px rgba(0,169,143,.18),0 0 0 18px rgba(0,169,143,.08);
+}
+.visit__pin span{font-size:11.6px;font-weight:700;color:var(--acc-deep);background:#fff;padding:5px 10px;border-radius:999px;box-shadow:var(--shadow-s);white-space:nowrap}
+.visit__links{position:relative;z-index:2;display:flex;gap:9px;flex-wrap:wrap}
+.visit__links a{
+  background:#fff;border:1px solid var(--line-2);border-radius:999px;padding:10px 16px;
+  font-size:12.8px;font-weight:700;color:var(--ink);transition:all .2s;
+}
+.visit__links a:hover{border-color:var(--acc);color:var(--acc-deep);transform:translateY(-2px)}
+@media (max-width:820px){.visit{grid-template-columns:1fr}.vinfo{grid-template-columns:80px 1fr}}
+
+/* ===================== FOOTER ===================== */
+.foot{background:#051319;color:rgba(226,240,238,.62);padding:clamp(38px,4vw,56px) 0 30px;font-size:12.6px;line-height:1.75}
+.foot__top{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;align-items:flex-start;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot__brand{max-width:330px}
+.foot__brand .logo__txt b{color:#fff}
+.foot__brand .logo__txt span{color:rgba(226,240,238,.45)}
+.foot__brand p{margin-top:14px;font-size:12.4px;color:rgba(226,240,238,.55);line-height:1.7}
+.foot__cols{display:flex;gap:clamp(24px,4vw,60px);flex-wrap:wrap}
+.foot__col h4{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc-bright);font-family:var(--font-mono);margin-bottom:10px;opacity:.85}
+.foot__col a,.foot__col p{display:block;font-size:12.8px;color:rgba(226,240,238,.68);margin-bottom:6px}
+.foot__col a:hover{color:#fff}
+.foot address{font-style:normal}
+.legal{margin-top:24px;display:grid;gap:8px;font-size:11.6px;color:rgba(226,240,238,.52);line-height:1.72}
+.legal p{max-width:96ch}
+.foot__bottom{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;font-size:11.6px;color:rgba(226,240,238,.4)}
+.foot__bottom .mono{font-size:10.6px;letter-spacing:.08em}
+
+/* 플로팅 상담 바 (모바일) */
+.fab{
+  position:fixed;left:12px;right:12px;bottom:12px;z-index:80;display:none;
+  gap:8px;background:rgba(7,26,34,.94);backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:8px;
+  box-shadow:0 18px 40px -20px rgba(0,0,0,.7);
+}
+.fab a{
+  flex:1;text-align:center;padding:12px 8px;border-radius:10px;font-size:13.4px;font-weight:700;
+}
+.fab a:first-child{background:rgba(255,255,255,.1);color:#fff}
+.fab a:last-child{background:var(--acc);color:#04201B}
+.fab{transition:transform .3s ease,opacity .3s ease}
+.fab.is-off{transform:translateY(140%);opacity:0;pointer-events:none}
+@media (max-width:760px){
+  .fab{display:flex}
+  body{padding-bottom:74px}
+}
+
+/* 등장 애니메이션 */
+.rv{opacity:0;transform:translateY(16px)}
+.rv.in{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none}
+  *{animation:none!important;transition:none!important}
+}
+
+/* 인쇄 */
+@media print{
+  .head,.fab,.form-sec,.hero::after{display:none}
+  body{background:#fff}
+  .dark,.form-sec{background:#fff!important;color:#000!important}
+  .dark h2,.dark h3{color:#000!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<!-- ============================ HEADER ============================ -->
+<header class="head" id="head">
+  <div class="wrap head__in">
+    <a class="logo" href="#top" aria-label="남택스컨설팅 · 온라인판매 해외직판 허브 홈">
+      <svg class="logo__mark" viewBox="0 0 64 64" role="img" aria-label="남택스컨설팅 로고 마크">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#0B2530"/><stop offset="1" stop-color="#007C69"/>
+          </linearGradient>
+        </defs>
+        <rect width="64" height="64" fill="url(#lg)"/>
+        <path d="M14 46V18h7l11 15V18h7v28h-7L21 31v15z" fill="#FFFFFF"/>
+        <circle cx="48" cy="22" r="4.2" fill="#38E0BE"/>
+        <path d="M12 50h40" stroke="#38E0BE" stroke-width="2.4" stroke-linecap="round" opacity=".7"/>
+      </svg>
+      <span class="logo__txt">
+        <b>남택스컨설팅</b>
+        <span>ONLINE &amp; GLOBAL COMMERCE TAX</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#why">왜 다른가</a>
+      <a href="#works">업무 분야</a>
+      <a href="#structure">과세 구분</a>
+      <a href="#cases">상담 사례</a>
+      <a href="#who">대표 세무사</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="head__cta">
+      <a class="head__tel" href="tel:0269523198"><span>사무실</span>02-6952-3198</a>
+      <a class="btn btn--primary btn--sm" href="#consult">상담 신청</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- ============================ HERO ============================ -->
+<section class="hero" id="top">
+  <div class="wrap hero__in">
+    <div class="hero__copy">
+      <p class="eyebrow">세무사 · 경영지도사 · 온라인해외직판협회 위원</p>
+      <h1>스마트스토어·쿠팡·해외직판의<br>매출과 정산, 세금을<br><em>한 장부</em>로.</h1>
+      <p class="hero__sub">
+        플랫폼이 수수료를 떼고 입금하는 구조, 통장에는 잡히지 않는 광고비, 해외로 나간 재화의 영세율과 증빙까지.
+        온라인 판매 사업자의 신고는 일반 사업자와 다른 지점이 있습니다. 그 지점을 확인하고 장부에 반영합니다.
+      </p>
+      <div class="hero__btns">
+        <a class="btn btn--primary" href="#consult">
+          상담 신청
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--line" href="tel:0269523198">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6.5 6.5L17 13l4 1.5v3A2.5 2.5 0 0 1 18.5 20C10.9 19.6 4.4 13.1 4 5.5A2.5 2.5 0 0 1 6.5 3z"/></svg>
+          02-6952-3198
+        </a>
+      </div>
+      <div class="hero__facts">
+        <span class="fact"><i></i>부가세 영세율·수출실적명세서</span>
+        <span class="fact"><i></i>플랫폼·PG·페이팔 정산 대사</span>
+        <span class="fact fact--warm"><i></i>구매대행 순액 vs 사입·위탁 구분</span>
+      </div>
+    </div>
+
+    <!-- 정산 대사 예시 카드 -->
+    <div class="dash" aria-label="월 정산 대사표 예시 화면">
+      <div class="dash__bar">
+        <span class="dash__dots"><span></span><span></span><span></span></span>
+        <span>MONTHLY RECONCILIATION<span class="hide-sm"> / 예시 화면</span></span>
+        <b>1기 확정신고</b>
+      </div>
+      <div class="dash__body">
+        <div class="dash__title">
+          <strong>정산서 · 통장 · 증빙 대조</strong>
+          <span>2026-11 마감</span>
+        </div>
+        <div class="dash__cols">
+          <span>항목</span><span>금액</span><span>상태</span>
+        </div>
+        <div class="dash__row">
+          <div class="dash__name">스마트스토어 정산<small>판매·수수료·반품 분리</small></div>
+          <div class="dash__amt">42,180,400<small>원</small></div>
+          <span class="st st--ok">대조 완료</span>
+        </div>
+        <div class="dash__row">
+          <div class="dash__name">쿠팡 그로스 정산<small>판매수수료 차감 후 입금</small></div>
+          <div class="dash__amt">28,940,300<small>원</small></div>
+          <span class="st st--ok">대조 완료</span>
+        </div>
+        <div class="dash__row">
+          <div class="dash__name">해외 정산 (PayPal)<small>환율·수수료·보류금</small></div>
+          <div class="dash__amt">USD 8,412<small>영세율 대상</small></div>
+          <span class="st st--chk">증빙 확인</span>
+        </div>
+        <div class="dash__row">
+          <div class="dash__name">수출실적명세서<small>외화입금증명과 연결</small></div>
+          <div class="dash__amt">7 건<small>첨부서류</small></div>
+          <span class="st st--chk">발급 확인</span>
+        </div>
+      </div>
+      <div class="dash__foot">
+        <p>플랫폼 입금액과 장부 매출의 차이 <b>0원</b><br>남은 확인 항목 <b>2건</b></p>
+        <div class="dash__seal" aria-hidden="true"><span>남택스<br>대사표</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 채널 밴드 ============================ -->
+<div class="band">
+  <div class="wrap band__in">
+    <span class="band__label">다루는 채널</span>
+    <div class="band__list">
+      <span class="hl">스마트스토어</span>
+      <span class="hl">쿠팡</span>
+      <span>11번가</span><span>지마켓·옥션</span>
+      <span>자사몰 (카페24·쇼피파이)</span>
+      <span>아마존</span><span>쇼피</span><span>큐텐</span><span>라쿠텐</span>
+      <span>페이팔·스트라이프</span>
+      <span>구매대행·역직구</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================ 왜 다른가 ============================ -->
+<section class="sec dark" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-num">01 / WHY</p>
+      <h2 class="h2">온라인 판매 세무는<br>매출 총액에서 시작하지 않습니다</h2>
+      <p class="lead">
+        같은 1억 원의 매출이라도, 플랫폼 수수료를 떼고 들어왔는지·해외로 나간 재화인지·대행 수수료인지에 따라
+        신고서에 적히는 값과 증빙이 달라집니다. 먼저 거래 구조를 확인하는 이유입니다.
+      </p>
+    </div>
+    <div class="probs">
+      <article class="prob">
+        <p class="prob__n">01</p>
+        <h3>입금액과 매출이<br>같지 않습니다</h3>
+        <p>플랫폼은 판매수수료·쿠폰·반품을 차감한 뒤 정산합니다. 통장에 찍힌 금액을 그대로 매출로 적으면 신고가 어긋납니다.</p>
+        <span class="prob__tag">정산 구조</span>
+      </article>
+      <article class="prob">
+        <p class="prob__n">02</p>
+        <h3>비용이 매출에서<br>이미 빠져 있습니다</h3>
+        <p>판매수수료, 배송·풀필먼트비, 메타·네이버 광고비. 정산서에 차감된 항목을 경비로 세워야 과세표준이 맞습니다.</p>
+        <span class="prob__tag">경비 증빙</span>
+      </article>
+      <article class="prob">
+        <p class="prob__n">03</p>
+        <h3>해외 판매에는<br>증빙이 따라붙습니다</h3>
+        <p>영세율은 “수출했다”는 사실만으로 적용되지 않습니다. 수출실적명세서, 외화 입금 증명 같은 첨부서류가 함께 있어야 합니다.</p>
+        <span class="prob__tag">영세율</span>
+      </article>
+      <article class="prob">
+        <p class="prob__n">04</p>
+        <h3>거래 형태에 따라<br>과세가 다릅니다</h3>
+        <p>구매대행(대행 수수료), 사입(재화 매출), 위탁판매는 매출로 잡는 금액이 다릅니다. 섞여 있으면 추징 위험이 생깁니다.</p>
+        <span class="prob__tag">과세 구분</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 업무 분야 ============================ -->
+<section class="sec" id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-num">02 / SCOPE OF WORK</p>
+      <h2 class="h2">업무 범위</h2>
+      <p class="lead">상담에서 확인하는 순서대로 정리했습니다. 각 항목은 개별 사업의 계약·정산 방식에 따라 적용 범위가 달라지므로, 착수 전에 확인하고 서면으로 안내합니다.</p>
+    </div>
+
+    <div class="works">
+      <article class="work rv">
+        <div class="work__top">
+          <div class="work__num">01</div>
+          <div>
+            <h3>수출 영세율과 증빙 관리</h3>
+            <span class="work__sub">ZERO-RATE / EXPORT EVIDENCE</span>
+          </div>
+        </div>
+        <ul class="work__list">
+          <li>거래 형태별 영세율 적용 요건 확인 — <b>직수출·간접수출·내국신용장</b> 등 어느 유형인지 먼저 구분</li>
+          <li>수출실적명세서 발급·검토와 <b>외화 입금 내역 대사</b>(입금 시점·환율·수수료)</li>
+          <li>영세율 첨부서류 요건 점검, 신고서 작성과 신고</li>
+          <li>영세율 적용이 어려운 거래는 그 사유를 정리해 과세 매출로 처리</li>
+        </ul>
+        <p class="work__note"><b>확인:</b> 결제대행(PG)·플랫폼을 거친 대금은 “수출자”가 누구로 표시되는지에 따라 증빙 요건이 달라집니다.</p>
+      </article>
+
+      <article class="work rv">
+        <div class="work__top">
+          <div class="work__num">02</div>
+          <div>
+            <h3>플랫폼·PG 정산 대사</h3>
+            <span class="work__sub">SETTLEMENT RECONCILIATION</span>
+          </div>
+        </div>
+        <ul class="work__list">
+          <li>스마트스토어·쿠팡 등 <b>정산내역서를 판매·수수료·반품·쿠폰으로 분해</b></li>
+          <li>PG·간편결제 입금 내역과 주문 데이터 대조, 정산 주기 차이 정리</li>
+          <li>페이팔·스트라이프 등 해외 정산의 <b>환율·수수료·보류금</b> 처리</li>
+          <li>월별 대사표를 남겨 신고 때마다 같은 기준으로 확인</li>
+        </ul>
+        <p class="work__note"><b>확인:</b> 여러 스토어·여러 사업자로 나뉜 경우 계정별 매출 합산 기준을 먼저 정합니다.</p>
+      </article>
+
+      <article class="work rv">
+        <div class="work__top">
+          <div class="work__num">03</div>
+          <div>
+            <h3>수수료·광고비·물류비 경비 처리</h3>
+            <span class="work__sub">COST &amp; EVIDENCE</span>
+          </div>
+        </div>
+        <ul class="work__list">
+          <li>플랫폼 판매수수료, 메타·네이버 등 <b>광고비</b>, 풀필먼트·배송비의 경비 인식</li>
+          <li>세금계산서·카드·현금영수증이 없는 해외 결제의 <b>증빙 보완 방법</b> 정리</li>
+          <li>재고·원가와 매출원가의 연결, 사입·위탁 재고의 구분</li>
+          <li>부가세 매입세액 공제 가능·불가 항목 구분</li>
+        </ul>
+        <p class="work__note"><b>확인:</b> 광고비를 개인 카드로 결제한 경우, 사업 관련성과 증빙을 함께 정리해야 합니다.</p>
+      </article>
+
+      <article class="work rv">
+        <div class="work__top">
+          <div class="work__num">04</div>
+          <div>
+            <h3>판매 구조(과세 구분) 정리</h3>
+            <span class="work__sub">BUSINESS MODEL REVIEW</span>
+          </div>
+        </div>
+        <ul class="work__list">
+          <li>구매대행에서 <b>대행 수수료(순액)</b>와 <b>상품 매출(총액)</b> 중 무엇인지 판단 기준 정리</li>
+          <li>사입·위탁·특약매입이 섞인 경우 거래별 매출·매입 인식 분리</li>
+          <li>해외 구매대행 과세표준 계산 특례의 <b>적용 요건 충족 여부</b> 검토</li>
+          <li>사업자 형태(간이·일반·법인) 전환 시점과 유불리 비교</li>
+        </ul>
+        <p class="work__note"><b>확인:</b> 같은 셀러라도 상품권·면세 상품·중고 거래가 섞여 있으면 과세가 달라집니다.</p>
+      </article>
+
+      <article class="work rv work--wide">
+        <div class="work__top">
+          <div class="work__num">05</div>
+          <div>
+            <h3>일본·해외직판 진출 구조와 기장·신고</h3>
+            <span class="work__sub">GLOBAL EXPANSION &amp; BOOKKEEPING</span>
+          </div>
+        </div>
+        <div class="work__split">
+          <ul class="work__list">
+            <li>일본·아마존·쇼피 등 <b>판매 개시 시점의 사업자 형태·부가세 등록</b> 검토</li>
+            <li>해외 물류·반품·환불 처리의 회계 기준 정리</li>
+            <li>협회·파트너사와의 계약 구조에서 발생하는 <b>세무 이슈 검토</b></li>
+          </ul>
+          <ul class="work__list">
+            <li>부가세(영세율 포함)·종합소득세·법인세·원천세 신고</li>
+            <li>매월 장부 마감과 <b>신고 전 예상 세액 안내</b></li>
+            <li>세무조사·사후검증 대응 자료 준비</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 과세 구분 표 ============================ -->
+<section class="sec sec--tight" id="structure">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-num">03 / STRUCTURE</p>
+      <h2 class="h2">판매 구조별 과세 구분</h2>
+      <p class="lead">상담에서 가장 자주 확인하는 구분입니다. 내 사업이 어느 줄에 해당하는지 먼저 맞춰 보세요. 계약·정산 방식에 따라 판단이 달라지므로 최종 적용은 확인이 필요합니다.</p>
+    </div>
+
+    <div class="tbl-wrap rv">
+      <div class="tbl-scroll">
+        <table class="tbl">
+          <caption>아래는 일반적인 구분 예시이며, 개별 거래의 계약서·정산 구조에 따라 달라질 수 있습니다.</caption>
+          <thead>
+            <tr>
+              <th scope="col">거래 형태</th>
+              <th scope="col">매출로 잡는 금액</th>
+              <th scope="col">부가세</th>
+              <th scope="col">확인·증빙 포인트</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">구매대행<br><span class="mini">대행 수수료</span></th>
+              <td data-label="매출로 잡는 금액">실제 판매가에서 매입가를 뺀 <b>대행 수수료</b></td>
+              <td data-label="부가세">용역 공급, 과세</td>
+              <td data-label="확인·증빙 포인트">주문·결제·배송 소명자료. 특례 적용 요건은 별도 검토</td>
+            </tr>
+            <tr>
+              <th scope="row">사입 판매<br><span class="mini">재화 매출</span></th>
+              <td data-label="매출로 잡는 금액">판매금액 <b>전액</b></td>
+              <td data-label="부가세">과세 (수출은 영세율)</td>
+              <td data-label="확인·증빙 포인트">매입세금계산서, 수입신고필증, 재고 실사</td>
+            </tr>
+            <tr>
+              <th scope="row">위탁판매<br><span class="mini">특약매입</span></th>
+              <td data-label="매출로 잡는 금액">판매금액 전액 매출 + 매입 동시 인식</td>
+              <td data-label="부가세">재화 공급, 과세</td>
+              <td data-label="확인·증빙 포인트">위탁 거래 명세, 정산 방식 확인</td>
+            </tr>
+            <tr>
+              <th scope="row">해외직판<br><span class="mini">직수출</span></th>
+              <td data-label="매출로 잡는 금액">수출금액</td>
+              <td data-label="부가세">영세율</td>
+              <td data-label="확인·증빙 포인트">수출실적명세서, 외화입금증명, 선적·운송 서류</td>
+            </tr>
+            <tr>
+              <th scope="row">자사몰<br><span class="mini">자체 결제</span></th>
+              <td data-label="매출로 잡는 금액">주문금액 (PG 정산 전)</td>
+              <td data-label="부가세">과세</td>
+              <td data-label="확인·증빙 포인트">PG 정산서와 취소·환불 내역, 배송비 처리</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tbl-foot">같은 셀러 안에서 구매대행과 사입이 섞여 있으면, 매출을 어떻게 나눠 적었는지가 사후검증에서 가장 먼저 확인되는 지점입니다. 상담 시 정산서와 계약 구조를 함께 봅니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 절차 ============================ -->
+<section class="sec sec--tight" id="process">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-num">04 / PROCESS</p>
+      <h2 class="h2">진행 절차</h2>
+    </div>
+    <div class="steps">
+      <article class="step rv">
+        <div class="step__dot">01</div>
+        <h3>상담 접수</h3>
+        <p>전화·이메일·아래 신청서로 연락 주시면 현황을 먼저 확인합니다. 최초 상담은 무료입니다.</p>
+      </article>
+      <article class="step rv">
+        <div class="step__dot">02</div>
+        <h3>정산·증빙 진단</h3>
+        <p>플랫폼 정산서, 통장 입금, 수출 증빙, 사업자 형태를 확인해 어긋난 지점을 정리합니다.</p>
+      </article>
+      <article class="step rv">
+        <div class="step__dot">03</div>
+        <h3>과세 구분·범위 제안</h3>
+        <p>거래 형태를 어떻게 구분해 신고할지, 필요한 업무와 비용을 서면으로 안내합니다.</p>
+      </article>
+      <article class="step rv">
+        <div class="step__dot">04</div>
+        <h3>업무 수행</h3>
+        <p>장부 마감, 정산 대사표 관리, 부가세·소득세·법인세 신고를 진행합니다.</p>
+      </article>
+      <article class="step rv is-last">
+        <div class="step__dot">05</div>
+        <h3>정기 점검</h3>
+        <p>신고 전 예상 세액과 증빙 누락 항목을 미리 확인해 알려드립니다.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 상담 사례 ============================ -->
+<section class="sec" id="cases">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-num">05 / CASES</p>
+      <h2 class="h2">상담에서 자주 만나는 유형</h2>
+      <p class="lead">온라인 판매·해외직판 상담에서 반복적으로 나오는 질문을 유형별로 정리했습니다.</p>
+    </div>
+    <div class="cases">
+      <article class="case rv">
+        <span class="case__tag">스마트스토어</span>
+        <p class="case__q">스토어를 여러 개 운영하는데, 매출이 제대로 합산되고 있는지 확신이 없습니다.</p>
+        <p class="case__a"><b>HOW</b>계정별 정산자료를 한 장부로 묶고, 기간별로 빠진 매출이 있는지 대조합니다. 차이가 확인되면 수정신고 여부를 함께 판단합니다.</p>
+      </article>
+      <article class="case rv">
+        <span class="case__tag">쿠팡</span>
+        <p class="case__q">정산금과 세금계산서 매출이 매번 달라 신고 때마다 며칠씩 걸립니다.</p>
+        <p class="case__a"><b>HOW</b>정산내역을 판매·수수료·반품·쿠폰으로 분해하는 표준 양식을 만들고, 매월 같은 기준으로 대조합니다.</p>
+      </article>
+      <article class="case rv">
+        <span class="case__tag">해외 구매대행</span>
+        <p class="case__q">구매대행 매출을 총액으로 신고해야 하는지, 수수료만 신고하면 되는지 모르겠습니다.</p>
+        <p class="case__a"><b>HOW</b>계약 형태와 결제·배송 흐름을 확인해 순액인지 총액인지 판단하고, 그 기준에 맞는 소명자료 보관 체계를 세팅합니다.</p>
+      </article>
+      <article class="case rv">
+        <span class="case__tag">수출 영세율</span>
+        <p class="case__q">해외로 나가는 물건인데 영세율을 적용해도 되는지, 증빙은 무엇을 남겨야 하는지 궁금합니다.</p>
+        <p class="case__a"><b>HOW</b>수출 유형을 먼저 구분하고, 수출실적명세서·외화입금증명 등 첨부서류 요건과 실제 보유 서류를 맞춰 봅니다.</p>
+      </article>
+      <article class="case rv">
+        <span class="case__tag">해외 정산</span>
+        <p class="case__q">페이팔로 받은 돈이 환율 때문에 금액이 계속 달라집니다.</p>
+        <p class="case__a"><b>HOW</b>정산 통화·환율 적용 시점·수수료·보류금을 분리해 기록하는 방식을 정하고, 매출과 입금의 차이를 설명할 수 있게 정리합니다.</p>
+      </article>
+      <article class="case rv">
+        <span class="case__tag">사업자 형태</span>
+        <p class="case__q">매출이 늘었는데 개인사업자로 계속 가야 할지 법인으로 바꿔야 할지 모르겠습니다.</p>
+        <p class="case__a"><b>HOW</b>소득 규모·인건비·부가세 구조를 기준으로 개인·법인 세부담을 비교해 전환 시점과 방식을 검토합니다.</p>
+      </article>
+    </div>
+    <p class="disclaim">
+      위 내용은 상담에서 반복적으로 접하는 <b>유형을 정리한 예시</b>이며, 특정 고객의 후기나 실제 처리 결과를 의미하지 않습니다.
+      개별 사안은 계약 구조·증빙·신고 이력에 따라 결과가 달라지므로, 적용 전 확인이 필요합니다.
+    </p>
+  </div>
+</section>
+
+<!-- ============================ 대표 세무사 ============================ -->
+<section class="sec sec--tight" id="who">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-num">06 / WHO</p>
+      <h2 class="h2">대표 세무사</h2>
+    </div>
+    <div class="about">
+      <div class="who rv">
+        <div class="who__avatar" aria-hidden="true">남</div>
+        <h3>세무사 남성옥</h3>
+        <p class="who__role">남택스컨설팅 대표 · 세무사 · 경영지도사</p>
+        <div class="who__lic">
+          <span>세무사</span><span>경영지도사</span><span>가맹거래사</span><span>공인중개사</span>
+          <span style="background:var(--ink);color:#fff;border-color:var(--ink)">온라인해외직판협회 위원</span>
+        </div>
+        <div class="who__cont">
+          <a href="tel:0269523198">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6.5 6.5L17 13l4 1.5v3A2.5 2.5 0 0 1 18.5 20C10.9 19.6 4.4 13.1 4 5.5A2.5 2.5 0 0 1 6.5 3z"/></svg>
+            사무실 02-6952-3198
+          </a>
+          <a href="tel:01035703197">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
+            상담 010-3570-3197
+          </a>
+          <a href="mailto:nam_tax3@naver.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+            nam_tax3@naver.com
+          </a>
+          <div>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            서울 강서구 마곡중앙로 161-8 C동 417·418·419호
+          </div>
+        </div>
+      </div>
+
+      <div class="honors rv">
+        <h3>공적 위촉 · 활동</h3>
+        <ol>
+          <li><span>강서세무서</span><b>영세납세자지원단</b></li>
+          <li><span>강서세무서</span><b>정보공개심의위원</b></li>
+          <li><span>서울특별시</span><b>공정거래지원센터 법률상담관</b></li>
+          <li><span>서울특별시</span><b>마을세무사</b></li>
+          <li><span>경기도시장상권진흥원</span><b>SOS소상공인 전문상담위원</b></li>
+          <li><span>한국세무사회</span><b>국제협력위원</b></li>
+          <li><span>한국세무사회</span><b>중소기업위원회 상임위원</b></li>
+        </ol>
+        <p class="ab-note">
+          위 활동은 해당 기관의 위촉을 근거로 기재했습니다. 공적 상담 창구에서 다룬 소상공인·중소기업 사례 경험을
+          온라인 판매 사업자의 신고 구조 확인에 적용합니다.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FAQ ============================ -->
+<section class="sec sec--tight" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-num">07 / FAQ</p>
+      <h2 class="h2">자주 묻는 질문</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>상담 비용이 있나요?</summary>
+        <div class="ans">
+          최초 상담은 무료입니다. 사업 현황(판매 채널·정산 구조·사업자 형태)을 먼저 확인한 뒤 필요한 업무와 비용을 안내드립니다.
+          상담 후 진행 여부는 자유롭게 결정하시면 되고, 상담만으로 계약이 되지 않습니다.
+        </div>
+      </details>
+      <details>
+        <summary>영세율이나 정산 대사만 따로 상담할 수 있나요?</summary>
+        <div class="ans">
+          가능합니다. 다만 영세율은 증빙과 신고가 연결되어 있어, <b>수출 유형 확인 → 증빙 점검 → 신고서 반영</b> 순서로 범위를 정합니다.
+          기장을 다른 곳에서 하고 계셔도 이 부분만 점검하는 상담이 가능하며, 필요한 자료 목록을 먼저 안내드립니다.
+        </div>
+      </details>
+      <details>
+        <summary>구매대행을 하고 있는데, 신고를 어떻게 해야 할지 모르겠습니다.</summary>
+        <div class="ans">
+          먼저 계약 형태를 확인합니다. 고객에게 물건을 파는 구조인지, 구매를 대행하고 수수료를 받는 구조인지에 따라 매출로 잡는 금액이 달라집니다.
+          <ul>
+            <li>대행 수수료만 매출로 보는 경우(순액) — 주문·결제·배송 소명자료가 필요합니다.</li>
+            <li>상품 판매로 보는 경우(총액) — 매입 증빙과 재고 관리가 함께 필요합니다.</li>
+          </ul>
+          두 구조가 섞여 있으면 거래별로 나눠 정리하는 것이 우선입니다.
+        </div>
+      </details>
+      <details>
+        <summary>해외 플랫폼(아마존·쇼피) 정산은 어떻게 증빙하나요?</summary>
+        <div class="ans">
+          플랫폼이 발행하는 정산 리포트(판매·수수료·환불 내역)를 기준으로 매출과 비용을 나누고, 외화 입금 자료와 연결합니다.
+          영세율을 적용하려면 수출실적명세서 등 첨부서류 요건을 함께 확인해야 하며, 실제 보유 서류를 보고 가능 여부를 판단합니다.
+        </div>
+      </details>
+      <details>
+        <summary>지금 다른 세무사무소를 이용 중인데 옮길 수 있나요?</summary>
+        <div class="ans">
+          가능합니다. 기존 장부·신고 이력의 인수와 인계를 저희가 직접 처리하므로 대표님이 따로 하실 일은 거의 없습니다.
+          진행 중인 신고 일정과 미결 사항을 함께 확인한 뒤 이관 시점을 정합니다.
+        </div>
+      </details>
+      <details>
+        <summary>법인 전환은 언제 검토하는 게 좋은가요?</summary>
+        <div class="ans">
+          매출 규모만으로 정해지지 않습니다. 소득 수준, 인건비, 배당 계획, 부가세 구조, 자금 조달 방식을 함께 놓고 개인·법인 세부담을 비교합니다.
+          전환 시점에 따라 세액과 절차가 달라지므로, 결산 전에 미리 검토하는 편이 좋습니다.
+        </div>
+      </details>
+      <details>
+        <summary>상담 내용이 외부에 공개되나요?</summary>
+        <div class="ans">
+          아닙니다. 상담에서 알게 된 정보는 상담과 업무 수행 목적으로만 사용하며, 세무사로서의 비밀유지 의무를 따릅니다.
+          홈페이지에 게시된 사례는 특정 고객의 사례가 아닌 유형 예시입니다.
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 상담 신청 ============================ -->
+<section class="sec form-sec" id="consult">
+  <div class="wrap form-grid">
+    <div class="form-copy">
+      <p class="eyebrow on-dark">Free Consultation</p>
+      <h2>정산서 한 장이면<br>확인할 수 있습니다</h2>
+      <p>
+        이름과 연락처, 주로 판매하는 채널만 남겨 주세요. 대표 세무사가 직접 확인하고 연락드립니다.
+        상담은 무료이며, 어떤 자료를 준비하면 되는지 먼저 안내드립니다.
+      </p>
+      <div class="mini-list">
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>
+          <span>플랫폼 정산서·통장 입금 내역이 있으면 상담이 빨라집니다.</span>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>
+          <span>수출·해외 정산이 있으면 거래 형태를 알려 주세요.</span>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>
+          <span>영업일 기준으로 회신드립니다. 상담만 받고 진행하지 않으셔도 됩니다.</span>
+        </div>
+      </div>
+      <div class="contact-now">
+        <small>전화 상담</small>
+        <a href="tel:0269523198">02-6952-3198</a>
+        <small>이메일</small>
+        <a href="mailto:nam_tax3@naver.com" style="font-size:14.6px">nam_tax3@naver.com</a>
+        <small>평일 09:00~18:00 (주말·공휴일 휴무)</small>
+      </div>
+      <div class="cred">
+        <span>온라인해외직판협회 위원</span>
+        <span>세무사 · 경영지도사</span>
+        <span>대표 세무사 직접 상담</span>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <div class="form-card__top">
+        <strong>온라인판매·해외직판 상담 신청</strong>
+        <span>SECURE FORM</span>
+      </div>
+
+      <form id="inquiryForm" novalidate>
+        <div class="field" id="f-name">
+          <label for="name">이름 / 상호명 <span class="req">*</span></label>
+          <input type="text" id="name" name="name" autocomplete="organization" placeholder="예) 김셀러 / ○○커머스">
+          <p class="err">이름 또는 상호명을 적어 주세요.</p>
+        </div>
+
+        <div class="field" id="f-contact">
+          <label for="contact">연락처 (전화 또는 이메일) <span class="req">*</span></label>
+          <input type="text" id="contact" name="contact" autocomplete="tel" placeholder="예) 010-0000-0000">
+          <p class="err">연락받으실 전화번호나 이메일을 적어 주세요.</p>
+        </div>
+
+        <div class="field">
+          <span class="flabel">주로 판매하는 채널 <span style="color:var(--muted);font-weight:600">(복수 선택)</span></span>
+          <div class="chips" id="channels">
+            <label class="chip"><input type="checkbox" name="channel" value="스마트스토어"><span>스마트스토어</span></label>
+            <label class="chip"><input type="checkbox" name="channel" value="쿠팡"><span>쿠팡</span></label>
+            <label class="chip"><input type="checkbox" name="channel" value="자사몰(카페24·쇼피파이 등)"><span>자사몰</span></label>
+            <label class="chip"><input type="checkbox" name="channel" value="해외 플랫폼(아마존·쇼피·큐텐·라쿠텐 등)"><span>해외 플랫폼</span></label>
+            <label class="chip"><input type="checkbox" name="channel" value="구매대행·역직구"><span>구매대행·역직구</span></label>
+            <label class="chip"><input type="checkbox" name="channel" value="아직 준비 중"><span>아직 준비 중</span></label>
+          </div>
+        </div>
+
+        <div class="field" id="f-interest">
+          <label for="interest">가장 먼저 확인하고 싶은 항목</label>
+          <select id="interest" name="interest">
+            <option value="">선택해 주세요</option>
+            <option>수출 영세율·수출실적명세서·외화입금증명</option>
+            <option>플랫폼·PG·페이팔 정산 대사</option>
+            <option>플랫폼 수수료·광고비 경비 처리</option>
+            <option>구매대행 순액과세 / 사입·위탁 매출 구분</option>
+            <option>일본 등 해외직판 진출 사업구조</option>
+            <option>부가세·종합소득세 신고 전반</option>
+            <option>기타</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="memo">궁금한 점</label>
+          <textarea id="memo" name="memo" placeholder="예) 쿠팡·스마트스토어를 같이 운영 중인데, 정산금과 매출이 달라 신고 때마다 확인이 필요합니다."></textarea>
+        </div>
+
+        <label class="consent" id="consentBox">
+          <input type="checkbox" id="consent">
+          <span>상담을 위한 <b>개인정보 수집·이용</b>(이름·연락처·문의 내용)에 동의합니다. 수집한 정보는 상담 목적으로만 사용하고, 목적 달성 후 파기합니다. <span class="req">*</span></span>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn--primary" id="submitBtn">
+            <span id="submitLabel">상담 신청서 접수</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <a class="btn btn--line btn--sm" href="mailto:nam_tax3@naver.com?subject=%5B%EC%98%A8%EB%9D%BC%EC%9D%B8%ED%8C%90%EB%A7%A4%C2%B7%ED%95%B4%EC%99%B8%EC%A7%81%ED%8C%90%5D%20%EC%83%81%EB%8B%B4%20%EC%8B%A0%EC%B2%AD" id="mailFallback">메일로 보내기</a>
+          <p class="form-fine">접수된 내용은 남택스컨설팅(nam_tax3@naver.com)으로 전달됩니다.</p>
+        </div>
+
+        <div class="form-fail" id="formFail" hidden>
+          자동 접수에 실패했습니다. <a href="tel:0269523198">02-6952-3198</a> 또는
+          <a href="mailto:nam_tax3@naver.com">nam_tax3@naver.com</a> 으로 연락 주시면 바로 안내드리겠습니다.
+        </div>
+      </form>
+
+      <div class="panel" id="successPanel" hidden>
+        <div class="panel__ic">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>
+        </div>
+        <h3 id="successTitle">상담 신청이 접수되었습니다</h3>
+        <p>남긴 연락처로 대표 세무사가 확인 후 연락드립니다. 급하시면 <b>02-6952-3198</b> 로 전화 주세요.</p>
+        <button type="button" class="again" id="againBtn">내용을 수정해 다시 보내기</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 방문 / 연락 ============================ -->
+<section class="sec sec--tight" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-num">08 / VISIT</p>
+      <h2 class="h2">오시는 길</h2>
+    </div>
+    <div class="visit">
+      <dl class="visit__info">
+        <div class="vinfo">
+          <dt>ADDRESS</dt>
+          <dd><b>서울특별시 강서구 마곡중앙로 161-8<br>두산더랜드파크 C동 417·418·419호</b><small>지번 · 서울 강서구 마곡동 757</small></dd>
+        </div>
+        <div class="vinfo">
+          <dt>SUBWAY</dt>
+          <dd>9호선·공항철도 마곡나루역 2번 출구<small>출구에서 좌측으로 약 160m 직진 후 좌측 건물</small></dd>
+        </div>
+        <div class="vinfo">
+          <dt>TEL</dt>
+          <dd><b>02-6952-3198</b><small>상담 010-3570-3197</small></dd>
+        </div>
+        <div class="vinfo">
+          <dt>MAIL</dt>
+          <dd><b>nam_tax3@naver.com</b></dd>
+        </div>
+        <div class="vinfo">
+          <dt>HOURS</dt>
+          <dd>평일 09:00 ~ 18:00<small>주말·공휴일 휴무 · 방문 전 연락 주시면 자료를 준비해 두겠습니다</small></dd>
+        </div>
+      </dl>
+      <div class="visit__map">
+        <div class="visit__pin"><i></i><span>두산더랜드파크 C동</span></div>
+        <div class="visit__links">
+          <a href="https://map.naver.com/p/search/%EB%82%A8%ED%83%9D%EC%8A%A4%EC%BB%A8%EC%84%A4%ED%8C%85" target="_blank" rel="noopener">네이버 지도로 보기</a>
+          <a href="https://map.kakao.com/link/search/%EB%82%A8%ED%83%9D%EC%8A%A4%EC%BB%A8%EC%84%A4%ED%8C%85" target="_blank" rel="noopener">카카오맵으로 보기</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <div class="foot__brand">
+        <span class="logo" style="gap:10px">
+          <svg class="logo__mark" viewBox="0 0 64 64" role="img" aria-label="남택스컨설팅 로고 마크">
+            <rect width="64" height="64" fill="#0B2530"/>
+            <path d="M14 46V18h7l11 15V18h7v28h-7L21 31v15z" fill="#FFFFFF"/>
+            <circle cx="48" cy="22" r="4.2" fill="#38E0BE"/>
+            <path d="M12 50h40" stroke="#38E0BE" stroke-width="2.4" stroke-linecap="round" opacity=".7"/>
+          </svg>
+          <span class="logo__txt">
+            <b style="font-size:16px">남택스컨설팅</b>
+            <span>NAMTAX CONSULTING</span>
+          </span>
+        </span>
+        <p>온라인 판매·해외직판 사업자를 위한 세무 대리와 경영 자문.<br>세무사 남성옥 · 경영지도사 · 가맹거래사 · 공인중개사</p>
+      </div>
+      <div class="foot__cols">
+        <div class="foot__col">
+          <h4>Contact</h4>
+          <a href="tel:0269523198">02-6952-3198</a>
+          <a href="tel:01035703197">010-3570-3197</a>
+          <a href="mailto:nam_tax3@naver.com">nam_tax3@naver.com</a>
+        </div>
+        <div class="foot__col">
+          <h4>Office</h4>
+          <address>
+            서울특별시 강서구 마곡중앙로 161-8<br>
+            두산더랜드파크 C동 417·418·419호
+          </address>
+          <p style="margin-top:8px">평일 09:00~18:00</p>
+        </div>
+        <div class="foot__col">
+          <h4>Menu</h4>
+          <a href="#works">업무 분야</a>
+          <a href="#structure">과세 구분</a>
+          <a href="#cases">상담 사례</a>
+          <a href="#consult">상담 신청</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="legal">
+      <p>
+        본 페이지의 상담 사례와 표는 일반적인 유형을 정리한 <b>예시</b>이며, 특정 고객의 후기나 처리 결과를 보장하지 않습니다.
+        세무·회계 처리 결과는 개별 사업의 계약 구조, 증빙, 신고 이력에 따라 달라지므로 최종 적용 전 반드시 확인이 필요합니다.
+      </p>
+      <p>
+        본 페이지는 「세무사법」 제12조의7 및 한국세무사회의 광고 관련 규정을 준수하여, 업무 범위와 확인 절차를 중심으로 작성했습니다.
+        절세 효과나 환급액을 보장하는 표현, 다른 사무소와의 비교·최상급 표현은 사용하지 않습니다.
+      </p>
+      <p>
+        개인정보 처리: 상담 신청 시 입력한 이름·연락처·문의 내용은 상담 및 업무 안내 목적으로만 사용하며, 목적 달성 후 지체 없이 파기합니다.
+        동의를 거부하실 수 있으나, 이 경우 온라인 상담 접수가 제한됩니다.
+      </p>
+    </div>
+
+    <div class="foot__bottom">
+      <span>© <span id="year">2026</span> 남택스컨설팅. All rights reserved.</span>
+      <span class="mono">NAM TNC · ONLINE &amp; GLOBAL COMMERCE TAX</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 모바일 플로팅 바 -->
+<div class="fab" role="group" aria-label="빠른 상담">
+  <a href="tel:0269523198">전화 상담</a>
+  <a href="#consult">상담 신청</a>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- 연도 ---------- */
+  var y = document.getElementById('year');
+  if (y) y.textContent = new Date().getFullYear();
+
+  /* ---------- 헤더 그림자 ---------- */
+  var head = document.getElementById('head');
+  function onScroll() {
+    if (window.scrollY > 8) head.classList.add('is-stuck');
+    else head.classList.remove('is-stuck');
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- 등장 애니메이션 ---------- */
+  var rvs = [].slice.call(document.querySelectorAll('.rv'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    rvs.forEach(function (el, i) {
+      el.style.transitionDelay = (Math.min(i % 4, 3) * 60) + 'ms';
+      io.observe(el);
+    });
+  } else {
+    rvs.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ---------- 모바일 하단 바: 상담 폼 화면에서는 가리지 않도록 숨김 ---------- */
+  var fab = document.querySelector('.fab');
+  var consult = document.getElementById('consult');
+  if (fab && consult && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { fab.classList.toggle('is-off', e.isIntersecting); });
+    }, { threshold: 0.12 }).observe(consult);
+  }
+
+  /* ---------- 상담 신청 ---------- */
+  var form = document.getElementById('inquiryForm');
+  var successPanel = document.getElementById('successPanel');
+  var formFail = document.getElementById('formFail');
+  var submitBtn = document.getElementById('submitBtn');
+  var submitLabel = document.getElementById('submitLabel');
+  var sending = false;
+
+  /* Google 설문지 응답 엔드포인트 (온라인판매·해외직판 상담 신청 전용) */
+  var FORM_ENDPOINT = 'https://docs.google.com/forms/d/e/1FAIpQLSeJa5-JOdhUYdcDpa-c3MkbDI4oJU40nsimmCtGHr4cQXptbg/formResponse';
+  var F = {
+    name: 'entry.1174257360',
+    contact: 'entry.772597902',
+    channel: 'entry.668894101',
+    interest: 'entry.702942459',
+    memo: 'entry.723739409'
+  };
+
+  function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
+  function markBad(fieldId, bad) {
+    var f = document.getElementById(fieldId);
+    if (f) f.classList.toggle('is-bad', bad);
+    var inp = f ? f.querySelector('input,textarea,select') : null;
+    if (inp) { if (bad) inp.setAttribute('aria-invalid', 'true'); else inp.removeAttribute('aria-invalid'); }
+  }
+  function clearBad() {
+    ['f-name', 'f-contact', 'f-interest'].forEach(function (id) { markBad(id, false); });
+    document.getElementById('consentBox').classList.remove('is-bad');
+    formFail.hidden = true;
+  }
+
+  function selectedChannels() {
+    return [].slice.call(document.querySelectorAll('#channels input:checked')).map(function (i) { return i.value; });
+  }
+
+  function setSending(on) {
+    sending = on;
+    submitBtn.disabled = on;
+    submitLabel.textContent = on ? '접수 중…' : '상담 신청서 접수';
+  }
+
+  function buildMailto() {
+    var ch = selectedChannels().join(', ');
+    var subject = '[온라인판매·해외직판] 상담 신청 — ' + val('name');
+    var body = [
+      '이름/상호명: ' + val('name'),
+      '연락처: ' + val('contact'),
+      '판매 채널: ' + (ch || '(미선택)'),
+      '확인 희망 항목: ' + (val('interest') || '(미선택)'),
+      '',
+      '문의 내용:',
+      val('memo') || '(없음)',
+      '',
+      '— 남택스컨설팅 온라인판매·해외직판 상담 신청'
+    ].join('\n');
+    return 'mailto:nam_tax3@naver.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  }
+
+  function showSuccess() {
+    form.hidden = true;
+    successPanel.hidden = false;
+    formFail.hidden = true;
+    var card = successPanel.closest('.form-card');
+    if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  document.getElementById('againBtn').addEventListener('click', function () {
+    successPanel.hidden = true;
+    form.hidden = false;
+    form.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (sending) return;
+    clearBad();
+
+    var bad = false;
+    if (!val('name')) { markBad('f-name', true); bad = true; }
+    if (!val('contact')) { markBad('f-contact', true); bad = true; }
+    var consent = document.getElementById('consent');
+    if (!consent.checked) {
+      document.getElementById('consentBox').classList.add('is-bad');
+      bad = true;
+    }
+    if (bad) {
+      var first = form.querySelector('.is-bad');
+      if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+
+    var params = new URLSearchParams();
+    params.append(F.name, val('name'));
+    params.append(F.contact, val('contact'));
+    selectedChannels().forEach(function (c) { params.append(F.channel, c); });
+    if (val('interest')) params.append(F.interest, val('interest'));
+    if (val('memo')) params.append(F.memo, val('memo'));
+
+    setSending(true);
+
+    var settled = false;
+    function done(ok) {
+      if (settled) return;
+      settled = true;
+      setSending(false);
+      if (ok) showSuccess();
+      else {
+        formFail.hidden = false;
+        document.getElementById('mailFallback').setAttribute('href', buildMailto());
+        formFail.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }
+
+    /* no-cors 전송: 응답 본문은 읽지 않는다. 요청이 나가면 성공으로 보고,
+       연결 자체가 실패하면 메일 대안을 안내한다. */
+    var guard = setTimeout(function () { done(true); }, 12000);
+    try {
+      fetch(FORM_ENDPOINT, { method: 'POST', mode: 'no-cors', body: params })
+        .then(function () { clearTimeout(guard); done(true); })
+        .catch(function () { clearTimeout(guard); done(false); });
+    } catch (err) {
+      clearTimeout(guard);
+      done(false);
+    }
+  });
+
+  /* 메일 대안 링크도 입력 내용을 반영 */
+  var fb = document.getElementById('mailFallback');
+  fb.addEventListener('click', function () { fb.setAttribute('href', buildMailto()); });
+  ['name', 'contact', 'memo', 'interest'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) el.addEventListener('change', function () { fb.setAttribute('href', buildMailto()); });
+  });
+})();
+</script>
+</body>
+</html>
