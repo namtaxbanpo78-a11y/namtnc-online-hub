@@ -529,6 +529,10 @@ table.tbl{width:100%;border-collapse:collapse;min-width:760px;font-size:13.6px}
 .faq .ans ul{margin-top:8px;display:grid;gap:5px}
 .faq .ans ul li{position:relative;padding-left:14px}
 .faq .ans ul li::before{content:"·";position:absolute;left:3px;color:var(--acc);font-weight:800}
+/* 화면(FAQ-ITEMS)과 JSON-LD 를 같은 원본에서 만드는 항목 스타일 */
+.faq .faq-a{padding:0 20px 20px;font-size:13.8px;line-height:1.82;color:#3F5A64;word-break:keep-all}
+.faq .faq-a p+p{margin-top:7px}
+.faq .faq-a b{color:var(--ink);font-weight:700}
 
 /* ===================== 상담 폼 ===================== */
 .form-sec{background:var(--ink);color:#E8F3F1;position:relative;overflow:hidden}
@@ -710,6 +714,228 @@ table.tbl{width:100%;border-collapse:collapse;min-width:760px;font-size:13.6px}
   .dark h2,.dark h3{color:#000!important}
 }
 </style>
+<!-- AEO-JSONLD:START -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "AccountingService",
+    "LocalBusiness"
+   ],
+   "@id": "https://namtnc.com/#organization",
+   "name": "남택스컨설팅",
+   "alternateName": [
+    "남성옥세무회계",
+    "남택스컨설팅(NamTax Consulting)",
+    "NAMTAX Consulting"
+   ],
+   "legalName": "남성옥세무회계",
+   "description": "서울 강서구 마곡의 세무사무소. 세무사·가맹거래사·경영지도사·공인중개사 4자격으로 프랜차이즈 본사·가맹점 세무, 가맹계약·정보공개서, 온라인판매·해외직판 정산과 영세율, 상가 임대차와 권리금을 한 창구에서 다룹니다.",
+   "url": "https://namtnc.com/",
+   "telephone": "+82-2-6952-3198",
+   "email": "nam_tax3@naver.com",
+   "taxID": "696-45-00103",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "마곡중앙로 161-8 두산더랜드파크 C동 417, 418, 419호",
+    "addressLocality": "강서구",
+    "addressRegion": "서울특별시",
+    "postalCode": "07788",
+    "addressCountry": "KR"
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+     ],
+     "opens": "09:00",
+     "closes": "18:00"
+    }
+   ],
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "서울특별시"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "서울 강서구"
+    },
+    {
+     "@type": "Country",
+     "name": "대한민국"
+    }
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "상담",
+    "telephone": "+82-2-6952-3198",
+    "email": "nam_tax3@naver.com",
+    "areaServed": "KR",
+    "availableLanguage": [
+     "ko"
+    ]
+   },
+   "founder": {
+    "@id": "https://namtnc.com/#person"
+   },
+   "employee": {
+    "@id": "https://namtnc.com/#person"
+   },
+   "knowsAbout": [
+    "프랜차이즈 세무",
+    "정보공개서 정기변경",
+    "가맹계약 검토",
+    "가맹금과 로열티 부가가치세",
+    "가맹본부 결산",
+    "부가가치세 신고",
+    "종합소득세 신고",
+    "법인세 신고",
+    "기장",
+    "영세율과 수출실적명세서",
+    "해외직판 세무",
+    "온라인쇼핑몰 정산",
+    "구매대행 과세",
+    "상가 임대차와 권리금",
+    "창업 컨설팅",
+    "경영지도"
+   ],
+   "sameAs": [
+    "https://www.instagram.com/namtax__/",
+    "https://www.facebook.com/namtax1",
+    "https://blog.naver.com/nam_tax3",
+    "https://linktr.ee/namtax_",
+    "https://www.growthmate.co.kr/agents/g1a25f53b99a",
+    "https://namtaxfc.com/"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://namtnc.com/#person",
+   "name": "남성옥",
+   "jobTitle": "세무사",
+   "description": "남택스컨설팅(남성옥세무회계) 대표. 세무사·가맹거래사·경영지도사·공인중개사 4자격으로 프랜차이즈 본사·가맹점 세무와 가맹계약, 온라인판매·해외직판 세무, 상가 임대차를 상담합니다.",
+   "hasCredential": [
+    {
+     "@type": "EducationalOccupationalCredential",
+     "credentialCategory": "license",
+     "name": "세무사"
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "credentialCategory": "license",
+     "name": "가맹거래사"
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "credentialCategory": "license",
+     "name": "경영지도사"
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "credentialCategory": "license",
+     "name": "공인중개사"
+    }
+   ],
+   "worksFor": {
+    "@id": "https://namtnc.com/#organization"
+   },
+   "telephone": "+82-2-6952-3198",
+   "email": "nam_tax3@naver.com",
+   "sameAs": [
+    "https://www.instagram.com/namtax__/",
+    "https://www.facebook.com/namtax1",
+    "https://blog.naver.com/nam_tax3",
+    "https://linktr.ee/namtax_",
+    "https://www.growthmate.co.kr/agents/g1a25f53b99a",
+    "https://namtaxfc.com/"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://namtnc.com/#website",
+   "url": "https://namtnc.com/",
+   "name": "남택스컨설팅 온라인판매·해외직판 세무 허브",
+   "description": "온라인쇼핑몰·해외직판 사업자의 정산·영세율·수출 세무 허브",
+   "inLanguage": "ko",
+   "publisher": {
+    "@id": "https://namtnc.com/#organization"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://namtnc.com/#faq",
+   "url": "https://namtnc.com/#faq",
+   "name": "자주 묻는 질문",
+   "inLanguage": "ko",
+   "isPartOf": {
+    "@id": "https://namtnc.com/#website"
+   },
+   "about": {
+    "@id": "https://namtnc.com/#organization"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "정산금으로 통장에 들어온 금액이 전부 매출인가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아닙니다. 플랫폼은 판매수수료·쿠폰·반품을 차감한 뒤 정산하므로 입금액은 매출 총액이 아닙니다. 판매 기준으로 매출을 잡고 차감된 수수료와 광고비를 비용으로 세워야 장부와 신고서가 맞습니다. 구매대행은 대행 수수료만 매출로 보는 구조와 상품 판매 전체를 매출로 보는 구조가 있으므로, 계약 형태를 먼저 확인합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "수출 영세율을 받으려면 어떤 첨부서류가 필요한가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "영세율은 수출했다는 사실만으로 적용되지 않고, 수출실적명세서와 외화 입금 증명, 선적·운송 서류 같은 첨부서류가 함께 있어야 합니다. 결제대행이나 플랫폼을 거친 대금은 수출자가 누구로 표시되는지에 따라 요건이 달라집니다. 보유한 서류를 먼저 확인한 뒤 적용 가능 여부를 판단하고, 요건을 갖추지 못한 거래는 사유를 정리해 과세 매출로 처리합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "일본 직판(라쿠텐·큐텐·아마존재팬) 세무는 국내 판매와 무엇이 다른가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "한국 사업자가 일본 소비자에게 직접 파는 거래는 국내에서는 수출로 보아 영세율 적용을 검토하는 대상이지만, 일본 현지의 소비세 등록·신고 의무는 판매 규모와 물류 구조에 따라 따로 확인해야 합니다. 일본 안에 재고를 두고 배송하거나 반품을 현지에서 처리하면 과세와 회계 처리도 달라집니다. 한국 신고와 현지 요건을 나눠 정리합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "사업 초기에는 언제부터 기장을 해야 하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "사업자등록 뒤 첫 매출이 생기면 장부가 필요합니다. 간이과세 여부와 관계없이 소득세 신고에는 매입 증빙과 판매 내역이 있어야 하고, 매출이 늘어 법인 전환을 검토할 때도 초기 장부가 기준이 됩니다. 첫해부터 월 단위로 정리해 두면 부가세와 종합소득세 신고 때 자료를 다시 모으지 않아도 됩니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "세무사·가맹거래사·경영지도사·공인중개사 4자격으로 무엇을 함께 볼 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "기장과 부가세·소득세·법인세 신고(세무사), 프랜차이즈·가맹 계약과 정보공개서(가맹거래사), 사업계획과 경영진단(경영지도사), 창고·상가 임대차와 권리금(공인중개사)을 한 창구에서 봅니다. 판매 구조와 상가 계약, 본사 계약이 함께 얽힌 사업은 자격별로 창구를 나누는 대신 같은 사실관계로 정리합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "상담은 어떤 순서로 진행되고, 비용은 어떻게 정해지나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "상담 신청서나 전화로 판매 채널·정산 구조·사업자 형태를 확인하고, 정산서와 증빙을 본 뒤 필요한 업무와 비용을 서면으로 안내합니다. 최초 상담은 비용 없이 진행하며, 상담만으로 계약이 되지 않습니다. 다른 사무소에서 옮기는 경우 기존 장부와 신고 이력의 인수·인계는 저희가 처리하고, 상담에서 알게 된 내용은 업무 목적 밖으로 쓰지 않습니다."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- AEO-JSONLD:END -->
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로가기</a>
@@ -1051,7 +1277,7 @@ table.tbl{width:100%;border-collapse:collapse;min-width:760px;font-size:13.6px}
       <article class="step rv">
         <div class="step__dot">01</div>
         <h3>상담 접수</h3>
-        <p>전화·이메일·아래 신청서로 연락 주시면 현황을 먼저 확인합니다. 최초 상담은 무료입니다.</p>
+        <p>전화·이메일·아래 신청서로 연락 주시면 현황을 먼저 확인합니다. 최초 상담은 비용 없이 진행합니다.</p>
       </article>
       <article class="step rv">
         <div class="step__dot">02</div>
@@ -1187,60 +1413,33 @@ table.tbl{width:100%;border-collapse:collapse;min-width:760px;font-size:13.6px}
       <p class="sec-num">07 / FAQ</p>
       <h2 class="h2">자주 묻는 질문</h2>
     </div>
-    <div class="faq">
-      <details open>
-        <summary>상담 비용이 있나요?</summary>
-        <div class="ans">
-          최초 상담은 무료입니다. 사업 현황(판매 채널·정산 구조·사업자 형태)을 먼저 확인한 뒤 필요한 업무와 비용을 안내드립니다.
-          상담 후 진행 여부는 자유롭게 결정하시면 되고, 상담만으로 계약이 되지 않습니다.
-        </div>
-      </details>
-      <details>
-        <summary>영세율이나 정산 대사만 따로 상담할 수 있나요?</summary>
-        <div class="ans">
-          가능합니다. 다만 영세율은 증빙과 신고가 연결되어 있어, <b>수출 유형 확인 → 증빙 점검 → 신고서 반영</b> 순서로 범위를 정합니다.
-          기장을 다른 곳에서 하고 계셔도 이 부분만 점검하는 상담이 가능하며, 필요한 자료 목록을 먼저 안내드립니다.
-        </div>
-      </details>
-      <details>
-        <summary>구매대행을 하고 있는데, 신고를 어떻게 해야 할지 모르겠습니다.</summary>
-        <div class="ans">
-          먼저 계약 형태를 확인합니다. 고객에게 물건을 파는 구조인지, 구매를 대행하고 수수료를 받는 구조인지에 따라 매출로 잡는 금액이 달라집니다.
-          <ul>
-            <li>대행 수수료만 매출로 보는 경우(순액) — 주문·결제·배송 소명자료가 필요합니다.</li>
-            <li>상품 판매로 보는 경우(총액) — 매입 증빙과 재고 관리가 함께 필요합니다.</li>
-          </ul>
-          두 구조가 섞여 있으면 거래별로 나눠 정리하는 것이 우선입니다.
-        </div>
-      </details>
-      <details>
-        <summary>해외 플랫폼(아마존·쇼피) 정산은 어떻게 증빙하나요?</summary>
-        <div class="ans">
-          플랫폼이 발행하는 정산 리포트(판매·수수료·환불 내역)를 기준으로 매출과 비용을 나누고, 외화 입금 자료와 연결합니다.
-          영세율을 적용하려면 수출실적명세서 등 첨부서류 요건을 함께 확인해야 하며, 실제 보유 서류를 보고 가능 여부를 판단합니다.
-        </div>
-      </details>
-      <details>
-        <summary>지금 다른 세무사무소를 이용 중인데 옮길 수 있나요?</summary>
-        <div class="ans">
-          가능합니다. 기존 장부·신고 이력의 인수와 인계를 저희가 직접 처리하므로 대표님이 따로 하실 일은 거의 없습니다.
-          진행 중인 신고 일정과 미결 사항을 함께 확인한 뒤 이관 시점을 정합니다.
-        </div>
-      </details>
-      <details>
-        <summary>법인 전환은 언제 검토하는 게 좋은가요?</summary>
-        <div class="ans">
-          매출 규모만으로 정해지지 않습니다. 소득 수준, 인건비, 배당 계획, 부가세 구조, 자금 조달 방식을 함께 놓고 개인·법인 세부담을 비교합니다.
-          전환 시점에 따라 세액과 절차가 달라지므로, 결산 전에 미리 검토하는 편이 좋습니다.
-        </div>
-      </details>
-      <details>
-        <summary>상담 내용이 외부에 공개되나요?</summary>
-        <div class="ans">
-          아닙니다. 상담에서 알게 된 정보는 상담과 업무 수행 목적으로만 사용하며, 세무사로서의 비밀유지 의무를 따릅니다.
-          홈페이지에 게시된 사례는 특정 고객의 사례가 아닌 유형 예시입니다.
-        </div>
-      </details>
+        <div class="faq" data-aeo="faq">
+<!-- FAQ-ITEMS:START -->
+        <details class="faq__item" open>
+          <summary class="faq__q">정산금으로 통장에 들어온 금액이 전부 매출인가요?</summary>
+          <div class="faq-a"><p>아닙니다. 플랫폼은 판매수수료·쿠폰·반품을 차감한 뒤 정산하므로 입금액은 매출 총액이 아닙니다. 판매 기준으로 매출을 잡고 차감된 수수료와 광고비를 비용으로 세워야 장부와 신고서가 맞습니다. 구매대행은 대행 수수료만 매출로 보는 구조와 상품 판매 전체를 매출로 보는 구조가 있으므로, 계약 형태를 먼저 확인합니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">수출 영세율을 받으려면 어떤 첨부서류가 필요한가요?</summary>
+          <div class="faq-a"><p>영세율은 수출했다는 사실만으로 적용되지 않고, 수출실적명세서와 외화 입금 증명, 선적·운송 서류 같은 첨부서류가 함께 있어야 합니다. 결제대행이나 플랫폼을 거친 대금은 수출자가 누구로 표시되는지에 따라 요건이 달라집니다. 보유한 서류를 먼저 확인한 뒤 적용 가능 여부를 판단하고, 요건을 갖추지 못한 거래는 사유를 정리해 과세 매출로 처리합니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">일본 직판(라쿠텐·큐텐·아마존재팬) 세무는 국내 판매와 무엇이 다른가요?</summary>
+          <div class="faq-a"><p>한국 사업자가 일본 소비자에게 직접 파는 거래는 국내에서는 수출로 보아 영세율 적용을 검토하는 대상이지만, 일본 현지의 소비세 등록·신고 의무는 판매 규모와 물류 구조에 따라 따로 확인해야 합니다. 일본 안에 재고를 두고 배송하거나 반품을 현지에서 처리하면 과세와 회계 처리도 달라집니다. 한국 신고와 현지 요건을 나눠 정리합니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">사업 초기에는 언제부터 기장을 해야 하나요?</summary>
+          <div class="faq-a"><p>사업자등록 뒤 첫 매출이 생기면 장부가 필요합니다. 간이과세 여부와 관계없이 소득세 신고에는 매입 증빙과 판매 내역이 있어야 하고, 매출이 늘어 법인 전환을 검토할 때도 초기 장부가 기준이 됩니다. 첫해부터 월 단위로 정리해 두면 부가세와 종합소득세 신고 때 자료를 다시 모으지 않아도 됩니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">세무사·가맹거래사·경영지도사·공인중개사 4자격으로 무엇을 함께 볼 수 있나요?</summary>
+          <div class="faq-a"><p>기장과 부가세·소득세·법인세 신고(세무사), 프랜차이즈·가맹 계약과 정보공개서(가맹거래사), 사업계획과 경영진단(경영지도사), 창고·상가 임대차와 권리금(공인중개사)을 한 창구에서 봅니다. 판매 구조와 상가 계약, 본사 계약이 함께 얽힌 사업은 자격별로 창구를 나누는 대신 같은 사실관계로 정리합니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">상담은 어떤 순서로 진행되고, 비용은 어떻게 정해지나요?</summary>
+          <div class="faq-a"><p>상담 신청서나 전화로 판매 채널·정산 구조·사업자 형태를 확인하고, 정산서와 증빙을 본 뒤 필요한 업무와 비용을 서면으로 안내합니다. 최초 상담은 비용 없이 진행하며, 상담만으로 계약이 되지 않습니다. 다른 사무소에서 옮기는 경우 기존 장부와 신고 이력의 인수·인계는 저희가 처리하고, 상담에서 알게 된 내용은 업무 목적 밖으로 쓰지 않습니다.</p></div>
+        </details>
+<!-- FAQ-ITEMS:END -->
     </div>
   </div>
 </section>
@@ -1249,11 +1448,11 @@ table.tbl{width:100%;border-collapse:collapse;min-width:760px;font-size:13.6px}
 <section class="sec form-sec" id="consult">
   <div class="wrap form-grid">
     <div class="form-copy">
-      <p class="eyebrow on-dark">Free Consultation</p>
+      <p class="eyebrow on-dark">Consultation</p>
       <h2>정산서 한 장이면<br>확인할 수 있습니다</h2>
       <p>
         이름과 연락처, 주로 판매하는 채널만 남겨 주세요. 대표 세무사가 직접 확인하고 연락드립니다.
-        상담은 무료이며, 어떤 자료를 준비하면 되는지 먼저 안내드립니다.
+        상담은 비용 없이 진행하며, 어떤 자료를 준비하면 되는지 먼저 안내드립니다.
       </p>
       <div class="mini-list">
         <div>
