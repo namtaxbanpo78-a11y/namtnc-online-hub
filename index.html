@@ -715,61 +715,51 @@ table.tbl{width:100%;border-collapse:collapse;min-width:760px;font-size:13.6px}
 }
 
 /* VAT-CSS:START */
-/* ===== 2026년 2기 부가세 신고대리 사전 접수 — 상단 공지 + 간편 접수 ===== */
-.vatbar{background:#071A22;color:#F5F8FC;border-bottom:1px solid rgba(0,169,143,.45)}
-.vatbar__in{display:flex;align-items:center;justify-content:center;gap:8px 12px;flex-wrap:wrap;min-height:38px;padding:7px 0;font-size:13px;line-height:1.35;letter-spacing:-.01em}
-.vatbar__tag{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:#00A98F}
-.vatbar__tag i{width:6px;height:6px;border-radius:50%;background:#00A98F;animation:vatPulse 2.4s ease-in-out infinite}
-.vatbar__txt{color:rgba(245,248,252,.86)}
-.vatbar__txt b{color:#fff;font-weight:700}
-.vatbar__link{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border:1px solid #00A98F;border-radius:999px;color:#00A98F;font-weight:700;font-size:12.5px;white-space:nowrap}
-.vatbar__link:hover{background:#00A98F;color:#FFFFFF}
-@keyframes vatPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
-
+/* ===== 2026년 2기 부가세 신고대리 사전 접수 — 간편 접수 ===== */
 .vat{position:relative;background:linear-gradient(180deg,var(--surface),var(--surface-2));border-bottom:1px solid var(--line);padding:clamp(30px,3.8vw,52px) 0}
 .vat__in{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(22px,3.2vw,46px);align-items:start}
-.vat__kick{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acc-deep)}
-.vat__kick::before{content:"";width:26px;height:1px;background:#00A98F}
+.vat__kick{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#38E0BE}
+.vat__kick::before{content:"";width:26px;height:1px;background:#00C4A7}
 .vat__title{margin-top:10px;font-size:clamp(22px,2.5vw,33px);line-height:1.28;font-weight:800;letter-spacing:-.028em;color:var(--text)}
-.vat__title span{color:var(--acc-deep)}
+.vat__title span{color:#38E0BE}
 .vat__sub{margin-top:10px;font-size:15px;line-height:1.68;color:var(--muted)}
 .vat__sub b{color:var(--text);font-weight:700}
 .vat__meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
-.vat__meta li{border-left:2px solid #00A98F;padding-left:10px;min-width:0}
+.vat__meta li{border-left:2px solid #00C4A7;padding-left:10px;min-width:0}
 .vat__meta b{display:block;font-size:14px;font-weight:800;letter-spacing:-.02em;color:var(--text);word-break:keep-all}
 .vat__meta span{display:block;margin-top:2px;font-size:11.5px;line-height:1.4;color:var(--muted);word-break:keep-all}
-.vat__prep{margin-top:16px;padding:11px 13px;border:1px dashed rgba(0,169,143,.45);border-radius:4px;background:rgba(0,169,143,.12);font-size:12.5px;line-height:1.6;color:var(--muted)}
-.vat__prep b{display:block;margin-bottom:3px;color:var(--acc-deep);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
+.vat__prep{margin-top:16px;padding:11px 13px;border:1px dashed rgba(56,224,190,.42);border-radius:4px;background:rgba(0,196,167,.10);font-size:12.5px;line-height:1.6;color:var(--muted)}
+.vat__prep b{display:block;margin-bottom:3px;color:#38E0BE;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
 
 .vat__card{background:var(--surface);border:1px solid var(--line-2);border-radius:6px;padding:clamp(16px,2vw,22px);box-shadow:var(--shadow)}
 .vat__cardtop{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--line)}
 .vat__cardtop b{font-size:13.5px;font-weight:800;letter-spacing:-.02em;color:var(--text)}
-.vat__cardtop span{font-size:11.5px;font-weight:600;color:var(--acc-deep);white-space:nowrap}
+.vat__cardtop span{font-size:11.5px;font-weight:600;color:#38E0BE;white-space:nowrap}
 .vat__grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .vat__full{grid-column:1/-1}
 .vat__f{display:block;min-width:0;border:0;padding:0;margin:0}
 .vat__f>span,.vat__f legend{display:block;margin-bottom:6px;padding:0;font-size:12px;font-weight:700;color:var(--muted)}
-.vat__f em{font-style:normal;margin-left:4px;font-size:10.5px;font-weight:700;color:var(--acc-deep)}
+.vat__f em{font-style:normal;margin-left:4px;font-size:10.5px;font-weight:700;color:#38E0BE}
 .vat__f input[type=text],.vat__f input[type=tel]{width:100%;height:42px;padding:0 11px;border:1px solid var(--line-2);border-radius:3px;background:var(--field,#fff);color:var(--text);font-size:15px}
-.vat__f input:focus{outline:2px solid #00A98F;outline-offset:1px;border-color:#00A98F}
+.vat__f input:focus{outline:2px solid #00C4A7;outline-offset:1px;border-color:#00C4A7}
 .vat__f.is-bad input,.vat__chips.is-bad{border-color:#C0392B}
 .vat__chips{display:flex;flex-wrap:wrap;gap:6px}
 .vat__chip{padding:8px 12px;border:1px solid var(--line-2);border-radius:999px;background:transparent;color:var(--text);font-size:12.5px;font-weight:600;line-height:1.2;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
-.vat__chip:hover{border-color:#00A98F}
-.vat__chip[aria-pressed=true]{background:#00A98F;border-color:#00A98F;color:#FFFFFF}
+.vat__chip:hover{border-color:#00C4A7}
+.vat__chip[aria-pressed=true]{background:#00C4A7;border-color:#00C4A7;color:#FFFFFF}
 .vat__consent{display:flex;gap:8px;align-items:flex-start;margin-top:12px;font-size:11.5px;line-height:1.55;color:var(--muted)}
 .vat__consent input{flex:0 0 auto;width:15px;height:15px;margin:2px 0 0}
 .vat__consent b{color:var(--text);font-weight:700}
-.vat__submit{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin-top:12px;padding:0 16px;border-radius:4px;background:#00A98F;color:#FFFFFF;font-size:15px;font-weight:800;letter-spacing:-.01em;cursor:pointer;transition:filter .15s}
+.vat__submit{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin-top:12px;padding:0 16px;border-radius:4px;background:#00C4A7;color:#FFFFFF;font-size:15px;font-weight:800;letter-spacing:-.01em;cursor:pointer;transition:filter .15s}
 .vat__submit:hover{filter:brightness(1.06)}
 .vat__submit[disabled]{opacity:.6;cursor:default}
 .vat__note{margin-top:9px;font-size:11.5px;line-height:1.6;color:var(--muted)}
-.vat__note a{color:var(--acc-deep);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.vat__note a{color:#38E0BE;font-weight:700;text-decoration:underline;text-underline-offset:2px}
 .vat__err{margin-top:10px;padding:9px 11px;border:1px solid #C0392B;border-radius:3px;background:rgba(192,57,43,.08);color:#B23023;font-size:12.5px;font-weight:600;line-height:1.5}
 .vat__done{padding:6px 0 2px;text-align:left}
 .vat__done b{display:block;font-size:17px;font-weight:800;letter-spacing:-.02em;color:var(--text)}
 .vat__done p{margin-top:8px;font-size:13.5px;line-height:1.65;color:var(--muted)}
-.vat__done a{color:var(--acc-deep);font-weight:700}
+.vat__done a{color:#38E0BE;font-weight:700}
 @media (max-width:920px){
   .vat__in{grid-template-columns:1fr}
 }
@@ -777,11 +767,51 @@ table.tbl{width:100%;border-collapse:collapse;min-width:760px;font-size:13.6px}
   .vat__grid{grid-template-columns:1fr}
   .vat__meta{grid-template-columns:1fr 1fr;gap:9px}
   .vat__meta li:last-child{grid-column:1/-1}
-  .vatbar__in{font-size:12px}
 }
 html[data-theme="dark"] .vat__f input[type=text],html[data-theme="dark"] .vat__f input[type=tel]{--field:#0B1428}
 
 html{scroll-padding-top:86px}
+
+/* ===== 2026년 2기 부가세 사전 접수 — 접속 팝업 ===== */
+.vatm{position:fixed;inset:0;z-index:9000;display:none;align-items:center;justify-content:center;padding:16px}
+.vatm.is-open{display:flex}
+.vatm__ov{position:absolute;inset:0;background:rgba(5,9,20,.66);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);animation:vatmFade .2s ease-out both}
+.vatm__card{position:relative;width:min(436px,100%);max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain;background:linear-gradient(180deg,#0C2A33 0%,#05161D 100%);color:#EEF3FA;border:1px solid rgba(56,224,190,.42);border-radius:12px;padding:clamp(20px,5.2vw,30px);box-shadow:inset 0 3px 0 #00C4A7,0 40px 90px -34px rgba(0,0,0,.8);animation:vatmIn .28s cubic-bezier(.2,.75,.3,1) both}
+.vatm__x{position:absolute;top:9px;right:9px;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border:0;border-radius:50%;background:transparent;color:rgba(255,255,255,.55);cursor:pointer;transition:background .15s,color .15s}
+.vatm__x:hover{background:rgba(255,255,255,.09);color:#fff}
+.vatm__kick{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:700;letter-spacing:.13em;color:#38E0BE}
+.vatm__kick i{width:6px;height:6px;border-radius:50%;background:#00C4A7;box-shadow:0 0 0 3px rgba(0,196,167,.10)}
+.vatm__title{margin:11px 0 0;font-size:clamp(20px,5.6vw,26px);line-height:1.32;font-weight:800;letter-spacing:-.03em;color:#fff}
+.vatm__title span{color:#38E0BE}
+.vatm__deadline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px;padding:11px 13px;border:1px solid rgba(56,224,190,.42);border-left:3px solid #00C4A7;border-radius:4px;background:rgba(0,196,167,.10)}
+.vatm__deadline span{font-size:11.5px;font-weight:700;letter-spacing:.06em;color:#38E0BE}
+.vatm__deadline b{font-size:15.5px;font-weight:800;letter-spacing:-.02em;color:#fff}
+.vatm__desc{margin-top:14px;font-size:13.5px;line-height:1.7;color:#A8BFC6;word-break:keep-all}
+.vatm__desc b{color:#fff;font-weight:700}
+.vatm__prep{margin-top:12px;padding:10px 12px;border:1px dashed rgba(56,224,190,.42);border-radius:4px;background:rgba(255,255,255,.03);font-size:11.5px;line-height:1.6;color:#A8BFC6}
+.vatm__prep b{display:block;margin-bottom:3px;font-size:10.5px;font-weight:700;letter-spacing:.09em;color:#38E0BE}
+.vatm__cta{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:50px;margin-top:16px;padding:0 16px;border:0;border-radius:4px;background:#00C4A7;color:#03211D;font-size:15.5px;font-weight:800;letter-spacing:-.01em;text-decoration:none;cursor:pointer;transition:filter .15s,transform .15s}
+.vatm__cta:hover{filter:brightness(1.07)}
+.vatm__cta:active{transform:translateY(1px)}
+.vatm__cta svg{flex:0 0 auto}
+.vatm__tel{margin-top:9px;text-align:center;font-size:11.5px;line-height:1.6;color:rgba(255,255,255,.5)}
+.vatm__tel a{color:#38E0BE;font-weight:700;text-decoration:none}
+.vatm__later{display:block;width:100%;margin-top:10px;padding:6px 0 2px;border:0;background:transparent;color:rgba(255,255,255,.52);font-size:11.5px;font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.vatm__later:hover{color:rgba(255,255,255,.82)}
+html.vatm-lock{overflow:hidden}
+@keyframes vatmFade{from{opacity:0}to{opacity:1}}
+@keyframes vatmIn{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:none}}
+@media (max-width:420px){
+  .vatm{padding:12px}
+  .vatm__card{padding:20px 17px 18px;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px)}
+  .vatm__title{font-size:19.5px}
+  .vatm__deadline{flex-direction:column;align-items:flex-start;gap:3px}
+  .vatm__desc{font-size:13px;line-height:1.66}
+  .vatm__cta{min-height:48px;font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  .vatm__ov,.vatm__card{animation:none}
+}
 /* VAT-CSS:END */
 </style>
 <!-- AEO-JSONLD:START -->
@@ -1033,16 +1063,6 @@ html{scroll-padding-top:86px}
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로가기</a>
-<!-- VAT-BAR:START -->
-<div class="vatbar" role="region" aria-label="2026년 2기 부가세 신고대리 사전 접수 안내">
-  <div class="wrap vatbar__in">
-    <span class="vatbar__tag"><i aria-hidden="true"></i>2026년 2기 부가세</span>
-    <span class="vatbar__txt">신고대리 <b>사전 접수</b> · 신고기한 <b>2027년 1월 25일(월)</b></span>
-    <a class="vatbar__link" href="#vat">30초 간편 접수</a>
-  </div>
-</div>
-<!-- VAT-BAR:END -->
-
 <!-- ============================ HEADER ============================ -->
 <header class="head" id="head">
   <div class="wrap head__in">
@@ -2038,6 +2058,109 @@ html{scroll-padding-top:86px}
   });
 })();
 </script>
+<!-- VAT-MODAL:START -->
+<div class="vatm" id="vatModal" role="dialog" aria-modal="true" aria-labelledby="vatmTitle" aria-describedby="vatmDesc">
+  <div class="vatm__ov" data-vatm-close></div>
+  <div class="vatm__card" role="document">
+    <button type="button" class="vatm__x" id="vatmX" data-vatm-close aria-label="팝업 닫기">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <p class="vatm__kick"><i aria-hidden="true"></i>2026년 2기 부가가치세 · 확정신고</p>
+    <h2 class="vatm__title" id="vatmTitle">2026년 2기 부가세 신고대리,<br><span>사전 접수</span> 받습니다</h2>
+    <p class="vatm__deadline"><span>신고기한</span><b>2027년 1월 25일(월)</b></p>
+    <p class="vatm__desc" id="vatmDesc">세무사·가맹거래사·경영지도사·공인중개사 4자격 전문 세무사가 온라인 판매·해외직판 사업자의 2기 확정신고를 진행합니다. 12월에 접수해 두면 플랫폼 정산서와 통장 입금, 수출 증빙을 미리 맞춰 1월 신고를 가볍게 시작할 수 있습니다.</p>
+    <p class="vatm__prep"><b>준비서류</b>플랫폼 정산서(스마트스토어·쿠팡·자사몰 등), 통장·PG 거래내역, 매입 세금계산서, 수출실적명세서·외화입금증명(수출·해외직판인 경우)</p>
+    <a class="vatm__cta" id="vatmGo" href="#vat">30초 간편 접수하기
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+    <p class="vatm__tel">접수 후 순서대로 연락드립니다 · <a href="tel:0269523198">02-6952-3198</a></p>
+    <button type="button" class="vatm__later" id="vatmLater">오늘 하루 보지 않기</button>
+  </div>
+</div>
+<script>
+/* 2026년 2기 부가세 사전 접수 — 접속 팝업
+   [30초 간편 접수하기] → 닫고 #vat 로 이동 / [오늘 하루 보지 않기] → 다음 자정까지 억제 */
+(function () {
+  var box = document.getElementById('vatModal');
+  if (!box) return;
+  var KEY = 'vatPopupHideUntil';
+  var root = document.documentElement;
+  var card = box.querySelector('.vatm__card');
+  var go = document.getElementById('vatmGo');
+  var later = document.getElementById('vatmLater');
+  var lastFocus = null;
+
+  function readUntil() {
+    try { return parseInt(window.localStorage.getItem(KEY) || '0', 10) || 0; }
+    catch (e) { return 0; }
+  }
+  function writeUntil(ts) {
+    try { window.localStorage.setItem(KEY, String(ts)); } catch (e) {}
+  }
+  function nextMidnight() {
+    var d = new Date();
+    d.setHours(24, 0, 0, 0);
+    return d.getTime();
+  }
+  function unlocked() { root.classList.remove('vatm-lock'); }
+  function close() {
+    box.classList.remove('is-open');
+    unlocked();
+    if (lastFocus && lastFocus.focus) { try { lastFocus.focus({ preventScroll: true }); } catch (e) {} }
+  }
+  function open() {
+    lastFocus = document.activeElement;
+    box.classList.add('is-open');
+    root.classList.add('vatm-lock');
+    var first = box.querySelector('.vatm__x');
+    if (first) { try { first.focus({ preventScroll: true }); } catch (e) { first.focus(); } }
+  }
+
+  if (readUntil() > Date.now()) return;
+
+  box.addEventListener('click', function (e) {
+    if (e.target.closest('[data-vatm-close]')) { close(); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!box.classList.contains('is-open')) return;
+    if (e.key === 'Escape') { close(); return; }
+    if (e.key === 'Tab' && card) {                       // 카드 안에서만 포커스 순환
+      var f = card.querySelectorAll('a[href],button:not([disabled])');
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  if (later) later.addEventListener('click', function () {
+    writeUntil(nextMidnight());
+    close();
+  });
+
+  if (go) go.addEventListener('click', function (e) {
+    e.preventDefault();
+    close();
+    var target = document.getElementById('vat');
+    if (!target) return;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.requestAnimationFrame(function () {
+      target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      if (window.history && window.history.replaceState) {
+        try { window.history.replaceState(null, '', '#vat'); } catch (err) {}
+      }
+    });
+  });
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function () { setTimeout(open, 60); });
+  } else {
+    setTimeout(open, 60);
+  }
+})();
+</script>
+<!-- VAT-MODAL:END -->
+
 <!-- VAT-JS:START -->
 <script>
 /* 2026년 2기 부가세 신고대리 사전 접수 — 간편 폼 전송
