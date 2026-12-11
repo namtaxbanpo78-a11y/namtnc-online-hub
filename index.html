@@ -713,6 +713,73 @@ table.tbl{width:100%;border-collapse:collapse;min-width:760px;font-size:13.6px}
   .dark,.form-sec{background:#fff!important;color:#000!important}
   .dark h2,.dark h3{color:#000!important}
 }
+<!-- VAT-CSS:START -->
+/* ===== 2026년 2기 부가세 신고대리 사전 접수 — 상단 공지 + 간편 접수 ===== */
+.vatbar{background:#071A22;color:#F5F8FC;border-bottom:1px solid rgba(0,169,143,.45)}
+.vatbar__in{display:flex;align-items:center;justify-content:center;gap:8px 12px;flex-wrap:wrap;min-height:38px;padding:7px 0;font-size:13px;line-height:1.35;letter-spacing:-.01em}
+.vatbar__tag{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:#00A98F}
+.vatbar__tag i{width:6px;height:6px;border-radius:50%;background:#00A98F;animation:vatPulse 2.4s ease-in-out infinite}
+.vatbar__txt{color:rgba(245,248,252,.86)}
+.vatbar__txt b{color:#fff;font-weight:700}
+.vatbar__link{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border:1px solid #00A98F;border-radius:999px;color:#00A98F;font-weight:700;font-size:12.5px;white-space:nowrap}
+.vatbar__link:hover{background:#00A98F;color:#FFFFFF}
+@keyframes vatPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+
+.vat{position:relative;background:linear-gradient(180deg,var(--surface),var(--surface-2));border-bottom:1px solid var(--line);padding:clamp(30px,3.8vw,52px) 0}
+.vat__in{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(22px,3.2vw,46px);align-items:start}
+.vat__kick{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acc-deep)}
+.vat__kick::before{content:"";width:26px;height:1px;background:#00A98F}
+.vat__title{margin-top:10px;font-size:clamp(22px,2.5vw,33px);line-height:1.28;font-weight:800;letter-spacing:-.028em;color:var(--text)}
+.vat__title span{color:var(--acc-deep)}
+.vat__sub{margin-top:10px;font-size:15px;line-height:1.68;color:var(--muted)}
+.vat__sub b{color:var(--text);font-weight:700}
+.vat__meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+.vat__meta li{border-left:2px solid #00A98F;padding-left:10px;min-width:0}
+.vat__meta b{display:block;font-size:14px;font-weight:800;letter-spacing:-.02em;color:var(--text);word-break:keep-all}
+.vat__meta span{display:block;margin-top:2px;font-size:11.5px;line-height:1.4;color:var(--muted);word-break:keep-all}
+.vat__prep{margin-top:16px;padding:11px 13px;border:1px dashed rgba(0,169,143,.45);border-radius:4px;background:rgba(0,169,143,.12);font-size:12.5px;line-height:1.6;color:var(--muted)}
+.vat__prep b{display:block;margin-bottom:3px;color:var(--acc-deep);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
+
+.vat__card{background:var(--surface);border:1px solid var(--line-2);border-radius:6px;padding:clamp(16px,2vw,22px);box-shadow:var(--shadow)}
+.vat__cardtop{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--line)}
+.vat__cardtop b{font-size:13.5px;font-weight:800;letter-spacing:-.02em;color:var(--text)}
+.vat__cardtop span{font-size:11.5px;font-weight:600;color:var(--acc-deep);white-space:nowrap}
+.vat__grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vat__full{grid-column:1/-1}
+.vat__f{display:block;min-width:0;border:0;padding:0;margin:0}
+.vat__f>span,.vat__f legend{display:block;margin-bottom:6px;padding:0;font-size:12px;font-weight:700;color:var(--muted)}
+.vat__f em{font-style:normal;margin-left:4px;font-size:10.5px;font-weight:700;color:var(--acc-deep)}
+.vat__f input[type=text],.vat__f input[type=tel]{width:100%;height:42px;padding:0 11px;border:1px solid var(--line-2);border-radius:3px;background:var(--field,#fff);color:var(--text);font-size:15px}
+.vat__f input:focus{outline:2px solid #00A98F;outline-offset:1px;border-color:#00A98F}
+.vat__f.is-bad input,.vat__chips.is-bad{border-color:#C0392B}
+.vat__chips{display:flex;flex-wrap:wrap;gap:6px}
+.vat__chip{padding:8px 12px;border:1px solid var(--line-2);border-radius:999px;background:transparent;color:var(--text);font-size:12.5px;font-weight:600;line-height:1.2;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.vat__chip:hover{border-color:#00A98F}
+.vat__chip[aria-pressed=true]{background:#00A98F;border-color:#00A98F;color:#FFFFFF}
+.vat__consent{display:flex;gap:8px;align-items:flex-start;margin-top:12px;font-size:11.5px;line-height:1.55;color:var(--muted)}
+.vat__consent input{flex:0 0 auto;width:15px;height:15px;margin:2px 0 0}
+.vat__consent b{color:var(--text);font-weight:700}
+.vat__submit{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin-top:12px;padding:0 16px;border-radius:4px;background:#00A98F;color:#FFFFFF;font-size:15px;font-weight:800;letter-spacing:-.01em;cursor:pointer;transition:filter .15s}
+.vat__submit:hover{filter:brightness(1.06)}
+.vat__submit[disabled]{opacity:.6;cursor:default}
+.vat__note{margin-top:9px;font-size:11.5px;line-height:1.6;color:var(--muted)}
+.vat__note a{color:var(--acc-deep);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.vat__err{margin-top:10px;padding:9px 11px;border:1px solid #C0392B;border-radius:3px;background:rgba(192,57,43,.08);color:#B23023;font-size:12.5px;font-weight:600;line-height:1.5}
+.vat__done{padding:6px 0 2px;text-align:left}
+.vat__done b{display:block;font-size:17px;font-weight:800;letter-spacing:-.02em;color:var(--text)}
+.vat__done p{margin-top:8px;font-size:13.5px;line-height:1.65;color:var(--muted)}
+.vat__done a{color:var(--acc-deep);font-weight:700}
+@media (max-width:920px){
+  .vat__in{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .vat__grid{grid-template-columns:1fr}
+  .vat__meta{grid-template-columns:1fr 1fr;gap:9px}
+  .vat__meta li:last-child{grid-column:1/-1}
+  .vatbar__in{font-size:12px}
+}
+html[data-theme="dark"] .vat__f input[type=text],html[data-theme="dark"] .vat__f input[type=tel]{--field:#0B1428}
+<!-- VAT-CSS:END -->
 </style>
 <!-- AEO-JSONLD:START -->
 <script type="application/ld+json">
@@ -884,6 +951,30 @@ table.tbl{width:100%;border-collapse:collapse;min-width:760px;font-size:13.6px}
    "mainEntity": [
     {
      "@type": "Question",
+     "name": "온라인 판매 사업자도 2026년 2기 부가세 확정신고 기한이 같나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "같습니다. 개인 일반과세자와 법인사업자의 2026년 2기 확정신고·납부 기한은 2027년 1월 25일(월)이고, 간이과세자도 같은 날까지 2026년 귀속분을 신고합니다. 플랫폼 정산서와 통장 입금이 어긋나는 건은 12월에 미리 대사해 두면 신고 기한에 쫓기지 않습니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "온라인 판매 사업자의 부가세 신고대리, 무엇을 준비하면 되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "플랫폼 정산서(스마트스토어·쿠팡·11번가·자사몰 등), PG·페이팔 정산 내역, 통장 거래내역, 매입 세금계산서와 카드 전표를 준비해 주시면 됩니다. 수출·해외직판 매출이 있으면 수출실적명세서와 외화입금증명도 함께 봅니다. 자료가 일부 비어 있어도 접수할 수 있고, 빠진 서류는 확인한 뒤 알려 드립니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "부가세 신고에서 4자격은 실제로 어떻게 쓰이나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "부가세 신고 자체는 세무사 업무이지만, 판매 구조(구매대행·사입·위탁)와 창고·상가 임대차, 본사 가맹계약이 함께 얽히면 판단할 지점이 늘어납니다. 세무사가 신고를, 가맹거래사가 가맹계약과 정보공개서를, 공인중개사가 창고·상가 임대차를, 경영지도사가 사업계획과 수익구조를 같은 사실관계로 확인해 신고 숫자와 계약 조건이 어긋나지 않게 맞춥니다."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "정산금으로 통장에 들어온 금액이 전부 매출인가요?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -939,6 +1030,15 @@ table.tbl{width:100%;border-collapse:collapse;min-width:760px;font-size:13.6px}
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로가기</a>
+<!-- VAT-BAR:START -->
+<div class="vatbar" role="region" aria-label="2026년 2기 부가세 신고대리 사전 접수 안내">
+  <div class="wrap vatbar__in">
+    <span class="vatbar__tag"><i aria-hidden="true"></i>2026년 2기 부가세</span>
+    <span class="vatbar__txt">신고대리 <b>사전 접수</b> · 신고기한 <b>2027년 1월 25일(월)</b></span>
+    <a class="vatbar__link" href="#vat">30초 간편 접수</a>
+  </div>
+</div>
+<!-- VAT-BAR:END -->
 
 <!-- ============================ HEADER ============================ -->
 <header class="head" id="head">
@@ -1046,6 +1146,74 @@ table.tbl{width:100%;border-collapse:collapse;min-width:760px;font-size:13.6px}
     </div>
   </div>
 </section>
+
+<!-- VAT-SECTION:START -->
+<section class="vat" id="vat" aria-labelledby="vatTitle">
+  <div class="wrap vat__in">
+    <div class="vat__copy">
+      <p class="vat__kick">2026년 2기 부가가치세 · 확정신고</p>
+      <h2 class="vat__title" id="vatTitle">2026년 2기 부가세 신고대리,<br><span>사전 접수</span> 받습니다</h2>
+      <p class="vat__sub">신고기한은 <b>2027년 1월 25일(월)</b>입니다. 12월에 플랫폼 정산서와 통장 입금, 수출 증빙을 미리 맞춰 두면 1월 신고가 가벼워집니다. 일반·간이·법인 사업자 모두 접수할 수 있습니다.</p>
+      <ul class="vat__meta">
+          <li><b>2027.01.25</b><span>2기 확정신고 기한</span></li>
+          <li><b>정산 대사</b><span>플랫폼·PG·페이팔</span></li>
+          <li><b>영세율</b><span>수출실적명세서·외화입금증명</span></li>
+      </ul>
+      <p class="vat__prep"><b>준비서류</b>플랫폼 정산서(스마트스토어·쿠팡·자사몰 등), 통장·PG 거래내역, 매입 세금계산서, 수출실적명세서와 외화입금증명(수출·해외직판이 있는 경우)</p>
+    </div>
+
+    <div class="vat__card">
+      <div class="vat__cardtop">
+        <b>30초 간편 접수</b>
+        <span>접수 후 순서대로 연락드립니다</span>
+      </div>
+      <form id="vatForm" novalidate>
+        <div class="vat__grid">
+          <label class="vat__f" id="vatNameWrap">
+            <span>상호 / 이름 <em>필수</em></span>
+            <input id="vatName" type="text" autocomplete="organization" maxlength="60" placeholder="예) 남택스 / 홍길동">
+          </label>
+          <label class="vat__f" id="vatTelWrap">
+            <span>연락처 <em>필수</em></span>
+            <input id="vatTel" type="tel" inputmode="tel" autocomplete="tel" maxlength="60" placeholder="휴대폰 또는 이메일">
+          </label>
+          <fieldset class="vat__f vat__full" id="vatTypeWrap">
+            <legend>과세유형 <em>필수</em></legend>
+            <div class="vat__chips" role="group" aria-label="과세유형">
+              <button type="button" class="vat__chip" data-vat-type="일반과세자" aria-pressed="false">일반과세자</button>
+              <button type="button" class="vat__chip" data-vat-type="간이과세자" aria-pressed="false">간이과세자</button>
+              <button type="button" class="vat__chip" data-vat-type="법인사업자" aria-pressed="false">법인사업자</button>
+            </div>
+          </fieldset>
+          <label class="vat__f vat__full" id="vatBizWrap">
+            <span>업종 <em>필수</em></span>
+            <input id="vatBiz" type="text" maxlength="60" placeholder="예) 온라인 의류 / 식품 / 해외직판">
+          </label>
+        </div>
+
+        <label class="vat__consent" for="vatConsent">
+          <input id="vatConsent" type="checkbox">
+          <span><b>개인정보 수집·이용에 동의합니다.</b> 상담 회신을 위해 상호·연락처·과세유형·업종을 수집하며, 목적 달성 뒤 파기합니다.</span>
+        </label>
+
+        <p class="vat__err" id="vatErr" hidden role="alert"></p>
+
+        <button type="submit" class="vat__submit" id="vatBtn">
+          <span id="vatBtnTxt">사전 접수하기</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+
+        <p class="vat__note">접수 내용은 남택스컨설팅 담당자에게 전달됩니다. 급한 문의는 <a href="tel:0269523198">02-6952-3198</a>.</p>
+      </form>
+
+      <div class="vat__done" id="vatDone" hidden role="status" aria-live="polite">
+        <b id="vatDoneTitle">접수되었습니다.</b>
+        <p id="vatDoneBody">남겨 주신 연락처로 확인 후 연락드립니다. 급하시면 <a href="tel:0269523198">02-6952-3198</a>로 전화 주세요.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- VAT-SECTION:END -->
 
 <!-- ============================ 채널 밴드 ============================ -->
 <div class="band">
@@ -1416,6 +1584,18 @@ table.tbl{width:100%;border-collapse:collapse;min-width:760px;font-size:13.6px}
         <div class="faq" data-aeo="faq">
 <!-- FAQ-ITEMS:START -->
         <details class="faq__item" open>
+          <summary class="faq__q">온라인 판매 사업자도 2026년 2기 부가세 확정신고 기한이 같나요?</summary>
+          <div class="faq-a"><p>같습니다. 개인 일반과세자와 법인사업자의 2026년 2기 확정신고·납부 기한은 2027년 1월 25일(월)이고, 간이과세자도 같은 날까지 2026년 귀속분을 신고합니다. 플랫폼 정산서와 통장 입금이 어긋나는 건은 12월에 미리 대사해 두면 신고 기한에 쫓기지 않습니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">온라인 판매 사업자의 부가세 신고대리, 무엇을 준비하면 되나요?</summary>
+          <div class="faq-a"><p>플랫폼 정산서(스마트스토어·쿠팡·11번가·자사몰 등), PG·페이팔 정산 내역, 통장 거래내역, 매입 세금계산서와 카드 전표를 준비해 주시면 됩니다. 수출·해외직판 매출이 있으면 수출실적명세서와 외화입금증명도 함께 봅니다. 자료가 일부 비어 있어도 접수할 수 있고, 빠진 서류는 확인한 뒤 알려 드립니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">부가세 신고에서 4자격은 실제로 어떻게 쓰이나요?</summary>
+          <div class="faq-a"><p>부가세 신고 자체는 세무사 업무이지만, 판매 구조(구매대행·사입·위탁)와 창고·상가 임대차, 본사 가맹계약이 함께 얽히면 판단할 지점이 늘어납니다. 세무사가 신고를, 가맹거래사가 가맹계약과 정보공개서를, 공인중개사가 창고·상가 임대차를, 경영지도사가 사업계획과 수익구조를 같은 사실관계로 확인해 신고 숫자와 계약 조건이 어긋나지 않게 맞춥니다.</p></div>
+        </details>
+        <details class="faq__item">
           <summary class="faq__q">정산금으로 통장에 들어온 금액이 전부 매출인가요?</summary>
           <div class="faq-a"><p>아닙니다. 플랫폼은 판매수수료·쿠폰·반품을 차감한 뒤 정산하므로 입금액은 매출 총액이 아닙니다. 판매 기준으로 매출을 잡고 차감된 수수료와 광고비를 비용으로 세워야 장부와 신고서가 맞습니다. 구매대행은 대행 수수료만 매출로 보는 구조와 상품 판매 전체를 매출로 보는 구조가 있으므로, 계약 형태를 먼저 확인합니다.</p></div>
         </details>
@@ -1855,5 +2035,105 @@ table.tbl{width:100%;border-collapse:collapse;min-width:760px;font-size:13.6px}
   });
 })();
 </script>
+<!-- VAT-JS:START -->
+<script>
+/* 2026년 2기 부가세 신고대리 사전 접수 — 간편 폼 전송
+   기존 상담 폼과 같은 Google 설문지 formResponse 엔드포인트로 보냅니다.
+   (scheduled-actions/허브-상담-접수-메일-알림 이 새 응답을 네이버 메일로 전달) */
+(function () {
+  var form = document.getElementById('vatForm');
+  if (!form) return;
+  var ENDPOINT = 'https://docs.google.com/forms/d/e/1FAIpQLSeJa5-JOdhUYdcDpa-c3MkbDI4oJU40nsimmCtGHr4cQXptbg/formResponse';
+  var F = { name: 'entry.1174257360', contact: 'entry.772597902', interest: 'entry.702942459', memo: 'entry.723739409' };
+  var INTEREST = '부가세·종합소득세 신고 전반';
+  var sending = false;
+  function el(id) { return document.getElementById(id); }
+  function picked(attr) {
+    var b = form.querySelector('[' + attr + '][aria-pressed="true"]');
+    return b ? b.getAttribute(attr) : '';
+  }
+  function markBad(wrapId, bad) {
+    var w = el(wrapId);
+    if (w) { w.classList.toggle('is-bad', bad); }
+    var chips = w ? w.querySelector('.vat__chips') : null;
+    if (chips) chips.classList.toggle('is-bad', bad);
+  }
+  form.querySelectorAll('[data-vat-type],[data-vat-mode]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var attr = b.hasAttribute('data-vat-type') ? 'data-vat-type' : 'data-vat-mode';
+      form.querySelectorAll('[' + attr + ']').forEach(function (o) { o.setAttribute('aria-pressed', 'false'); });
+      b.setAttribute('aria-pressed', 'true');
+      markBad(attr === 'data-vat-type' ? 'vatTypeWrap' : 'vatModeWrap', false);
+    });
+  });
+  function fail(msg) {
+    var box = el('vatErr');
+    if (!box) return;
+    box.textContent = msg;
+    box.hidden = false;
+    box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (sending) return;
+    el('vatErr').hidden = true;
+    var name = el('vatName').value.trim();
+    var tel = el('vatTel').value.trim();
+    var biz = el('vatBiz').value.trim();
+    var type = picked('data-vat-type');
+    var mode = picked('data-vat-mode');
+    var hasMode = form.querySelector('[data-vat-mode]') !== null;
+    var consent = el('vatConsent').checked;
+    var miss = [];
+    if (!name) { miss.push('상호/이름'); markBad('vatNameWrap', true); } else markBad('vatNameWrap', false);
+    if (!tel) { miss.push('연락처'); markBad('vatTelWrap', true); } else markBad('vatTelWrap', false);
+    if (hasMode && !mode) { miss.push('사업자 구분'); markBad('vatModeWrap', true); } else markBad('vatModeWrap', false);
+    if (!type) { miss.push('과세유형'); markBad('vatTypeWrap', true); } else markBad('vatTypeWrap', false);
+    if (!biz) { miss.push('업종'); markBad('vatBizWrap', true); } else markBad('vatBizWrap', false);
+    if (!consent) miss.push('개인정보 수집·이용 동의');
+    if (miss.length) { fail(miss.join(', ') + ' 항목을 확인해 주세요.'); return; }
+
+    var memo = '[2026년 2기 부가세 신고대리 사전 접수] 과세유형: ' + type + ' / 업종: ' + biz;
+    if (hasMode) memo += ' / 사업자 구분: ' + mode;
+
+    var params = new URLSearchParams();
+    if (hasMode) params.append(F.mode, mode);
+    params.append(F.name, name);
+    params.append(F.contact, tel);
+    params.append(F.interest, INTEREST);
+    params.append(F.memo, memo);
+
+    sending = true;
+    var btn = el('vatBtn'), btnTxt = el('vatBtnTxt');
+    btn.disabled = true;
+    btnTxt.textContent = '접수 중…';
+    var settled = false;
+    function done(ok) {
+      if (settled) return;
+      settled = true;
+      sending = false;
+      btn.disabled = false;
+      btnTxt.textContent = '사전 접수하기';
+      if (!ok) { fail('접수 전송에 실패했습니다. 잠시 후 다시 시도하시거나 02-6952-3198로 전화 주세요.'); return; }
+      form.hidden = true;
+      var okBox = el('vatDone');
+      var t = el('vatDoneTitle');
+      if (t) t.textContent = name + ' 님, 사전 접수되었습니다.';
+      okBox.hidden = false;
+      okBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+    var guard = setTimeout(function () { done(true); }, 9000);
+    try {
+      fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: params })
+        .then(function () { clearTimeout(guard); done(true); })
+        .catch(function () { clearTimeout(guard); done(false); });
+    } catch (err) {
+      clearTimeout(guard);
+      done(false);
+    }
+  });
+})();
+</script>
+<!-- VAT-JS:END -->
 </body>
 </html>
