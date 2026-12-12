@@ -575,7 +575,7 @@ section{position:relative}
   if (!form) return;
   var ENDPOINT = 'https://docs.google.com/forms/d/e/1FAIpQLSeJa5-JOdhUYdcDpa-c3MkbDI4oJU40nsimmCtGHr4cQXptbg/formResponse';
   var F = { name: 'entry.1174257360', contact: 'entry.772597902', interest: 'entry.702942459', memo: 'entry.723739409' };
-  var INTEREST = '부가세·종합소득세 신고 전반';
+  var TOPIC = { '영세율 0% 서류 점검': '수출 영세율·수출실적명세서·외화입금증명', '정산금·수수료·환율 대사': '플랫폼·PG·페이팔 정산 대사', '직판·구매대행·위탁 업종 구분': '구매대행 순액과세 / 사입·위탁 매출 구분', '국내 매입세액 환급 점검': '플랫폼 수수료·광고비 경비 처리', '2기 신고 전체 진행': '부가세·종합소득세 신고 전반', '아직 정리 중(상담 먼저)': '부가세·종합소득세 신고 전반' }, FALLBACK = '부가세·종합소득세 신고 전반';
   var sending = false;
   function el(id) { return document.getElementById(id); }
   var chips = [].slice.call(document.querySelectorAll('#vatChips [data-topic]'));
@@ -622,8 +622,8 @@ section{position:relative}
     var params = new URLSearchParams();
     params.append(F.name, name);
     params.append(F.contact, tel);
-    params.append(F.interest, INTEREST);
-    params.append(F.memo, memo);
+    params.append(F.interest, TOPIC[topic] || FALLBACK);
+    params.append(F.memo, memo); var CM = { '티쿤(TikTok Shop)': '해외 플랫폼(아마존·쇼피·큐텐·라쿠텐 등)', '일본직판': '구매대행·역직구', '쇼피': '해외 플랫폼(아마존·쇼피·큐텐·라쿠텐 등)', '큐텐': '해외 플랫폼(아마존·쇼피·큐텐·라쿠텐 등)', '아마존': '해외 플랫폼(아마존·쇼피·큐텐·라쿠텐 등)', '라쿠텐·야후': '해외 플랫폼(아마존·쇼피·큐텐·라쿠텐 등)', '자사몰': '자사몰(카페24·쇼피파이 등)', '구매대행·위탁': '구매대행·역직구' }; if (channels) { var seenCh = {}; channels.split(', ').forEach(function (c) { var v = CM[c]; if (v && !seenCh[v]) { seenCh[v] = 1; params.append('entry.668894101', v); } }); }
 
     sending = true;
     var btn = el('vatBtn'), btnTxt = el('vatBtnTxt');
