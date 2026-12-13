@@ -6,16 +6,16 @@
 <meta name="theme-color" content="#071A22">
 <meta name="naver-site-verification" content="dc788ddf7e2be1e3f7399c92b8a47b15fd21e5dd" />
 <meta name="naver-site-verification" content="01e1c0a487e7ff8bfe5831e34b24561cda44ef17" />
-<title>남택스컨설팅 | 온라인판매·해외직판 세무 — 스마트스토어·쿠팡·아마존·쇼피</title>
-<meta name="description" content="스마트스토어·쿠팡·자사몰·해외직판 셀러의 세무. 부가세 영세율과 수출실적명세서·외화입금증명, 플랫폼·PG·페이팔 정산 대사, 구매대행 순액과 사입·위탁 매출 구분까지. 세무사 남성옥(경영지도사·가맹거래사·공인중개사)이 구조에 맞춰 정리합니다.">
-<meta name="keywords" content="스마트스토어 세무, 쿠팡 세무, 해외직판 세무, 부가세 영세율, 수출실적명세서, 구매대행 과세, 역직구, 아마존 세무, 쇼피 세무, 마곡 세무사">
+<title>남택스컨설팅 | 세무사·가맹거래사·경영지도사·공인중개사 — 서울 마곡</title>
+<meta name="description" content="남택스컨설팅(남성옥세무회계)은 세무사·가맹거래사·경영지도사·공인중개사 4자격으로 세무·기장·신고, 프랜차이즈 본사·가맹점, 상가·지식산업센터 부동산 세무, 온라인판매·해외직판, 창업·경영지도·법인전환을 한 창구에서 상담합니다. 2016년 6월 개업 · 서울 마곡 두산더랜드파크 C동 417~419호.">
+<meta name="keywords" content="남택스컨설팅, 남성옥세무회계, 마곡 세무사, 4자격 세무사, 프랜차이즈 세무, 가맹거래사, 정보공개서, 경영지도사, 공인중개사, 상가 부가세, 지식산업센터 부가세, 온라인판매 세무, 해외직판 세무, 법인전환, 서울 강서구 세무사">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://namtnc.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="남택스컨설팅">
-<meta property="og:title" content="온라인판매·해외직판 세무 | 남택스컨설팅">
-<meta property="og:description" content="플랫폼 정산서와 장부가 어긋나는 지점을 구조로 정리합니다. 수출 영세율·증빙, 정산 대사, 구매대행 과세 구분, 해외직판 진출 구조.">
+<meta property="og:title" content="남택스컨설팅 | 세무·가맹·경영·부동산 4자격 한 창구 — 서울 마곡">
+<meta property="og:description" content="세무사·가맹거래사·경영지도사·공인중개사가 한 사업의 계약·부동산·장부·사업계획을 함께 봅니다. 2016년 6월 개업, 서울 마곡.">
 <meta property="og:url" content="https://namtnc.com/">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -813,6 +813,51 @@ html.vatm-lock{overflow:hidden}
   .vatm__ov,.vatm__card{animation:none}
 }
 /* VAT-CSS:END */
+/* ===== 대표 홈 개편: 네 자격 밴드 · 자격 카드 · 분야 링크 ===== */
+.licband{background:#fff}
+.licband__in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding-top:0;padding-bottom:0}
+.licband__item{padding:22px clamp(14px,2vw,26px);border-left:1px solid var(--line)}
+.licband__item:first-child{border-left:0;padding-left:0}
+.licband__item b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
+.licband__item span{display:block;margin-top:5px;font-size:12.4px;line-height:1.58;color:var(--muted);word-break:keep-all}
+@media (max-width:900px){
+  .licband__in{grid-template-columns:1fr 1fr}
+  .licband__item{padding:16px 14px}
+  .licband__item:nth-child(odd){border-left:0;padding-left:0}
+  .licband__item:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width:380px){
+  .licband__in{grid-template-columns:1fr}
+  .licband__item{padding:14px 0;border-left:0}
+  .licband__item:nth-child(n+2){border-top:1px solid var(--line)}
+}
+
+.lcard .dash__cols{grid-template-columns:82px 1fr}
+.lcard .dash__cols span{text-align:left}
+.lcard .dash__row{grid-template-columns:82px minmax(0,1fr);gap:12px;align-items:start}
+.lrow__lic{
+  font-family:var(--font-mono);font-size:10.2px;font-weight:700;letter-spacing:.01em;
+  background:var(--ink);color:var(--acc-bright);border-radius:5px;padding:4px 5px;
+  text-align:center;white-space:nowrap;
+}
+.lrow__what{font-size:12.6px;font-weight:600;color:#1B3B45;line-height:1.5;word-break:keep-all}
+.lrow__what small{display:block;margin-top:3px;font-family:var(--font-mono);font-size:9.4px;letter-spacing:.09em;color:var(--muted);font-weight:700}
+
+.work__go{
+  display:inline-flex;align-items:center;gap:7px;margin-top:auto;align-self:flex-start;
+  font-size:13px;font-weight:800;color:var(--acc-deep);letter-spacing:-.01em;
+  border-bottom:1.5px solid var(--acc-line);padding-bottom:3px;
+  transition:gap .2s ease,color .2s ease,border-color .2s ease;
+}
+.work__go svg{width:14px;height:14px;flex:none}
+.work__go:hover{gap:11px;color:var(--ink);border-color:var(--acc)}
+.work__list + .work__go{margin-top:auto}
+.work__split + .work__go{margin-top:18px}
+
+.tbl--3 tbody th{width:196px}
+.tbl--3 th:nth-child(2){width:26%}
+.tbl--3 th:nth-child(3){width:auto}
+@media (max-width:660px){.tbl--3 tbody th{width:auto}}
 </style>
 <!-- AEO-JSONLD:START -->
 <script type="application/ld+json">
@@ -832,7 +877,7 @@ html.vatm-lock{overflow:hidden}
     "NAMTAX Consulting"
    ],
    "legalName": "남성옥세무회계",
-   "description": "서울 강서구 마곡의 세무사무소. 세무사·가맹거래사·경영지도사·공인중개사 4자격으로 프랜차이즈 본사·가맹점 세무, 가맹계약·정보공개서, 온라인판매·해외직판 정산과 영세율, 상가 임대차와 권리금을 한 창구에서 다룹니다.",
+   "description": "서울 강서구 마곡의 세무사무소. 세무사·가맹거래사·경영지도사·공인중개사 4자격으로 세무·기장·신고, 프랜차이즈 본사·가맹점(정보공개서·가맹계약), 상가·지식산업센터·부동산 세무, 온라인판매·해외직판 정산과 영세율, 창업·경영지도·법인전환을 한 창구에서 다룹니다. 2016년 6월 개업.",
    "url": "https://namtnc.com/",
    "telephone": "+82-2-6952-3198",
    "email": "nam_tax3@naver.com",
@@ -921,7 +966,7 @@ html.vatm-lock{overflow:hidden}
    "@id": "https://namtnc.com/#person",
    "name": "남성옥",
    "jobTitle": "세무사",
-   "description": "남택스컨설팅(남성옥세무회계) 대표. 세무사·가맹거래사·경영지도사·공인중개사 4자격으로 프랜차이즈 본사·가맹점 세무와 가맹계약, 온라인판매·해외직판 세무, 상가 임대차를 상담합니다.",
+   "description": "남택스컨설팅(남성옥세무회계) 대표. 세무사·가맹거래사·경영지도사·공인중개사 4자격으로 세무·기장·신고, 프랜차이즈 본사·가맹점과 가맹계약, 상가·지식산업센터 임대차, 온라인판매·해외직판, 창업·법인전환을 상담합니다. 2016년 6월 서울 마곡에서 개업.",
    "hasCredential": [
     {
      "@type": "EducationalOccupationalCredential",
@@ -962,8 +1007,8 @@ html.vatm-lock{overflow:hidden}
    "@type": "WebSite",
    "@id": "https://namtnc.com/#website",
    "url": "https://namtnc.com/",
-   "name": "남택스컨설팅 온라인판매·해외직판 세무 허브",
-   "description": "온라인쇼핑몰·해외직판 사업자의 정산·영세율·수출 세무 허브",
+   "name": "남택스컨설팅 대표 홈페이지",
+   "description": "세무사·가맹거래사·경영지도사·공인중개사 4자격 원스톱 컨설팅 — 서울 마곡 남택스컨설팅(남성옥세무회계)",
    "inLanguage": "ko",
    "publisher": {
     "@id": "https://namtnc.com/#organization"
@@ -984,66 +1029,10 @@ html.vatm-lock{overflow:hidden}
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "온라인 판매 사업자도 2026년 2기 부가세 확정신고 기한이 같나요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "같습니다. 개인 일반과세자와 법인사업자의 2026년 2기 확정신고·납부 기한은 2027년 1월 25일(월)이고, 간이과세자도 같은 날까지 2026년 귀속분을 신고합니다. 플랫폼 정산서와 통장 입금이 어긋나는 건은 12월에 미리 대사해 두면 신고 기한에 쫓기지 않습니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "온라인 판매 사업자의 부가세 신고대리, 무엇을 준비하면 되나요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "플랫폼 정산서(스마트스토어·쿠팡·11번가·자사몰 등), PG·페이팔 정산 내역, 통장 거래내역, 매입 세금계산서와 카드 전표를 준비해 주시면 됩니다. 수출·해외직판 매출이 있으면 수출실적명세서와 외화입금증명도 함께 봅니다. 자료가 일부 비어 있어도 접수할 수 있고, 빠진 서류는 확인한 뒤 알려 드립니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "부가세 신고에서 4자격은 실제로 어떻게 쓰이나요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "부가세 신고 자체는 세무사 업무이지만, 판매 구조(구매대행·사입·위탁)와 창고·상가 임대차, 본사 가맹계약이 함께 얽히면 판단할 지점이 늘어납니다. 세무사가 신고를, 가맹거래사가 가맹계약과 정보공개서를, 공인중개사가 창고·상가 임대차를, 경영지도사가 사업계획과 수익구조를 같은 사실관계로 확인해 신고 숫자와 계약 조건이 어긋나지 않게 맞춥니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "정산금으로 통장에 들어온 금액이 전부 매출인가요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "아닙니다. 플랫폼은 판매수수료·쿠폰·반품을 차감한 뒤 정산하므로 입금액은 매출 총액이 아닙니다. 판매 기준으로 매출을 잡고 차감된 수수료와 광고비를 비용으로 세워야 장부와 신고서가 맞습니다. 구매대행은 대행 수수료만 매출로 보는 구조와 상품 판매 전체를 매출로 보는 구조가 있으므로, 계약 형태를 먼저 확인합니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "수출 영세율을 받으려면 어떤 첨부서류가 필요한가요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "영세율은 수출했다는 사실만으로 적용되지 않고, 수출실적명세서와 외화 입금 증명, 선적·운송 서류 같은 첨부서류가 함께 있어야 합니다. 결제대행이나 플랫폼을 거친 대금은 수출자가 누구로 표시되는지에 따라 요건이 달라집니다. 보유한 서류를 먼저 확인한 뒤 적용 가능 여부를 판단하고, 요건을 갖추지 못한 거래는 사유를 정리해 과세 매출로 처리합니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "일본 직판(라쿠텐·큐텐·아마존재팬) 세무는 국내 판매와 무엇이 다른가요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "한국 사업자가 일본 소비자에게 직접 파는 거래는 국내에서는 수출로 보아 영세율 적용을 검토하는 대상이지만, 일본 현지의 소비세 등록·신고 의무는 판매 규모와 물류 구조에 따라 따로 확인해야 합니다. 일본 안에 재고를 두고 배송하거나 반품을 현지에서 처리하면 과세와 회계 처리도 달라집니다. 한국 신고와 현지 요건을 나눠 정리합니다."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "사업 초기에는 언제부터 기장을 해야 하나요?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "사업자등록 뒤 첫 매출이 생기면 장부가 필요합니다. 간이과세 여부와 관계없이 소득세 신고에는 매입 증빙과 판매 내역이 있어야 하고, 매출이 늘어 법인 전환을 검토할 때도 초기 장부가 기준이 됩니다. 첫해부터 월 단위로 정리해 두면 부가세와 종합소득세 신고 때 자료를 다시 모으지 않아도 됩니다."
-     }
-    },
-    {
-     "@type": "Question",
      "name": "세무사·가맹거래사·경영지도사·공인중개사 4자격으로 무엇을 함께 볼 수 있나요?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "기장과 부가세·소득세·법인세 신고(세무사), 프랜차이즈·가맹 계약과 정보공개서(가맹거래사), 사업계획과 경영진단(경영지도사), 창고·상가 임대차와 권리금(공인중개사)을 한 창구에서 봅니다. 판매 구조와 상가 계약, 본사 계약이 함께 얽힌 사업은 자격별로 창구를 나누는 대신 같은 사실관계로 정리합니다."
+      "text": "기장과 부가세·소득세·법인세 신고(세무사), 프랜차이즈 정보공개서와 가맹계약(가맹거래사), 수익구조·사업계획·기업진단(경영지도사), 상가·지식산업센터 임대차와 권리금(공인중개사)을 한 창구에서 봅니다. 계약·부동산·장부·사업계획이 함께 얽힌 사업은 자격별로 창구를 나누는 대신 같은 사실관계로 정리합니다."
      }
     },
     {
@@ -1051,7 +1040,55 @@ html.vatm-lock{overflow:hidden}
      "name": "상담은 어떤 순서로 진행되고, 비용은 어떻게 정해지나요?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "상담 신청서나 전화로 판매 채널·정산 구조·사업자 형태를 확인하고, 정산서와 증빙을 본 뒤 필요한 업무와 비용을 서면으로 안내합니다. 최초 상담은 비용 없이 진행하며, 상담만으로 계약이 되지 않습니다. 다른 사무소에서 옮기는 경우 기존 장부와 신고 이력의 인수·인계는 저희가 처리하고, 상담에서 알게 된 내용은 업무 목적 밖으로 쓰지 않습니다."
+      "text": "전화나 신청서로 사업 형태와 궁금한 지점을 확인하고, 계약서·등기·장부·신고 이력을 본 뒤 필요한 업무와 비용을 서면으로 안내합니다. 최초 상담은 비용 없이 진행하며, 상담만으로 계약이 되지 않습니다. 다른 사무소에서 옮기는 경우 기존 장부와 신고 이력의 인수·인계는 저희가 처리하고, 상담에서 알게 된 내용은 업무 목적 밖으로 쓰지 않습니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "2026년 2기 부가세 확정신고 기한과 준비서류는 어떻게 되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "개인 일반과세자와 법인사업자의 2026년 2기 확정신고·납부 기한은 2027년 1월 25일(월)이고, 간이과세자도 같은 날까지 2026년 귀속분을 신고합니다. 매출·매입 세금계산서와 카드 전표, 통장 거래내역, 플랫폼 정산서, 상가·지식산업센터는 임대차계약서, 해외직판은 수출실적명세서·외화입금증명을 준비하시면 됩니다. 일부가 비어 있어도 접수할 수 있고, 빠진 서류는 확인 뒤 알려 드립니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "프랜차이즈 본사·가맹점 세무에서 두 자격은 어떻게 나뉘나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "가맹거래사가 정보공개서 작성·정기변경과 가맹계약의 조건을 확인하고, 세무사가 가맹금·로열티·물류 공급의 부가세와 법인세·소득세 신고를 맡습니다. 계약서에 적힌 조건과 실제 계산서·신고 숫자가 어긋나지 않게 같은 사실관계로 맞추는 것이 핵심입니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "상가·지식산업센터를 분양받아 임대를 시작할 때 세무에서 먼저 볼 것은 무엇인가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "취득 시점의 부가세 과세·면세 비율과 공통매입세액 안분, 조기환급을 받은 뒤의 재계산, 임대료 부가세 신고, 취득세와 이후 양도 시점의 세부담입니다. 면세 임차인이 늘거나 사용 실태가 바뀌면 추징 위험이 생기므로 임대차계약서와 실제 사용 내역을 함께 확인합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "온라인 판매·해외직판 매출은 무엇부터 확인하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "정산금은 매출 총액이 아니므로 판매·수수료·반품·쿠폰을 분리한 정산서와 통장 입금을 대조하는 것부터 시작합니다. 해외 판매는 직수출·간접수출 등 거래 형태와 수출실적명세서·외화입금증명 보유 여부를 확인해 영세율 적용 가능성을 판단합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "법인전환은 언제 검토하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "소득 규모가 커져 개인 종합소득세율 구간이 높아질 때, 인건비와 사업용 자산이 늘 때, 거래처가 법인과의 계약을 요구할 때 검토합니다. 전환 시점에 따라 세부담과 부가세·자산 이전 처리가 달라지므로, 1~2년 앞을 두고 사업계획과 함께 비교합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "기장은 언제부터 해야 하고, 무엇을 준비하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "사업자등록 뒤 첫 매출이 생기면 장부가 필요합니다. 매입 세금계산서·카드 전표·현금영수증과 판매 내역을 월 단위로 모아 두면 부가세와 종합소득세 신고 때 다시 모으지 않아도 됩니다. 간이과세 여부와 관계없이 소득세 신고에는 증빙이 필요합니다."
      }
     }
    ]
@@ -1066,7 +1103,7 @@ html.vatm-lock{overflow:hidden}
 <!-- ============================ HEADER ============================ -->
 <header class="head" id="head">
   <div class="wrap head__in">
-    <a class="logo" href="#top" aria-label="남택스컨설팅 · 온라인판매 해외직판 허브 홈">
+    <a class="logo" href="#top" aria-label="남택스컨설팅 대표 홈페이지">
       <svg class="logo__mark" viewBox="0 0 64 64" role="img" aria-label="남택스컨설팅 로고 마크">
         <defs>
           <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
@@ -1080,20 +1117,20 @@ html.vatm-lock{overflow:hidden}
       </svg>
       <span class="logo__txt">
         <b>남택스컨설팅</b>
-        <span>ONLINE &amp; GLOBAL COMMERCE TAX</span>
+        <span>NAMTAX CONSULTING · 4 LICENSES</span>
       </span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
-      <a href="#why">왜 다른가</a>
-      <a href="#works">업무 분야</a>
-      <a href="#structure">과세 구분</a>
-      <a href="#cases">상담 사례</a>
+      <a href="#why">한 창구</a>
+      <a href="#fields">전문 분야</a>
+      <a href="#licenses">네 자격</a>
       <a href="#who">대표 세무사</a>
       <a href="#faq">FAQ</a>
+      <a href="#visit">오시는 길</a>
     </nav>
     <div class="head__cta">
       <a class="head__tel" href="tel:0269523198"><span>사무실</span>02-6952-3198</a>
-      <a class="btn btn--primary btn--sm" href="#consult">상담 신청</a>
+      <a class="btn btn--primary btn--sm" href="#vat">상담·부가세 접수</a>
     </div>
   </div>
 </header>
@@ -1103,68 +1140,66 @@ html.vatm-lock{overflow:hidden}
 <section class="hero" id="top">
   <div class="wrap hero__in">
     <div class="hero__copy">
-      <p class="eyebrow">세무사 · 경영지도사 · 온라인해외직판협회 위원</p>
-      <h1>스마트스토어·쿠팡·해외직판의<br>매출과 정산, 세금을<br><em>한 장부</em>로.</h1>
+      <p class="eyebrow">세무사 · 가맹거래사 · 경영지도사 · 공인중개사</p>
+      <h1>세무·가맹·경영·부동산을<br><em>한 흐름</em>으로.</h1>
       <p class="hero__sub">
-        플랫폼이 수수료를 떼고 입금하는 구조, 통장에는 잡히지 않는 광고비, 해외로 나간 재화의 영세율과 증빙까지.
-        온라인 판매 사업자의 신고는 일반 사업자와 다른 지점이 있습니다. 그 지점을 확인하고 장부에 반영합니다.
+        남성옥세무회계가 2016년 6월 서울 마곡에서 문을 열었습니다. 세무사·가맹거래사·경영지도사·공인중개사
+        네 자격으로 사업의 계약·부동산·장부·사업계획을 한 창구에서 확인합니다. 프랜차이즈 본사와 가맹점,
+        상가·지식산업센터, 온라인판매·해외직판, 창업과 법인전환까지 — 한 사업 안에서 얽힌 문제를
+        자격별 창구로 나눠 보지 않습니다.
       </p>
       <div class="hero__btns">
-        <a class="btn btn--primary" href="#consult">
-          상담 신청
+        <a class="btn btn--primary" href="#vat">
+          상담·부가세 접수
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a class="btn btn--line" href="tel:0269523198">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6.5 6.5L17 13l4 1.5v3A2.5 2.5 0 0 1 18.5 20C10.9 19.6 4.4 13.1 4 5.5A2.5 2.5 0 0 1 6.5 3z"/></svg>
-          02-6952-3198
+        <a class="btn btn--line" href="#fields">
+          전문 분야 보기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
       </div>
       <div class="hero__facts">
-        <span class="fact"><i></i>부가세 영세율·수출실적명세서</span>
-        <span class="fact"><i></i>플랫폼·PG·페이팔 정산 대사</span>
-        <span class="fact fact--warm"><i></i>구매대행 순액 vs 사입·위탁 구분</span>
+        <span class="fact"><i></i>4자격 · 세무·가맹·경영·부동산</span>
+        <span class="fact"><i></i>2016년 6월 개업 · 서울 마곡</span>
+        <span class="fact fact--warm"><i></i>본사·가맹점 / 상가·지산 / 온라인직판</span>
       </div>
     </div>
 
-    <!-- 정산 대사 예시 카드 -->
-    <div class="dash" aria-label="월 정산 대사표 예시 화면">
+    <!-- 네 자격 카드 -->
+    <div class="dash lcard" aria-label="네 자격과 담당 업무 요약">
       <div class="dash__bar">
         <span class="dash__dots"><span></span><span></span><span></span></span>
-        <span>MONTHLY RECONCILIATION<span class="hide-sm"> / 예시 화면</span></span>
-        <b>1기 확정신고</b>
+        <span>FOUR LICENSES<span class="hide-sm"> / 한 사업, 네 개의 판단</span></span>
+        <b>2016.06 개업</b>
       </div>
       <div class="dash__body">
         <div class="dash__title">
-          <strong>정산서 · 통장 · 증빙 대조</strong>
-          <span>2026-11 마감</span>
+          <strong>자격별로 보는 것</strong>
+          <span>서울 마곡</span>
         </div>
         <div class="dash__cols">
-          <span>항목</span><span>금액</span><span>상태</span>
+          <span>자격</span><span>담당</span>
         </div>
-        <div class="dash__row">
-          <div class="dash__name">스마트스토어 정산<small>판매·수수료·반품 분리</small></div>
-          <div class="dash__amt">42,180,400<small>원</small></div>
-          <span class="st st--ok">대조 완료</span>
+        <div class="dash__row lrow">
+          <div class="lrow__lic">세무사</div>
+          <div class="lrow__what">기장·결산, 부가세·소득세·법인세 신고, 세무조사 대응<small>TAX</small></div>
         </div>
-        <div class="dash__row">
-          <div class="dash__name">쿠팡 그로스 정산<small>판매수수료 차감 후 입금</small></div>
-          <div class="dash__amt">28,940,300<small>원</small></div>
-          <span class="st st--ok">대조 완료</span>
+        <div class="dash__row lrow">
+          <div class="lrow__lic">가맹거래사</div>
+          <div class="lrow__what">정보공개서·가맹계약, 가맹금·로열티 구조<small>FRANCHISE</small></div>
         </div>
-        <div class="dash__row">
-          <div class="dash__name">해외 정산 (PayPal)<small>환율·수수료·보류금</small></div>
-          <div class="dash__amt">USD 8,412<small>영세율 대상</small></div>
-          <span class="st st--chk">증빙 확인</span>
+        <div class="dash__row lrow">
+          <div class="lrow__lic">경영지도사</div>
+          <div class="lrow__what">수익구조·사업계획, 법인전환·기업진단<small>MANAGEMENT</small></div>
         </div>
-        <div class="dash__row">
-          <div class="dash__name">수출실적명세서<small>외화입금증명과 연결</small></div>
-          <div class="dash__amt">7 건<small>첨부서류</small></div>
-          <span class="st st--chk">발급 확인</span>
+        <div class="dash__row lrow">
+          <div class="lrow__lic">공인중개사</div>
+          <div class="lrow__what">상가·지산 입지, 임대차·권리금·양도<small>REALTY</small></div>
         </div>
       </div>
       <div class="dash__foot">
-        <p>플랫폼 입금액과 장부 매출의 차이 <b>0원</b><br>남은 확인 항목 <b>2건</b></p>
-        <div class="dash__seal" aria-hidden="true"><span>남택스<br>대사표</span></div>
+        <p>남성옥세무회계 · 남택스컨설팅<br>두산더랜드파크 C동 <b>417~419호</b></p>
+        <div class="dash__seal" aria-hidden="true"><span>4자격<br>한 창구</span></div>
       </div>
     </div>
   </div>
@@ -1176,13 +1211,13 @@ html.vatm-lock{overflow:hidden}
     <div class="vat__copy">
       <p class="vat__kick">2026년 2기 부가가치세 · 확정신고</p>
       <h2 class="vat__title" id="vatTitle">2026년 2기 부가세 신고대리,<br><span>사전 접수</span> 받습니다</h2>
-      <p class="vat__sub">신고기한은 <b>2027년 1월 25일(월)</b>입니다. 12월에 플랫폼 정산서와 통장 입금, 수출 증빙을 미리 맞춰 두면 1월 신고가 가벼워집니다. 일반·간이·법인 사업자 모두 접수할 수 있습니다.</p>
+      <p class="vat__sub">신고기한은 <b>2027년 1월 25일(월)</b>입니다. 개인 일반·간이사업자와 법인사업자가 모두 해당합니다. 12월에 장부·증빙을 미리 맞춰 두면 1월 신고가 가벼워집니다. 프랜차이즈 본사·가맹점, 상가·지식산업센터, 온라인판매·해외직판 사업자도 같은 창구에서 접수합니다.</p>
       <ul class="vat__meta">
           <li><b>2027.01.25</b><span>2기 확정신고 기한</span></li>
-          <li><b>정산 대사</b><span>플랫폼·PG·페이팔</span></li>
-          <li><b>영세율</b><span>수출실적명세서·외화입금증명</span></li>
+          <li><b>일반·간이·법인</b><span>개인·법인 사업자 모두</span></li>
+          <li><b>4자격 세무사</b><span>신고·계약·부동산 함께</span></li>
       </ul>
-      <p class="vat__prep"><b>준비서류</b>플랫폼 정산서(스마트스토어·쿠팡·자사몰 등), 통장·PG 거래내역, 매입 세금계산서, 수출실적명세서와 외화입금증명(수출·해외직판이 있는 경우)</p>
+      <p class="vat__prep"><b>준비서류</b>매출·매입 세금계산서와 카드 전표, 통장 거래내역, 플랫폼 정산서(스마트스토어·쿠팡·자사몰 등), 임대차계약서(상가·지식산업센터), 수출실적명세서·외화입금증명(수출·해외직판인 경우)</p>
     </div>
 
     <div class="vat__card">
@@ -1210,7 +1245,7 @@ html.vatm-lock{overflow:hidden}
           </fieldset>
           <label class="vat__f vat__full" id="vatBizWrap">
             <span>업종 <em>필수</em></span>
-            <input id="vatBiz" type="text" maxlength="60" placeholder="예) 온라인 의류 / 식품 / 해외직판">
+            <input id="vatBiz" type="text" maxlength="60" placeholder="예) 프랜차이즈 본사 / 상가 임대 / 온라인판매">
           </label>
         </div>
 
@@ -1238,18 +1273,24 @@ html.vatm-lock{overflow:hidden}
 </section>
 <!-- VAT-SECTION:END -->
 
-<!-- ============================ 채널 밴드 ============================ -->
-<div class="band">
-  <div class="wrap band__in">
-    <span class="band__label">다루는 채널</span>
-    <div class="band__list">
-      <span class="hl">스마트스토어</span>
-      <span class="hl">쿠팡</span>
-      <span>11번가</span><span>지마켓·옥션</span>
-      <span>자사몰 (카페24·쇼피파이)</span>
-      <span>아마존</span><span>쇼피</span><span>큐텐</span><span>라쿠텐</span>
-      <span>페이팔·스트라이프</span>
-      <span>구매대행·역직구</span>
+<!-- ============================ 네 자격 밴드 ============================ -->
+<div class="band licband">
+  <div class="wrap licband__in">
+    <div class="licband__item">
+      <b>세무사</b>
+      <span>기장·결산 · 부가세·소득세·법인세 신고 · 세무조사 대응</span>
+    </div>
+    <div class="licband__item">
+      <b>가맹거래사</b>
+      <span>정보공개서 · 가맹계약 · 가맹금·로열티 구조</span>
+    </div>
+    <div class="licband__item">
+      <b>경영지도사</b>
+      <span>수익구조·사업계획 · 기업진단 · 법인전환 검토</span>
+    </div>
+    <div class="licband__item">
+      <b>공인중개사</b>
+      <span>상가·지식산업센터 입지 · 임대차·권리금</span>
     </div>
   </div>
 </div>
@@ -1258,49 +1299,50 @@ html.vatm-lock{overflow:hidden}
 <section class="sec dark" id="why">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-num">01 / WHY</p>
-      <h2 class="h2">온라인 판매 세무는<br>매출 총액에서 시작하지 않습니다</h2>
+      <p class="sec-num">01 / WHY ONE DESK</p>
+      <h2 class="h2">한 사업의 문제는<br>자격 하나로 끝나지 않습니다</h2>
       <p class="lead">
-        같은 1억 원의 매출이라도, 플랫폼 수수료를 떼고 들어왔는지·해외로 나간 재화인지·대행 수수료인지에 따라
-        신고서에 적히는 값과 증빙이 달라집니다. 먼저 거래 구조를 확인하는 이유입니다.
+        가맹계약서에 적힌 로열티가 부가세 신고 숫자와 연결되고, 상가를 산 시점이 부가세 환급과 임대 수익을 바꿉니다.
+        계약·부동산·장부·사업계획이 다른 창구에서 따로 움직이면 어느 한 곳에서 어긋나기 시작합니다.
+        네 자격을 한 창구에 두는 이유입니다.
       </p>
     </div>
     <div class="probs">
       <article class="prob">
         <p class="prob__n">01</p>
-        <h3>입금액과 매출이<br>같지 않습니다</h3>
-        <p>플랫폼은 판매수수료·쿠폰·반품을 차감한 뒤 정산합니다. 통장에 찍힌 금액을 그대로 매출로 적으면 신고가 어긋납니다.</p>
-        <span class="prob__tag">정산 구조</span>
+        <h3>계약과 신고가<br>따로 움직입니다</h3>
+        <p>정보공개서에 적힌 가맹금·로열티·물류 공급 조건이 본사의 부가세와 결산 숫자에 그대로 반영됩니다. 계약을 본 사람과 신고를 하는 사람이 다르면 그 사이가 비어 있습니다.</p>
+        <span class="prob__tag">프랜차이즈</span>
       </article>
       <article class="prob">
         <p class="prob__n">02</p>
-        <h3>비용이 매출에서<br>이미 빠져 있습니다</h3>
-        <p>판매수수료, 배송·풀필먼트비, 메타·네이버 광고비. 정산서에 차감된 항목을 경비로 세워야 과세표준이 맞습니다.</p>
-        <span class="prob__tag">경비 증빙</span>
+        <h3>부동산을 산 시점이<br>세금을 바꿉니다</h3>
+        <p>상가·지식산업센터를 분양받아 임대를 시작하면 조기환급 이후 안분·재계산, 취득세와 양도세까지 취득 시점에 함께 봐야 합니다. 나중에 한 가지씩 따로 풀면 비용이 커집니다.</p>
+        <span class="prob__tag">상가·지산</span>
       </article>
       <article class="prob">
         <p class="prob__n">03</p>
-        <h3>해외 판매에는<br>증빙이 따라붙습니다</h3>
-        <p>영세율은 “수출했다”는 사실만으로 적용되지 않습니다. 수출실적명세서, 외화 입금 증명 같은 첨부서류가 함께 있어야 합니다.</p>
-        <span class="prob__tag">영세율</span>
+        <h3>판매 구조가<br>매출을 바꿉니다</h3>
+        <p>직영·가맹, 사입·위탁·직판, 플랫폼 정산과 구매대행. 같은 금액이라도 매출로 잡는 값과 갖춰야 할 증빙이 달라집니다.</p>
+        <span class="prob__tag">세무·기장</span>
       </article>
       <article class="prob">
         <p class="prob__n">04</p>
-        <h3>거래 형태에 따라<br>과세가 다릅니다</h3>
-        <p>구매대행(대행 수수료), 사입(재화 매출), 위탁판매는 매출로 잡는 금액이 다릅니다. 섞여 있으면 추징 위험이 생깁니다.</p>
-        <span class="prob__tag">과세 구분</span>
+        <h3>사업계획이<br>신고 숫자와 연결됩니다</h3>
+        <p>수익구조와 자금 계획, 법인전환 시점은 세부담과 함께 판단해야 합니다. 숫자를 먼저 정하고 세금을 맞추는 순서가 아닙니다.</p>
+        <span class="prob__tag">경영지도</span>
       </article>
     </div>
   </div>
 </section>
 
 <!-- ============================ 업무 분야 ============================ -->
-<section class="sec" id="works">
+<section class="sec" id="fields">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-num">02 / SCOPE OF WORK</p>
-      <h2 class="h2">업무 범위</h2>
-      <p class="lead">상담에서 확인하는 순서대로 정리했습니다. 각 항목은 개별 사업의 계약·정산 방식에 따라 적용 범위가 달라지므로, 착수 전에 확인하고 서면으로 안내합니다.</p>
+      <p class="sec-num">02 / FIVE AREAS</p>
+      <h2 class="h2">다섯 갈래로 나눠 봅니다</h2>
+      <p class="lead">한 창구에서 상담하되, 판단 기준과 이어지는 페이지를 따로 두었습니다. 해당하는 카드에서 바로 접수하거나 그 분야의 안내 페이지로 이동하세요. 각 항목의 적용 범위는 계약·등기·신고 이력을 확인한 뒤 서면으로 안내합니다.</p>
     </div>
 
     <div class="works">
@@ -1308,151 +1350,151 @@ html.vatm-lock{overflow:hidden}
         <div class="work__top">
           <div class="work__num">01</div>
           <div>
-            <h3>수출 영세율과 증빙 관리</h3>
-            <span class="work__sub">ZERO-RATE / EXPORT EVIDENCE</span>
+            <h3>세무·기장·신고</h3>
+            <span class="work__sub">TAX · BOOKKEEPING &amp; FILING</span>
           </div>
         </div>
         <ul class="work__list">
-          <li>거래 형태별 영세율 적용 요건 확인 — <b>직수출·간접수출·내국신용장</b> 등 어느 유형인지 먼저 구분</li>
-          <li>수출실적명세서 발급·검토와 <b>외화 입금 내역 대사</b>(입금 시점·환율·수수료)</li>
-          <li>영세율 첨부서류 요건 점검, 신고서 작성과 신고</li>
-          <li>영세율 적용이 어려운 거래는 그 사유를 정리해 과세 매출로 처리</li>
+          <li>법인·개인 <b>세무기장과 결산</b>, 월·분기 장부 마감</li>
+          <li>부가세(1기·2기)·종합소득세·법인세·원천세 <b>신고</b></li>
+          <li>세무조사·사후검증 자료 준비, <b>경정청구</b> 검토</li>
+          <li>신고 전 <b>예상 세액</b>과 증빙 누락 항목 안내</li>
         </ul>
-        <p class="work__note"><b>확인:</b> 결제대행(PG)·플랫폼을 거친 대금은 “수출자”가 누구로 표시되는지에 따라 증빙 요건이 달라집니다.</p>
+        <a class="work__go" href="#vat">상담·부가세 접수
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
       </article>
 
       <article class="work rv">
         <div class="work__top">
           <div class="work__num">02</div>
           <div>
-            <h3>플랫폼·PG 정산 대사</h3>
-            <span class="work__sub">SETTLEMENT RECONCILIATION</span>
+            <h3>프랜차이즈 본사·가맹점</h3>
+            <span class="work__sub">FRANCHISE HQ &amp; MEMBERS</span>
           </div>
         </div>
         <ul class="work__list">
-          <li>스마트스토어·쿠팡 등 <b>정산내역서를 판매·수수료·반품·쿠폰으로 분해</b></li>
-          <li>PG·간편결제 입금 내역과 주문 데이터 대조, 정산 주기 차이 정리</li>
-          <li>페이팔·스트라이프 등 해외 정산의 <b>환율·수수료·보류금</b> 처리</li>
-          <li>월별 대사표를 남겨 신고 때마다 같은 기준으로 확인</li>
+          <li>정보공개서 작성·정기변경, 가맹계약 검토 — <b>가맹거래사</b></li>
+          <li>가맹금·로열티·물류 공급의 <b>부가세 처리</b></li>
+          <li>본부 법인전환과 가맹사업 회계·결산</li>
+          <li>가맹점 창업자의 초기 비용·매입세액 확인</li>
         </ul>
-        <p class="work__note"><b>확인:</b> 여러 스토어·여러 사업자로 나뉜 경우 계정별 매출 합산 기준을 먼저 정합니다.</p>
+        <a class="work__go work__go--out" href="https://namtaxfc.com/">프랜차이즈 세무 안내 페이지
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
       </article>
 
       <article class="work rv">
         <div class="work__top">
           <div class="work__num">03</div>
           <div>
-            <h3>수수료·광고비·물류비 경비 처리</h3>
-            <span class="work__sub">COST &amp; EVIDENCE</span>
+            <h3>상가·지식산업센터·부동산 세무</h3>
+            <span class="work__sub">RETAIL · KIC · REALTY</span>
           </div>
         </div>
         <ul class="work__list">
-          <li>플랫폼 판매수수료, 메타·네이버 등 <b>광고비</b>, 풀필먼트·배송비의 경비 인식</li>
-          <li>세금계산서·카드·현금영수증이 없는 해외 결제의 <b>증빙 보완 방법</b> 정리</li>
-          <li>재고·원가와 매출원가의 연결, 사입·위탁 재고의 구분</li>
-          <li>부가세 매입세액 공제 가능·불가 항목 구분</li>
+          <li>임대 개시 수분양자의 <b>부가세</b> — 조기환급·과세·면세 안분·재계산</li>
+          <li>임대차·보증금 운용과 <b>권리금</b> 구조의 세무 처리</li>
+          <li>취득세·재산세·양도세, 매입과 양도 시점 검토</li>
+          <li>입지·시세·상권 검토 — <b>공인중개사</b></li>
         </ul>
-        <p class="work__note"><b>확인:</b> 광고비를 개인 카드로 결제한 경우, 사업 관련성과 증빙을 함께 정리해야 합니다.</p>
+        <a class="work__go" href="https://namtnc.com/jisan.html">지산·상가 부가세 안내
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
       </article>
 
       <article class="work rv">
         <div class="work__top">
           <div class="work__num">04</div>
           <div>
-            <h3>판매 구조(과세 구분) 정리</h3>
-            <span class="work__sub">BUSINESS MODEL REVIEW</span>
+            <h3>온라인판매·해외직판 세무</h3>
+            <span class="work__sub">ONLINE &amp; GLOBAL COMMERCE</span>
           </div>
         </div>
         <ul class="work__list">
-          <li>구매대행에서 <b>대행 수수료(순액)</b>와 <b>상품 매출(총액)</b> 중 무엇인지 판단 기준 정리</li>
-          <li>사입·위탁·특약매입이 섞인 경우 거래별 매출·매입 인식 분리</li>
-          <li>해외 구매대행 과세표준 계산 특례의 <b>적용 요건 충족 여부</b> 검토</li>
-          <li>사업자 형태(간이·일반·법인) 전환 시점과 유불리 비교</li>
+          <li>플랫폼·PG·해외 정산 <b>대사</b> — 정산금은 매출 총액이 아닙니다</li>
+          <li>수출 영세율과 <b>수출실적명세서·외화입금증명</b></li>
+          <li>구매대행·사입·위탁의 <b>과세 구분</b></li>
+          <li>티쿤(Tqoon)·쇼피·큐텐·아마존 진출 구조 검토</li>
         </ul>
-        <p class="work__note"><b>확인:</b> 같은 셀러라도 상품권·면세 상품·중고 거래가 섞여 있으면 과세가 달라집니다.</p>
+        <a class="work__go" href="https://namtnc.com/global.html">해외직판·티쿤 셀러 안내
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
       </article>
 
       <article class="work rv work--wide">
         <div class="work__top">
           <div class="work__num">05</div>
           <div>
-            <h3>일본·해외직판 진출 구조와 기장·신고</h3>
-            <span class="work__sub">GLOBAL EXPANSION &amp; BOOKKEEPING</span>
+            <h3>경영지도·창업·자금·법인전환</h3>
+            <span class="work__sub">MANAGEMENT ADVISORY</span>
           </div>
         </div>
         <div class="work__split">
           <ul class="work__list">
-            <li>일본·아마존·쇼피 등 <b>판매 개시 시점의 사업자 형태·부가세 등록</b> 검토</li>
-            <li>해외 물류·반품·환불 처리의 회계 기준 정리</li>
-            <li>협회·파트너사와의 계약 구조에서 발생하는 <b>세무 이슈 검토</b></li>
+            <li>수익구조·사업계획·<b>기업진단</b> — 경영지도사</li>
+            <li>법인전환 시점과 세부담 비교</li>
+            <li>정책자금·지원사업 신청 준비</li>
           </ul>
           <ul class="work__list">
-            <li>부가세(영세율 포함)·종합소득세·법인세·원천세 신고</li>
-            <li>매월 장부 마감과 <b>신고 전 예상 세액 안내</b></li>
-            <li>세무조사·사후검증 대응 자료 준비</li>
+            <li>창업 초기 <b>사업자 형태·업종</b> 설계</li>
+            <li>프랜차이즈·상가 창업의 자금 구조</li>
+            <li>매년 사업 점검과 다음 단계 로드맵</li>
           </ul>
         </div>
+        <a class="work__go" href="#consult">경영지도 상담 신청
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
       </article>
     </div>
   </div>
 </section>
 
 <!-- ============================ 과세 구분 표 ============================ -->
-<section class="sec sec--tight" id="structure">
+<section class="sec sec--tight" id="licenses">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-num">03 / STRUCTURE</p>
-      <h2 class="h2">판매 구조별 과세 구분</h2>
-      <p class="lead">상담에서 가장 자주 확인하는 구분입니다. 내 사업이 어느 줄에 해당하는지 먼저 맞춰 보세요. 계약·정산 방식에 따라 판단이 달라지므로 최종 적용은 확인이 필요합니다.</p>
+      <p class="sec-num">03 / FOUR LICENSES</p>
+      <h2 class="h2">네 자격이 각각 보는 것</h2>
+      <p class="lead">같은 사실관계를 자격별로 나누어 확인하되, 결론은 한 곳에서 맞춥니다. 아래는 자격별로 주로 맡는 판단과 실제로 하는 일입니다.</p>
     </div>
 
     <div class="tbl-wrap rv">
       <div class="tbl-scroll">
-        <table class="tbl">
-          <caption>아래는 일반적인 구분 예시이며, 개별 거래의 계약서·정산 구조에 따라 달라질 수 있습니다.</caption>
+        <table class="tbl tbl--3">
+          <caption>자격별 업무는 법령상 업무 범위 안에서 진행합니다. 개별 사안의 판단은 계약서·등기·신고 이력을 확인한 뒤 정리합니다.</caption>
           <thead>
             <tr>
-              <th scope="col">거래 형태</th>
-              <th scope="col">매출로 잡는 금액</th>
-              <th scope="col">부가세</th>
-              <th scope="col">확인·증빙 포인트</th>
+              <th scope="col">자격</th>
+              <th scope="col">주로 맡는 판단</th>
+              <th scope="col">실제로 하는 일</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <th scope="row">구매대행<br><span class="mini">대행 수수료</span></th>
-              <td data-label="매출로 잡는 금액">실제 판매가에서 매입가를 뺀 <b>대행 수수료</b></td>
-              <td data-label="부가세">용역 공급, 과세</td>
-              <td data-label="확인·증빙 포인트">주문·결제·배송 소명자료. 특례 적용 요건은 별도 검토</td>
+              <th scope="row">세무사<br><span class="mini">TAX ACCOUNTANT</span></th>
+              <td data-label="주로 맡는 판단">세무 처리와 신고 의무</td>
+              <td data-label="실제로 하는 일"><b>기장·결산</b>, 부가세·종합소득세·법인세·원천세 신고, 세무조사·사후검증 대응, 경정청구 검토</td>
             </tr>
             <tr>
-              <th scope="row">사입 판매<br><span class="mini">재화 매출</span></th>
-              <td data-label="매출로 잡는 금액">판매금액 <b>전액</b></td>
-              <td data-label="부가세">과세 (수출은 영세율)</td>
-              <td data-label="확인·증빙 포인트">매입세금계산서, 수입신고필증, 재고 실사</td>
+              <th scope="row">가맹거래사<br><span class="mini">FRANCHISE CONSULTANT</span></th>
+              <td data-label="주로 맡는 판단">가맹계약과 정보공개서의 적법성</td>
+              <td data-label="실제로 하는 일"><b>정보공개서</b> 작성·정기변경, 가맹계약 검토, 가맹금·로열티와 물류 공급 구조 점검</td>
             </tr>
             <tr>
-              <th scope="row">위탁판매<br><span class="mini">특약매입</span></th>
-              <td data-label="매출로 잡는 금액">판매금액 전액 매출 + 매입 동시 인식</td>
-              <td data-label="부가세">재화 공급, 과세</td>
-              <td data-label="확인·증빙 포인트">위탁 거래 명세, 정산 방식 확인</td>
+              <th scope="row">경영지도사<br><span class="mini">MANAGEMENT CONSULTANT</span></th>
+              <td data-label="주로 맡는 판단">수익구조와 사업성</td>
+              <td data-label="실제로 하는 일"><b>사업계획·기업진단</b>, 법인전환 시점 검토, 정책자금·지원사업 신청 준비</td>
             </tr>
             <tr>
-              <th scope="row">해외직판<br><span class="mini">직수출</span></th>
-              <td data-label="매출로 잡는 금액">수출금액</td>
-              <td data-label="부가세">영세율</td>
-              <td data-label="확인·증빙 포인트">수출실적명세서, 외화입금증명, 선적·운송 서류</td>
-            </tr>
-            <tr>
-              <th scope="row">자사몰<br><span class="mini">자체 결제</span></th>
-              <td data-label="매출로 잡는 금액">주문금액 (PG 정산 전)</td>
-              <td data-label="부가세">과세</td>
-              <td data-label="확인·증빙 포인트">PG 정산서와 취소·환불 내역, 배송비 처리</td>
+              <th scope="row">공인중개사<br><span class="mini">LICENSED REALTOR</span></th>
+              <td data-label="주로 맡는 판단">부동산 거래와 임대차</td>
+              <td data-label="실제로 하는 일">상가·지식산업센터 <b>입지·시세</b> 검토, 임대차·권리금, 매입과 임대 수익 구조 확인</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="tbl-foot">같은 셀러 안에서 구매대행과 사입이 섞여 있으면, 매출을 어떻게 나눠 적었는지가 사후검증에서 가장 먼저 확인되는 지점입니다. 상담 시 정산서와 계약 구조를 함께 봅니다.</p>
+      <p class="tbl-foot">세무사 업무는 세무사가, 중개 업무는 공인중개사가 각각 수행합니다. 한 사업에서 여러 자격의 판단이 필요한 경우에도 확인한 사실관계는 한 번만 정리하고, 자격별 결론이 서로 어긋나지 않게 맞춥니다.</p>
     </div>
   </div>
 </section>
@@ -1468,27 +1510,27 @@ html.vatm-lock{overflow:hidden}
       <article class="step rv">
         <div class="step__dot">01</div>
         <h3>상담 접수</h3>
-        <p>전화·이메일·아래 신청서로 연락 주시면 현황을 먼저 확인합니다. 최초 상담은 비용 없이 진행합니다.</p>
+        <p>전화·이메일·아래 신청서로 연락 주시면 사업 형태와 궁금한 지점을 먼저 듣습니다. 최초 상담은 비용 없이 진행합니다.</p>
       </article>
       <article class="step rv">
         <div class="step__dot">02</div>
-        <h3>정산·증빙 진단</h3>
-        <p>플랫폼 정산서, 통장 입금, 수출 증빙, 사업자 형태를 확인해 어긋난 지점을 정리합니다.</p>
+        <h3>사실관계 확인</h3>
+        <p>계약서·등기·장부·신고 이력을 확인해 어긋난 지점과 확인이 필요한 부분을 정리합니다.</p>
       </article>
       <article class="step rv">
         <div class="step__dot">03</div>
-        <h3>과세 구분·범위 제안</h3>
-        <p>거래 형태를 어떻게 구분해 신고할지, 필요한 업무와 비용을 서면으로 안내합니다.</p>
+        <h3>자격별 검토</h3>
+        <p>세무·가맹·부동산·경영 판단이 필요한 부분을 각각 확인해 한 장의 정리로 모읍니다.</p>
       </article>
       <article class="step rv">
         <div class="step__dot">04</div>
-        <h3>업무 수행</h3>
-        <p>장부 마감, 정산 대사표 관리, 부가세·소득세·법인세 신고를 진행합니다.</p>
+        <h3>범위·비용 제안</h3>
+        <p>필요한 업무와 순서, 비용을 서면으로 안내합니다. 상담만으로 계약되지 않습니다.</p>
       </article>
       <article class="step rv is-last">
         <div class="step__dot">05</div>
-        <h3>정기 점검</h3>
-        <p>신고 전 예상 세액과 증빙 누락 항목을 미리 확인해 알려드립니다.</p>
+        <h3>수행과 점검</h3>
+        <p>신고·계약·자문을 진행하고, 신고 전 예상 세액과 남은 쟁점을 미리 알려 드립니다.</p>
       </article>
     </div>
   </div>
@@ -1500,43 +1542,43 @@ html.vatm-lock{overflow:hidden}
     <div class="sec-head">
       <p class="sec-num">05 / CASES</p>
       <h2 class="h2">상담에서 자주 만나는 유형</h2>
-      <p class="lead">온라인 판매·해외직판 상담에서 반복적으로 나오는 질문을 유형별로 정리했습니다.</p>
+      <p class="lead">프랜차이즈·상가·온라인판매·법인전환 상담에서 반복해 나오는 질문을 유형별로 정리했습니다.</p>
     </div>
     <div class="cases">
       <article class="case rv">
-        <span class="case__tag">스마트스토어</span>
-        <p class="case__q">스토어를 여러 개 운영하는데, 매출이 제대로 합산되고 있는지 확신이 없습니다.</p>
-        <p class="case__a"><b>HOW</b>계정별 정산자료를 한 장부로 묶고, 기간별로 빠진 매출이 있는지 대조합니다. 차이가 확인되면 수정신고 여부를 함께 판단합니다.</p>
+        <span class="case__tag">프랜차이즈 본사</span>
+        <p class="case__q">가맹점에 물류를 공급하고 로열티를 받는데, 신고할 때 어디까지 매출로 잡아야 하는지 확신이 없습니다.</p>
+        <p class="case__a"><b>HOW</b>물류 공급(재화)과 로열티·가맹비(용역)를 계약 조건대로 나누고, 정보공개서에 적힌 항목과 실제 계산서 발행이 맞는지 대조합니다.</p>
       </article>
       <article class="case rv">
-        <span class="case__tag">쿠팡</span>
-        <p class="case__q">정산금과 세금계산서 매출이 매번 달라 신고 때마다 며칠씩 걸립니다.</p>
+        <span class="case__tag">가맹점 창업</span>
+        <p class="case__q">가맹점을 열면서 본사에 낸 가맹비와 인테리어 비용은 어디까지 비용으로 볼 수 있나요?</p>
+        <p class="case__a"><b>HOW</b>가맹비·교육비·인테리어·집기 등 지출 항목과 증빙을 구분해, 매입세액과 필요경비 처리 기준을 정리합니다.</p>
+      </article>
+      <article class="case rv">
+        <span class="case__tag">상가·지식산업센터</span>
+        <p class="case__q">지식산업센터를 분양받아 임대를 시작했고 1기 신고에서 조기환급을 받았습니다. 2기에는 무엇을 확인해야 하나요?</p>
+        <p class="case__a"><b>HOW</b>면세 임차인 비율에 따른 공통매입세액 안분과 재계산, 임대료 신고, 이후 양도 시점의 세부담까지 함께 점검합니다.</p>
+      </article>
+      <article class="case rv">
+        <span class="case__tag">온라인판매</span>
+        <p class="case__q">쿠팡·스마트스토어 정산금과 매출이 매번 달라 신고 때마다 며칠씩 걸립니다.</p>
         <p class="case__a"><b>HOW</b>정산내역을 판매·수수료·반품·쿠폰으로 분해하는 표준 양식을 만들고, 매월 같은 기준으로 대조합니다.</p>
       </article>
       <article class="case rv">
-        <span class="case__tag">해외 구매대행</span>
-        <p class="case__q">구매대행 매출을 총액으로 신고해야 하는지, 수수료만 신고하면 되는지 모르겠습니다.</p>
-        <p class="case__a"><b>HOW</b>계약 형태와 결제·배송 흐름을 확인해 순액인지 총액인지 판단하고, 그 기준에 맞는 소명자료 보관 체계를 세팅합니다.</p>
-      </article>
-      <article class="case rv">
-        <span class="case__tag">수출 영세율</span>
-        <p class="case__q">해외로 나가는 물건인데 영세율을 적용해도 되는지, 증빙은 무엇을 남겨야 하는지 궁금합니다.</p>
-        <p class="case__a"><b>HOW</b>수출 유형을 먼저 구분하고, 수출실적명세서·외화입금증명 등 첨부서류 요건과 실제 보유 서류를 맞춰 봅니다.</p>
-      </article>
-      <article class="case rv">
-        <span class="case__tag">해외 정산</span>
-        <p class="case__q">페이팔로 받은 돈이 환율 때문에 금액이 계속 달라집니다.</p>
-        <p class="case__a"><b>HOW</b>정산 통화·환율 적용 시점·수수료·보류금을 분리해 기록하는 방식을 정하고, 매출과 입금의 차이를 설명할 수 있게 정리합니다.</p>
-      </article>
-      <article class="case rv">
-        <span class="case__tag">사업자 형태</span>
+        <span class="case__tag">법인전환</span>
         <p class="case__q">매출이 늘었는데 개인사업자로 계속 가야 할지 법인으로 바꿔야 할지 모르겠습니다.</p>
-        <p class="case__a"><b>HOW</b>소득 규모·인건비·부가세 구조를 기준으로 개인·법인 세부담을 비교해 전환 시점과 방식을 검토합니다.</p>
+        <p class="case__a"><b>HOW</b>소득 규모·인건비·부가세 구조를 기준으로 개인·법인 세부담을 비교하고, 전환 시점과 절차를 정리합니다.</p>
+      </article>
+      <article class="case rv">
+        <span class="case__tag">경정청구·세무조사</span>
+        <p class="case__q">지난 신고에서 빠뜨린 매입이 있는 것 같습니다. 지금이라도 바로잡을 수 있나요?</p>
+        <p class="case__a"><b>HOW</b>신고 이력과 증빙을 확인해 경정청구 가능 여부와 기한을 판단하고, 세무조사·사후검증 대응 자료와 함께 정리합니다.</p>
       </article>
     </div>
     <p class="disclaim">
       위 내용은 상담에서 반복적으로 접하는 <b>유형을 정리한 예시</b>이며, 특정 고객의 후기나 실제 처리 결과를 의미하지 않습니다.
-      개별 사안은 계약 구조·증빙·신고 이력에 따라 결과가 달라지므로, 적용 전 확인이 필요합니다.
+      개별 사안은 계약 구조·등기·증빙·신고 이력에 따라 결과가 달라지므로, 적용 전 확인이 필요합니다.
     </p>
   </div>
 </section>
@@ -1552,9 +1594,9 @@ html.vatm-lock{overflow:hidden}
       <div class="who rv">
         <div class="who__avatar" aria-hidden="true">남</div>
         <h3>세무사 남성옥</h3>
-        <p class="who__role">남택스컨설팅 대표 · 세무사 · 경영지도사</p>
+        <p class="who__role">남택스컨설팅 대표 · 세무사 · 가맹거래사 · 경영지도사 · 공인중개사</p>
         <div class="who__lic">
-          <span>세무사</span><span>경영지도사</span><span>가맹거래사</span><span>공인중개사</span>
+          <span>세무사</span><span>가맹거래사</span><span>경영지도사</span><span>공인중개사</span>
           <span style="background:var(--ink);color:#fff;border-color:var(--ink)">온라인해외직판협회 위원</span>
         </div>
         <div class="who__cont">
@@ -1574,6 +1616,10 @@ html.vatm-lock{overflow:hidden}
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
             서울 강서구 마곡중앙로 161-8 C동 417·418·419호
           </div>
+          <div>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.7h17M8 3v4M16 3v4"/></svg>
+            2016년 6월 개업 · 남성옥세무회계
+          </div>
         </div>
       </div>
 
@@ -1587,10 +1633,11 @@ html.vatm-lock{overflow:hidden}
           <li><span>경기도시장상권진흥원</span><b>SOS소상공인 전문상담위원</b></li>
           <li><span>한국세무사회</span><b>국제협력위원</b></li>
           <li><span>한국세무사회</span><b>중소기업위원회 상임위원</b></li>
+          <li><span>온라인해외직판협회</span><b>위원</b></li>
         </ol>
         <p class="ab-note">
           위 활동은 해당 기관의 위촉을 근거로 기재했습니다. 공적 상담 창구에서 다룬 소상공인·중소기업 사례 경험을
-          온라인 판매 사업자의 신고 구조 확인에 적용합니다.
+          프랜차이즈·상가·온라인판매 사업의 구조 확인에 적용합니다.
         </p>
       </div>
     </div>
@@ -1607,40 +1654,36 @@ html.vatm-lock{overflow:hidden}
         <div class="faq" data-aeo="faq">
 <!-- FAQ-ITEMS:START -->
         <details class="faq__item" open>
-          <summary class="faq__q">온라인 판매 사업자도 2026년 2기 부가세 확정신고 기한이 같나요?</summary>
-          <div class="faq-a"><p>같습니다. 개인 일반과세자와 법인사업자의 2026년 2기 확정신고·납부 기한은 2027년 1월 25일(월)이고, 간이과세자도 같은 날까지 2026년 귀속분을 신고합니다. 플랫폼 정산서와 통장 입금이 어긋나는 건은 12월에 미리 대사해 두면 신고 기한에 쫓기지 않습니다.</p></div>
-        </details>
-        <details class="faq__item">
-          <summary class="faq__q">온라인 판매 사업자의 부가세 신고대리, 무엇을 준비하면 되나요?</summary>
-          <div class="faq-a"><p>플랫폼 정산서(스마트스토어·쿠팡·11번가·자사몰 등), PG·페이팔 정산 내역, 통장 거래내역, 매입 세금계산서와 카드 전표를 준비해 주시면 됩니다. 수출·해외직판 매출이 있으면 수출실적명세서와 외화입금증명도 함께 봅니다. 자료가 일부 비어 있어도 접수할 수 있고, 빠진 서류는 확인한 뒤 알려 드립니다.</p></div>
-        </details>
-        <details class="faq__item">
-          <summary class="faq__q">부가세 신고에서 4자격은 실제로 어떻게 쓰이나요?</summary>
-          <div class="faq-a"><p>부가세 신고 자체는 세무사 업무이지만, 판매 구조(구매대행·사입·위탁)와 창고·상가 임대차, 본사 가맹계약이 함께 얽히면 판단할 지점이 늘어납니다. 세무사가 신고를, 가맹거래사가 가맹계약과 정보공개서를, 공인중개사가 창고·상가 임대차를, 경영지도사가 사업계획과 수익구조를 같은 사실관계로 확인해 신고 숫자와 계약 조건이 어긋나지 않게 맞춥니다.</p></div>
-        </details>
-        <details class="faq__item">
-          <summary class="faq__q">정산금으로 통장에 들어온 금액이 전부 매출인가요?</summary>
-          <div class="faq-a"><p>아닙니다. 플랫폼은 판매수수료·쿠폰·반품을 차감한 뒤 정산하므로 입금액은 매출 총액이 아닙니다. 판매 기준으로 매출을 잡고 차감된 수수료와 광고비를 비용으로 세워야 장부와 신고서가 맞습니다. 구매대행은 대행 수수료만 매출로 보는 구조와 상품 판매 전체를 매출로 보는 구조가 있으므로, 계약 형태를 먼저 확인합니다.</p></div>
-        </details>
-        <details class="faq__item">
-          <summary class="faq__q">수출 영세율을 받으려면 어떤 첨부서류가 필요한가요?</summary>
-          <div class="faq-a"><p>영세율은 수출했다는 사실만으로 적용되지 않고, 수출실적명세서와 외화 입금 증명, 선적·운송 서류 같은 첨부서류가 함께 있어야 합니다. 결제대행이나 플랫폼을 거친 대금은 수출자가 누구로 표시되는지에 따라 요건이 달라집니다. 보유한 서류를 먼저 확인한 뒤 적용 가능 여부를 판단하고, 요건을 갖추지 못한 거래는 사유를 정리해 과세 매출로 처리합니다.</p></div>
-        </details>
-        <details class="faq__item">
-          <summary class="faq__q">일본 직판(라쿠텐·큐텐·아마존재팬) 세무는 국내 판매와 무엇이 다른가요?</summary>
-          <div class="faq-a"><p>한국 사업자가 일본 소비자에게 직접 파는 거래는 국내에서는 수출로 보아 영세율 적용을 검토하는 대상이지만, 일본 현지의 소비세 등록·신고 의무는 판매 규모와 물류 구조에 따라 따로 확인해야 합니다. 일본 안에 재고를 두고 배송하거나 반품을 현지에서 처리하면 과세와 회계 처리도 달라집니다. 한국 신고와 현지 요건을 나눠 정리합니다.</p></div>
-        </details>
-        <details class="faq__item">
-          <summary class="faq__q">사업 초기에는 언제부터 기장을 해야 하나요?</summary>
-          <div class="faq-a"><p>사업자등록 뒤 첫 매출이 생기면 장부가 필요합니다. 간이과세 여부와 관계없이 소득세 신고에는 매입 증빙과 판매 내역이 있어야 하고, 매출이 늘어 법인 전환을 검토할 때도 초기 장부가 기준이 됩니다. 첫해부터 월 단위로 정리해 두면 부가세와 종합소득세 신고 때 자료를 다시 모으지 않아도 됩니다.</p></div>
-        </details>
-        <details class="faq__item">
           <summary class="faq__q">세무사·가맹거래사·경영지도사·공인중개사 4자격으로 무엇을 함께 볼 수 있나요?</summary>
-          <div class="faq-a"><p>기장과 부가세·소득세·법인세 신고(세무사), 프랜차이즈·가맹 계약과 정보공개서(가맹거래사), 사업계획과 경영진단(경영지도사), 창고·상가 임대차와 권리금(공인중개사)을 한 창구에서 봅니다. 판매 구조와 상가 계약, 본사 계약이 함께 얽힌 사업은 자격별로 창구를 나누는 대신 같은 사실관계로 정리합니다.</p></div>
+          <div class="faq-a"><p>기장과 부가세·소득세·법인세 신고(세무사), 프랜차이즈 정보공개서와 가맹계약(가맹거래사), 수익구조·사업계획·기업진단(경영지도사), 상가·지식산업센터 임대차와 권리금(공인중개사)을 한 창구에서 봅니다. 계약·부동산·장부·사업계획이 함께 얽힌 사업은 자격별로 창구를 나누는 대신 같은 사실관계로 정리합니다.</p></div>
         </details>
         <details class="faq__item">
           <summary class="faq__q">상담은 어떤 순서로 진행되고, 비용은 어떻게 정해지나요?</summary>
-          <div class="faq-a"><p>상담 신청서나 전화로 판매 채널·정산 구조·사업자 형태를 확인하고, 정산서와 증빙을 본 뒤 필요한 업무와 비용을 서면으로 안내합니다. 최초 상담은 비용 없이 진행하며, 상담만으로 계약이 되지 않습니다. 다른 사무소에서 옮기는 경우 기존 장부와 신고 이력의 인수·인계는 저희가 처리하고, 상담에서 알게 된 내용은 업무 목적 밖으로 쓰지 않습니다.</p></div>
+          <div class="faq-a"><p>전화나 신청서로 사업 형태와 궁금한 지점을 확인하고, 계약서·등기·장부·신고 이력을 본 뒤 필요한 업무와 비용을 서면으로 안내합니다. 최초 상담은 비용 없이 진행하며, 상담만으로 계약이 되지 않습니다. 다른 사무소에서 옮기는 경우 기존 장부와 신고 이력의 인수·인계는 저희가 처리하고, 상담에서 알게 된 내용은 업무 목적 밖으로 쓰지 않습니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">2026년 2기 부가세 확정신고 기한과 준비서류는 어떻게 되나요?</summary>
+          <div class="faq-a"><p>개인 일반과세자와 법인사업자의 2026년 2기 확정신고·납부 기한은 2027년 1월 25일(월)이고, 간이과세자도 같은 날까지 2026년 귀속분을 신고합니다. 매출·매입 세금계산서와 카드 전표, 통장 거래내역, 플랫폼 정산서, 상가·지식산업센터는 임대차계약서, 해외직판은 수출실적명세서·외화입금증명을 준비하시면 됩니다. 일부가 비어 있어도 접수할 수 있고, 빠진 서류는 확인 뒤 알려 드립니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">프랜차이즈 본사·가맹점 세무에서 두 자격은 어떻게 나뉘나요?</summary>
+          <div class="faq-a"><p>가맹거래사가 정보공개서 작성·정기변경과 가맹계약의 조건을 확인하고, 세무사가 가맹금·로열티·물류 공급의 부가세와 법인세·소득세 신고를 맡습니다. 계약서에 적힌 조건과 실제 계산서·신고 숫자가 어긋나지 않게 같은 사실관계로 맞추는 것이 핵심입니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">상가·지식산업센터를 분양받아 임대를 시작할 때 세무에서 먼저 볼 것은 무엇인가요?</summary>
+          <div class="faq-a"><p>취득 시점의 부가세 과세·면세 비율과 공통매입세액 안분, 조기환급을 받은 뒤의 재계산, 임대료 부가세 신고, 취득세와 이후 양도 시점의 세부담입니다. 면세 임차인이 늘거나 사용 실태가 바뀌면 추징 위험이 생기므로 임대차계약서와 실제 사용 내역을 함께 확인합니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">온라인 판매·해외직판 매출은 무엇부터 확인하나요?</summary>
+          <div class="faq-a"><p>정산금은 매출 총액이 아니므로 판매·수수료·반품·쿠폰을 분리한 정산서와 통장 입금을 대조하는 것부터 시작합니다. 해외 판매는 직수출·간접수출 등 거래 형태와 수출실적명세서·외화입금증명 보유 여부를 확인해 영세율 적용 가능성을 판단합니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">법인전환은 언제 검토하나요?</summary>
+          <div class="faq-a"><p>소득 규모가 커져 개인 종합소득세율 구간이 높아질 때, 인건비와 사업용 자산이 늘 때, 거래처가 법인과의 계약을 요구할 때 검토합니다. 전환 시점에 따라 세부담과 부가세·자산 이전 처리가 달라지므로, 1~2년 앞을 두고 사업계획과 함께 비교합니다.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">기장은 언제부터 해야 하고, 무엇을 준비하나요?</summary>
+          <div class="faq-a"><p>사업자등록 뒤 첫 매출이 생기면 장부가 필요합니다. 매입 세금계산서·카드 전표·현금영수증과 판매 내역을 월 단위로 모아 두면 부가세와 종합소득세 신고 때 다시 모으지 않아도 됩니다. 간이과세 여부와 관계없이 소득세 신고에는 증빙이 필요합니다.</p></div>
         </details>
 <!-- FAQ-ITEMS:END -->
     </div>
@@ -1652,19 +1695,19 @@ html.vatm-lock{overflow:hidden}
   <div class="wrap form-grid">
     <div class="form-copy">
       <p class="eyebrow on-dark">Consultation</p>
-      <h2>정산서 한 장이면<br>확인할 수 있습니다</h2>
+      <h2>한 번의 상담으로<br>네 자격을 함께 봅니다</h2>
       <p>
-        이름과 연락처, 주로 판매하는 채널만 남겨 주세요. 대표 세무사가 직접 확인하고 연락드립니다.
+        이름과 연락처, 확인하고 싶은 분야만 남겨 주세요. 대표 세무사가 직접 확인하고 연락드립니다.
         상담은 비용 없이 진행하며, 어떤 자료를 준비하면 되는지 먼저 안내드립니다.
       </p>
       <div class="mini-list">
         <div>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>
-          <span>플랫폼 정산서·통장 입금 내역이 있으면 상담이 빨라집니다.</span>
+          <span>사업자등록증·계약서·등기 등 기본 서류가 있으면 상담이 빨라집니다.</span>
         </div>
         <div>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>
-          <span>수출·해외 정산이 있으면 거래 형태를 알려 주세요.</span>
+          <span>프랜차이즈는 정보공개서·가맹계약서, 상가는 임대차계약서를 함께 보면 정확합니다.</span>
         </div>
         <div>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>
@@ -1679,15 +1722,15 @@ html.vatm-lock{overflow:hidden}
         <small>평일 09:00~18:00 (주말·공휴일 휴무)</small>
       </div>
       <div class="cred">
-        <span>온라인해외직판협회 위원</span>
-        <span>세무사 · 경영지도사</span>
+        <span>세무사 · 가맹거래사 · 경영지도사 · 공인중개사</span>
+        <span>2016년 개업 · 서울 마곡</span>
         <span>대표 세무사 직접 상담</span>
       </div>
     </div>
 
     <div class="form-card">
       <div class="form-card__top">
-        <strong>온라인판매·해외직판 상담 신청</strong>
+        <strong>상담 신청</strong>
         <span>SECURE FORM</span>
       </div>
 
@@ -1705,34 +1748,20 @@ html.vatm-lock{overflow:hidden}
         </div>
 
         <div class="field">
-          <span class="flabel">주로 판매하는 채널 <span style="color:var(--muted);font-weight:600">(복수 선택)</span></span>
-          <div class="chips" id="channels">
-            <label class="chip"><input type="checkbox" name="channel" value="스마트스토어"><span>스마트스토어</span></label>
-            <label class="chip"><input type="checkbox" name="channel" value="쿠팡"><span>쿠팡</span></label>
-            <label class="chip"><input type="checkbox" name="channel" value="자사몰(카페24·쇼피파이 등)"><span>자사몰</span></label>
-            <label class="chip"><input type="checkbox" name="channel" value="해외 플랫폼(아마존·쇼피·큐텐·라쿠텐 등)"><span>해외 플랫폼</span></label>
-            <label class="chip"><input type="checkbox" name="channel" value="구매대행·역직구"><span>구매대행·역직구</span></label>
-            <label class="chip"><input type="checkbox" name="channel" value="아직 준비 중"><span>아직 준비 중</span></label>
+          <span class="flabel">확인하고 싶은 분야 <span style="color:var(--muted);font-weight:600">(복수 선택)</span></span>
+          <div class="chips" id="areas">
+            <label class="chip"><input type="checkbox" name="area" value="세무·기장·신고" data-map="부가세·종합소득세 신고 전반"><span>세무·기장·신고</span></label>
+            <label class="chip"><input type="checkbox" name="area" value="프랜차이즈 본사·가맹점" data-map="기타"><span>프랜차이즈</span></label>
+            <label class="chip"><input type="checkbox" name="area" value="상가·지식산업센터·부동산" data-map="기타"><span>상가·지산</span></label>
+            <label class="chip"><input type="checkbox" name="area" value="온라인판매·해외직판" data-map="기타"><span>온라인·해외직판</span></label>
+            <label class="chip"><input type="checkbox" name="area" value="경영지도·창업·법인전환" data-map="기타"><span>경영지도·법인전환</span></label>
+            <label class="chip"><input type="checkbox" name="area" value="아직 정리 중" data-map=""><span>아직 정리 중</span></label>
           </div>
-        </div>
-
-        <div class="field" id="f-interest">
-          <label for="interest">가장 먼저 확인하고 싶은 항목</label>
-          <select id="interest" name="interest">
-            <option value="">선택해 주세요</option>
-            <option>수출 영세율·수출실적명세서·외화입금증명</option>
-            <option>플랫폼·PG·페이팔 정산 대사</option>
-            <option>플랫폼 수수료·광고비 경비 처리</option>
-            <option>구매대행 순액과세 / 사입·위탁 매출 구분</option>
-            <option>일본 등 해외직판 진출 사업구조</option>
-            <option>부가세·종합소득세 신고 전반</option>
-            <option>기타</option>
-          </select>
         </div>
 
         <div class="field">
           <label for="memo">궁금한 점</label>
-          <textarea id="memo" name="memo" placeholder="예) 쿠팡·스마트스토어를 같이 운영 중인데, 정산금과 매출이 달라 신고 때마다 확인이 필요합니다."></textarea>
+          <textarea id="memo" name="memo" placeholder="예) 가맹점을 준비 중인데, 본사에서 받는 물류와 로열티 정산이 부가세 신고에 어떻게 반영되는지 궁금합니다."></textarea>
         </div>
 
         <label class="consent" id="consentBox">
@@ -1745,7 +1774,7 @@ html.vatm-lock{overflow:hidden}
             <span id="submitLabel">상담 신청서 접수</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </button>
-          <a class="btn btn--line btn--sm" href="mailto:nam_tax3@naver.com?subject=%5B%EC%98%A8%EB%9D%BC%EC%9D%B8%ED%8C%90%EB%A7%A4%C2%B7%ED%95%B4%EC%99%B8%EC%A7%81%ED%8C%90%5D%20%EC%83%81%EB%8B%B4%20%EC%8B%A0%EC%B2%AD" id="mailFallback">메일로 보내기</a>
+          <a class="btn btn--line btn--sm" href="mailto:nam_tax3@naver.com?subject=%5B%EB%82%A8%ED%83%9D%EC%8A%A4%EC%BB%A8%EC%84%A4%ED%8C%85%5D%20%EC%83%81%EB%8B%B4%20%EC%8B%A0%EC%B2%AD" id="mailFallback">메일로 보내기</a>
           <p class="form-fine">접수된 내용은 남택스컨설팅(nam_tax3@naver.com)으로 전달됩니다.</p>
         </div>
 
@@ -1771,7 +1800,7 @@ html.vatm-lock{overflow:hidden}
 <section class="sec sec--tight" id="visit">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-num">08 / VISIT</p>
+      <p class="sec-num">09 / VISIT</p>
       <h2 class="h2">오시는 길</h2>
     </div>
     <div class="visit">
@@ -1826,7 +1855,7 @@ html.vatm-lock{overflow:hidden}
             <span>NAMTAX CONSULTING</span>
           </span>
         </span>
-        <p>온라인 판매·해외직판 사업자를 위한 세무 대리와 경영 자문.<br>세무사 남성옥 · 경영지도사 · 가맹거래사 · 공인중개사</p>
+        <p>세무·가맹·경영·부동산을 한 창구에서.<br>세무사 남성옥 · 가맹거래사 · 경영지도사 · 공인중개사<br>남성옥세무회계 / 남택스컨설팅 · 2016년 6월 개업</p>
       </div>
       <div class="foot__cols">
         <div class="foot__col">
@@ -1845,18 +1874,26 @@ html.vatm-lock{overflow:hidden}
         </div>
         <div class="foot__col">
           <h4>Menu</h4>
-          <a href="#works">업무 분야</a>
-          <a href="#structure">과세 구분</a>
-          <a href="#cases">상담 사례</a>
+          <a href="#fields">전문 분야</a>
+          <a href="#licenses">네 자격</a>
+          <a href="#who">대표 세무사</a>
+          <a href="#faq">자주 묻는 질문</a>
           <a href="#consult">상담 신청</a>
+        </div>
+        <div class="foot__col">
+          <h4>Pages</h4>
+          <a href="https://namtaxfc.com/">프랜차이즈 세무</a>
+          <a href="https://namtnc.com/jisan.html">지산·상가 부가세</a>
+          <a href="https://namtnc.com/global.html">해외직판·티쿤</a>
+          <a href="#vat">부가세 접수</a>
         </div>
       </div>
     </div>
 
     <div class="legal">
       <p>
-        본 페이지의 상담 사례와 표는 일반적인 유형을 정리한 <b>예시</b>이며, 특정 고객의 후기나 처리 결과를 보장하지 않습니다.
-        세무·회계 처리 결과는 개별 사업의 계약 구조, 증빙, 신고 이력에 따라 달라지므로 최종 적용 전 반드시 확인이 필요합니다.
+        본 페이지의 전문 분야·상담 유형·표는 일반적인 업무 범위를 정리한 <b>예시</b>이며, 특정 고객의 후기나 처리 결과를 보장하지 않습니다.
+        세무·회계·중개·자문의 결과는 개별 사업의 계약 구조, 등기, 증빙, 신고 이력에 따라 달라지므로 최종 적용 전 반드시 확인이 필요합니다.
       </p>
       <p>
         본 페이지는 「세무사법」 제12조의7 및 한국세무사회의 광고 관련 규정을 준수하여, 업무 범위와 확인 절차를 중심으로 작성했습니다.
@@ -1870,7 +1907,7 @@ html.vatm-lock{overflow:hidden}
 
     <div class="foot__bottom">
       <span>© <span id="year">2026</span> 남택스컨설팅. All rights reserved.</span>
-      <span class="mono">NAM TNC · ONLINE &amp; GLOBAL COMMERCE TAX</span>
+      <span class="mono">NAM TNC · NAMTAX CONSULTING · SEOUL MAGOK</span>
     </div>
   </div>
 </footer>
@@ -1931,7 +1968,7 @@ html.vatm-lock{overflow:hidden}
   var submitLabel = document.getElementById('submitLabel');
   var sending = false;
 
-  /* Google 설문지 응답 엔드포인트 (온라인판매·해외직판 상담 신청 전용) */
+  /* Google 설문지 응답 엔드포인트 (남택스컨설팅 상담 신청) */
   var FORM_ENDPOINT = 'https://docs.google.com/forms/d/e/1FAIpQLSeJa5-JOdhUYdcDpa-c3MkbDI4oJU40nsimmCtGHr4cQXptbg/formResponse';
   var F = {
     name: 'entry.1174257360',
@@ -1954,8 +1991,15 @@ html.vatm-lock{overflow:hidden}
     formFail.hidden = true;
   }
 
-  function selectedChannels() {
-    return [].slice.call(document.querySelectorAll('#channels input:checked')).map(function (i) { return i.value; });
+  function selectedAreas() {
+    return [].slice.call(document.querySelectorAll('#areas input:checked')).map(function (i) {
+      return { label: i.value, map: i.getAttribute('data-map') || '' };
+    });
+  }
+  /* 설문지 선택지에 있는 값으로만 보낸다. 세부 분야는 메모에 함께 적는다. */
+  function mappedInterest(areas) {
+    for (var i = 0; i < areas.length; i++) { if (areas[i].map) return areas[i].map; }
+    return '';
   }
 
   function setSending(on) {
@@ -1965,18 +2009,17 @@ html.vatm-lock{overflow:hidden}
   }
 
   function buildMailto() {
-    var ch = selectedChannels().join(', ');
-    var subject = '[온라인판매·해외직판] 상담 신청 — ' + val('name');
+    var areas = selectedAreas().map(function (a) { return a.label; }).join(', ');
+    var subject = '[남택스컨설팅] 상담 신청 — ' + val('name');
     var body = [
       '이름/상호명: ' + val('name'),
       '연락처: ' + val('contact'),
-      '판매 채널: ' + (ch || '(미선택)'),
-      '확인 희망 항목: ' + (val('interest') || '(미선택)'),
+      '확인 분야: ' + (areas || '(미선택)'),
       '',
       '문의 내용:',
       val('memo') || '(없음)',
       '',
-      '— 남택스컨설팅 온라인판매·해외직판 상담 신청'
+      '— 남택스컨설팅 대표 홈페이지 상담 신청'
     ].join('\n');
     return 'mailto:nam_tax3@naver.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
   }
@@ -2014,12 +2057,16 @@ html.vatm-lock{overflow:hidden}
       return;
     }
 
+    var areas = selectedAreas();
     var params = new URLSearchParams();
     params.append(F.name, val('name'));
     params.append(F.contact, val('contact'));
-    selectedChannels().forEach(function (c) { params.append(F.channel, c); });
-    if (val('interest')) params.append(F.interest, val('interest'));
-    if (val('memo')) params.append(F.memo, val('memo'));
+    var interest = mappedInterest(areas);
+    if (interest) params.append(F.interest, interest);
+    var areaText = areas.length ? areas.map(function (a) { return a.label; }).join(', ') : '(미선택)';
+    var memo = '[대표 홈페이지 상담 접수] 분야: ' + areaText
+      + (val('memo') ? ' / 문의: ' + val('memo') : '');
+    params.append(F.memo, memo);
 
     setSending(true);
 
@@ -2052,9 +2099,12 @@ html.vatm-lock{overflow:hidden}
   /* 메일 대안 링크도 입력 내용을 반영 */
   var fb = document.getElementById('mailFallback');
   fb.addEventListener('click', function () { fb.setAttribute('href', buildMailto()); });
-  ['name', 'contact', 'memo', 'interest'].forEach(function (id) {
+  ['name', 'contact', 'memo'].forEach(function (id) {
     var el = document.getElementById(id);
     if (el) el.addEventListener('change', function () { fb.setAttribute('href', buildMailto()); });
+  });
+  [].slice.call(document.querySelectorAll('#areas input')).forEach(function (i) {
+    i.addEventListener('change', function () { fb.setAttribute('href', buildMailto()); });
   });
 })();
 </script>
@@ -2068,8 +2118,8 @@ html.vatm-lock{overflow:hidden}
     <p class="vatm__kick"><i aria-hidden="true"></i>2026년 2기 부가가치세 · 확정신고</p>
     <h2 class="vatm__title" id="vatmTitle">2026년 2기 부가세 신고대리,<br><span>사전 접수</span> 받습니다</h2>
     <p class="vatm__deadline"><span>신고기한</span><b>2027년 1월 25일(월)</b></p>
-    <p class="vatm__desc" id="vatmDesc">세무사·가맹거래사·경영지도사·공인중개사 4자격 전문 세무사가 온라인 판매·해외직판 사업자의 2기 확정신고를 진행합니다. 12월에 접수해 두면 플랫폼 정산서와 통장 입금, 수출 증빙을 미리 맞춰 1월 신고를 가볍게 시작할 수 있습니다.</p>
-    <p class="vatm__prep"><b>준비서류</b>플랫폼 정산서(스마트스토어·쿠팡·자사몰 등), 통장·PG 거래내역, 매입 세금계산서, 수출실적명세서·외화입금증명(수출·해외직판인 경우)</p>
+    <p class="vatm__desc" id="vatmDesc">세무사·가맹거래사·경영지도사·공인중개사 4자격을 가진 세무사 남성옥이 2기 확정신고를 진행합니다. 일반·간이·법인 사업자, 프랜차이즈 본사·가맹점, 상가·지식산업센터 임대, 온라인판매·해외직판 모두 같은 창구에서 접수합니다. 12월에 접수해 두면 1월 신고를 가볍게 시작할 수 있습니다.</p>
+    <p class="vatm__prep"><b>준비서류</b>매출·매입 세금계산서와 카드 전표, 통장 거래내역, 플랫폼 정산서(스마트스토어·쿠팡·자사몰 등), 임대차계약서(상가·지산), 수출실적명세서·외화입금증명(해외직판인 경우)</p>
     <a class="vatm__cta" id="vatmGo" href="#vat">30초 간편 접수하기
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>
