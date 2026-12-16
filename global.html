@@ -653,5 +653,40 @@ section{position:relative}
   });
 })();
 </script>
+<script>
+/* #vat·?apply=1 진입 시 모바일 카카오톡 인앱 브라우저에서 앵커 이동이 씹히는 문제 보강
+   DOMContentLoaded·load·웹폰트 로드 뒤와 지연 시점에 #vat으로 이동(사용자가 직접 스크롤했으면 중단) */
+(function () {
+  if (location.hash !== '#vat' && new URLSearchParams(location.search).get('apply') !== '1') return;
+  var section = document.getElementById('vat');
+  if (!section) return;
+  var manual = false;
+  ['touchmove', 'wheel', 'keydown'].forEach(function (t) {
+    window.addEventListener(t, function () { manual = true; }, { passive: true });
+  });
+  function jump() {
+    if (manual) return;
+    var head = document.querySelector('.head');
+    var offset = (head ? head.getBoundingClientRect().height : 64) + 14;
+    var root = document.documentElement;
+    var cur = window.pageYOffset || root.scrollTop || 0;
+    var y = Math.max(0, Math.round(section.getBoundingClientRect().top + cur - offset));
+    if (Math.abs(y - cur) < 2) return;
+    var prev = root.style.scrollBehavior;
+    root.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    root.style.scrollBehavior = prev;
+  }
+  function soon() { setTimeout(jump, 0); if (window.requestAnimationFrame) requestAnimationFrame(jump); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', soon); else soon();
+  window.addEventListener('load', function () {
+    jump(); setTimeout(jump, 120); setTimeout(jump, 350); setTimeout(jump, 800); setTimeout(jump, 1500);
+  });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(jump);
+  window.addEventListener('hashchange', function () {
+    if (location.hash === '#vat') { manual = false; jump(); setTimeout(jump, 120); setTimeout(jump, 350); }
+  });
+})();
+</script>
 </body>
 </html>
