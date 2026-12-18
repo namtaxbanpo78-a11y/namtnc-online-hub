@@ -1105,6 +1105,7 @@ html.vatm-lock{overflow:hidden}
   gtag('js', new Date());
   gtag('config', 'G-HMN0XFM5XF');
 </script>
+<script src="ga4-events.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로가기</a>
@@ -2083,7 +2084,7 @@ html.vatm-lock{overflow:hidden}
       if (settled) return;
       settled = true;
       setSending(false);
-      if (ok) showSuccess();
+      if (ok) { showSuccess(); if (window.ntxTrackLead) window.ntxTrackLead('namtnc_home_inquiry', '대표 허브 상담 신청'); }
       else {
         formFail.hidden = false;
         document.getElementById('mailFallback').setAttribute('href', buildMailto());
@@ -2304,6 +2305,7 @@ html.vatm-lock{overflow:hidden}
       if (t) t.textContent = name + ' 님, 사전 접수되었습니다.';
       okBox.hidden = false;
       okBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (window.ntxTrackLead) window.ntxTrackLead('namtnc_home_vat', '2026년 2기 부가세 사전 접수');
     }
     var guard = setTimeout(function () { done(true); }, 9000);
     try {

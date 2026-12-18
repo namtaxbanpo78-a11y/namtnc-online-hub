@@ -226,6 +226,7 @@ section{position:relative}
   gtag('js', new Date());
   gtag('config', 'G-HMN0XFM5XF');
 </script>
+<script src="ga4-events.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
@@ -574,6 +575,7 @@ section{position:relative}
       el('vatDoneTitle').textContent = name + ' 님, 접수되었습니다.';
       el('vatDone').hidden = false;
       el('vatDone').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (window.ntxTrackLead) window.ntxTrackLead('namtnc_jisan_vat', '지산·상가 임대 개시 접수');
     }
     var guard = setTimeout(function () { done(true); }, 9000);
     try {
